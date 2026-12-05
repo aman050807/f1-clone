@@ -1,0 +1,22 @@
+/* Hand-written event strip (replaces the JS-rendered one) + digits font. */
+@font-face{font-family:"Formula1Digits";font-weight:400;font-style:normal;font-display:swap;src:url('../fonts/Formula1-Year.woff2') format('woff2')}
+.ev-strip{display:flex;align-items:center;gap:22px;color:#fff;font-family:"Titillium Web",sans-serif;padding:2px 0 14px;flex-wrap:wrap}
+.ev-place{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-size:15px;font-weight:600}
+.ev-dot{width:8px;height:8px;border-radius:50%;background:#e10600;display:inline-block}
+.ev-chip{font-family:"Formula1Digits","Titillium Web",sans-serif;font-size:22px;color:#fff;letter-spacing:.5px}
+.ev-count{font-family:"Formula1Digits","Titillium Web",sans-serif;font-size:20px;color:#fff;border-left:1px solid rgba(255,255,255,.25);padding-left:22px;letter-spacing:1px;font-variant-numeric:tabular-nums}
+.ev-right{margin-left:auto;display:flex;align-items:center;gap:18px}
+.ev-tag{height:30px;width:auto}
+.ev-time{display:flex;flex-direction:column;font-size:10px;line-height:1.25;color:#cfcfd6;letter-spacing:1px}
+.ev-time b{font-weight:700;color:#fff}
+.ev-time span{font-size:13px;color:#fff;font-variant-numeric:tabular-nums}
+.ev-fia{color:#fff;display:flex}
+@media (max-width:860px){
+  .ev-strip{gap:14px;padding-bottom:10px}
+  .ev-count{padding-left:0;border-left:0;font-size:17px}
+  .ev-chip{font-size:18px}
+  .ev-time{display:none}
+  .ev-tag{height:26px}
+  /* the desktop primary nav is hidden on mobile in the real app */
+  header nav.h-full{display:none}
+}

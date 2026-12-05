@@ -1,0 +1,10 @@
+/* F1 webfonts served by formula1.com (private study copy) + Titillium Web (SIL OFL). */
+@font-face{font-family:"Formula1";font-weight:400;font-style:normal;font-display:swap;src:url('../fonts/Formula1-Regular.woff2') format('woff2')}
+@font-face{font-family:"Formula1";font-weight:500;font-style:normal;font-display:swap;src:url('../fonts/Formula1-Bold.woff2') format('woff2')}
+@font-face{font-family:"Formula1";font-weight:900;font-style:normal;font-display:swap;src:url('../fonts/Formula1-Black.woff2') format('woff2')}
+@font-face{font-family:"Formula1";font-weight:400;font-style:italic;font-display:swap;src:url('../fonts/Formula1-Italic.woff2') format('woff2')}
+@font-face{font-family:"Formula1Wide";font-weight:400;font-style:normal;font-display:swap;src:url('../fonts/Formula1-Wide.woff2') format('woff2')}
+@font-face{font-family:"Titillium Web";font-style:normal;font-weight:400;font-display:swap;src:url('../../fonts/titillium-normal-400.woff2') format('woff2')}
+@font-face{font-family:"Titillium Web";font-style:normal;font-weight:600;font-display:swap;src:url('../../fonts/titillium-normal-600.woff2') format('woff2')}
+@font-face{font-family:"Titillium Web";font-style:normal;font-weight:700;font-display:swap;src:url('../../fonts/titillium-normal-700.woff2') format('woff2')}
+@font-face{font-family:"Titillium Web";font-style:italic;font-weight:700;font-display:swap;src:url('../../fonts/titillium-italic-700.woff2') format('woff2')}
