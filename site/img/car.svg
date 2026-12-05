@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Side view of a Formula 1 style race car, drawn as a simple illustration">
+  <!-- Self-drawn side profile of a modern F1-style car -->
+  <g>
+    <!-- floor and sidepod shadow -->
+    <path d="M40 168 L600 168 L596 176 L48 176 Z" fill="#0c0c12"/>
+    <!-- rear wing -->
+    <path d="M512 62 L560 62 L560 74 L516 78 Z" fill="#e10600"/>
+    <rect x="512" y="78" width="10" height="70" fill="#e10600"/>
+    <path d="M508 62 L564 62 L564 56 L508 56 Z" fill="#15151e"/>
+    <!-- main body -->
+    <path d="M96 148 C120 130 170 122 240 120 L420 116 C470 116 500 124 522 148 L520 156 L110 158 Z" fill="#15151e"/>
+    <!-- engine cover and shark fin -->
+    <path d="M330 116 L352 78 C360 66 380 60 400 60 L468 60 L500 116 Z" fill="#15151e"/>
+    <path d="M336 112 L356 80 L462 80 L488 112 Z" fill="#1e1e2a"/>
+    <!-- halo -->
+    <path d="M250 118 C252 96 268 84 290 84 C312 84 328 96 330 118 L318 118 C316 102 304 94 290 94 C276 94 264 102 262 118 Z" fill="#0c0c12"/>
+    <!-- nose -->
+    <path d="M40 156 L96 146 L110 158 L44 164 Z" fill="#e10600"/>
+    <!-- front wing -->
+    <path d="M20 158 L90 150 L92 160 L22 168 Z" fill="#15151e"/>
+    <path d="M16 168 L94 160 L94 166 L16 174 Z" fill="#0c0c12"/>
+    <!-- number -->
+    <text x="398" y="104" font-family="Arial Black, Arial, sans-serif" font-size="34" font-style="italic" font-weight="900" fill="#ffffff">12</text>
+    <!-- wheels -->
+    <g>
+      <circle cx="150" cy="146" r="34" fill="#101016"/>
+      <circle cx="150" cy="146" r="20" fill="#2a2a34"/>
+      <circle cx="150" cy="146" r="7" fill="#e10600"/>
+    </g>
+    <g>
+      <circle cx="470" cy="146" r="38" fill="#101016"/>
+      <circle cx="470" cy="146" r="23" fill="#2a2a34"/>
+      <circle cx="470" cy="146" r="8" fill="#e10600"/>
+    </g>
+    <!-- accent stripe -->
+    <path d="M120 140 C200 126 320 122 430 122 L436 128 C320 128 200 132 124 146 Z" fill="#e10600" opacity=".9"/>
+  </g>
+</svg>

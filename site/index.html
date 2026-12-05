@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F1 Clone - 2026 Season</title>
+<meta name="description" content="Unaffiliated educational clone of the Formula 1 website. Self-made and openly licensed assets only.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="#top" id="top"><span class="brand-f1">F1</span><span class="brand-tag">CLONE</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#standings">Standings</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#drivers">Drivers</a>
+      <a href="#teams">Teams</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <p class="eyebrow">Season finale &middot; Yas Marina</p>
+        <h1>Abu Dhabi<br>Grand Prix</h1>
+        <p class="hero-sub">Round 23 of 23 &middot; Sunday 6 December &middot; Lights out 17:00 local</p>
+        <div class="count" id="count" aria-label="Countdown to lights out">
+          <div class="count-cell"><span class="count-num" id="cd-d">0</span><span class="count-lab">days</span></div>
+          <div class="count-cell"><span class="count-num" id="cd-h">0</span><span class="count-lab">hours</span></div>
+          <div class="count-cell"><span class="count-num" id="cd-m">0</span><span class="count-lab">mins</span></div>
+          <div class="count-cell"><span class="count-num" id="cd-s">0</span><span class="count-lab">secs</span></div>
+        </div>
+        <a class="btn" href="#schedule">Full 2026 schedule</a>
+      </div>
+      <div class="hero-art">
+        <img src="img/car.svg" alt="Illustration of a red and dark Formula 1 style race car, side view" width="640" height="200">
+        <p class="hero-note">Andrea Kimi Antonelli arrives as the 2026 World Champion, 111 points clear with 26 left to win.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="standings">
+    <div class="wrap">
+      <h2 class="sec-title">2026 Standings <span>after Round 22</span></h2>
+      <div class="stand-grid">
+        <div class="panel" id="drivers">
+          <h3>Drivers</h3>
+          <table class="table" id="driver-table">
+            <thead><tr><th class="c">Pos</th><th>Driver</th><th>Team</th><th class="r">Wins</th><th class="r">Pts</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div class="panel" id="teams">
+          <h3>Constructors</h3>
+          <table class="table" id="team-table">
+            <thead><tr><th class="c">Pos</th><th>Team</th><th class="r">Wins</th><th class="r">Pts</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="schedule">
+    <div class="wrap">
+      <h2 class="sec-title">2026 Calendar <span>23 rounds</span></h2>
+      <div class="races" id="races"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>An unaffiliated, educational, non-commercial clone inspired by formula1.com, built to study layout, typography and data presentation. Not associated with Formula 1, the FIA, Formula One Management or any team. All illustrations are self-drawn; type is Titillium Web (SIL Open Font License); standings and calendar data come from the free jolpi.ca Ergast-compatible API.</p>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
