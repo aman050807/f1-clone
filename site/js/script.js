@@ -61,7 +61,7 @@ function renderRaces() {
   const today = new Date().toISOString().slice(0, 10);
   const nextRound = RACES.find(r => r.date >= today);
   RACES.forEach(r => {
-    const done = r.date < today;
+    const done = r.date <= today;
     const next = nextRound && r.round === nextRound.round;
     const card = el('div', 'race' + (done ? ' done' : '') + (next ? ' next' : ''));
     card.append(
@@ -79,25 +79,6 @@ function fmtDate(iso) {
   return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
 }
 
-// Lights out: Abu Dhabi GP, 17:00 local (UTC+4) = 13:00 UTC, 6 Dec 2026.
-const LIGHTS_OUT = Date.UTC(2026, 11, 6, 13, 0, 0);
-function tick() {
-  const left = LIGHTS_OUT - Date.now();
-  const set = (id, v) => { document.getElementById(id).textContent = String(v).padStart(2, '0'); };
-  if (left <= 0) {
-    ['cd-d', 'cd-h', 'cd-m', 'cd-s'].forEach(id => set(id, 0));
-    document.querySelector('.hero-sub').textContent = 'Lights out in Abu Dhabi. The 2026 season is complete.';
-    return;
-  }
-  const s = Math.floor(left / 1000);
-  set('cd-d', Math.floor(s / 86400));
-  set('cd-h', Math.floor(s % 86400 / 3600));
-  set('cd-m', Math.floor(s % 3600 / 60));
-  set('cd-s', s % 60);
-}
-
 renderDrivers();
 renderTeams();
 renderRaces();
-tick();
-setInterval(tick, 1000);

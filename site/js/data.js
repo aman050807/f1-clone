@@ -1,11 +1,11 @@
-// 2026 season data, fetched from the free jolpi.ca Ergast-compatible F1 API on 2026-12-05.
+// 2026 season data, through Qatar from the free jolpi.ca Ergast-compatible F1 API; finale result and final standings from formula1.com, 2026-12-06.
 const DRIVERS = [
  {
   "pos": 1,
   "name": "Andrea Kimi Antonelli",
   "code": "ANT",
   "team": "Mercedes",
-  "pts": 427,
+  "pts": 442,
   "wins": 10
  },
  {
@@ -13,39 +13,39 @@ const DRIVERS = [
   "name": "Max Verstappen",
   "code": "VER",
   "team": "Red Bull",
-  "pts": 316,
-  "wins": 4
+  "pts": 341,
+  "wins": 5
  },
  {
   "pos": 3,
   "name": "George Russell",
   "code": "RUS",
   "team": "Mercedes",
-  "pts": 282,
+  "pts": 292,
   "wins": 3
  },
  {
   "pos": 4,
-  "name": "Lewis Hamilton",
-  "code": "HAM",
-  "team": "Ferrari",
-  "pts": 275,
-  "wins": 1
- },
- {
-  "pos": 5,
   "name": "Lando Norris",
   "code": "NOR",
   "team": "McLaren",
-  "pts": 274,
+  "pts": 286,
   "wins": 3
+ },
+ {
+  "pos": 5,
+  "name": "Lewis Hamilton",
+  "code": "HAM",
+  "team": "Ferrari",
+  "pts": 283,
+  "wins": 1
  },
  {
   "pos": 6,
   "name": "Charles Leclerc",
   "code": "LEC",
   "team": "Ferrari",
-  "pts": 256,
+  "pts": 262,
   "wins": 1
  },
  {
@@ -53,7 +53,7 @@ const DRIVERS = [
   "name": "Oscar Piastri",
   "code": "PIA",
   "team": "McLaren",
-  "pts": 182,
+  "pts": 200,
   "wins": 0
  },
  {
@@ -61,7 +61,7 @@ const DRIVERS = [
   "name": "Isack Hadjar",
   "code": "HAD",
   "team": "Red Bull",
-  "pts": 126,
+  "pts": 130,
   "wins": 0
  },
  {
@@ -77,7 +77,7 @@ const DRIVERS = [
   "name": "Pierre Gasly",
   "code": "GAS",
   "team": "Alpine F1 Team",
-  "pts": 52,
+  "pts": 54,
   "wins": 0
  }
 ];
@@ -86,26 +86,26 @@ const TEAMS = [
  {
   "pos": 1,
   "name": "Mercedes",
-  "pts": 709,
+  "pts": 734,
   "wins": 13
  },
  {
   "pos": 2,
   "name": "Ferrari",
-  "pts": 531,
+  "pts": 545,
   "wins": 2
  },
  {
   "pos": 3,
-  "name": "Red Bull",
-  "pts": 456,
-  "wins": 4
+  "name": "McLaren",
+  "pts": 486,
+  "wins": 3
  },
  {
   "pos": 4,
-  "name": "McLaren",
-  "pts": 456,
-  "wins": 3
+  "name": "Red Bull",
+  "pts": 485,
+  "wins": 5
  },
  {
   "pos": 5,
@@ -116,13 +116,13 @@ const TEAMS = [
  {
   "pos": 6,
   "name": "Alpine F1 Team",
-  "pts": 87,
+  "pts": 89,
   "wins": 0
  },
  {
   "pos": 7,
   "name": "Haas F1 Team",
-  "pts": 31,
+  "pts": 32,
   "wins": 0
  },
  {
@@ -141,6 +141,12 @@ const TEAMS = [
   "pos": 10,
   "name": "Aston Martin",
   "pts": 7,
+  "wins": 0
+ },
+ {
+  "pos": 11,
+  "name": "Cadillac",
+  "pts": 0,
   "wins": 0
  }
 ];

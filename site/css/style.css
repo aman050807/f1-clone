@@ -94,3 +94,10 @@ a{color:inherit}
   .nav::-webkit-scrollbar{display:none}
   .nav a{font-size:14px;flex:none}
 }
+
+/* Race result block (replaces the pre-race countdown) */
+.result { display: flex; flex-direction: column; gap: 8px; margin: 22px 0 26px; }
+.result-row { display: flex; align-items: baseline; gap: 14px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 10px; padding: 12px 16px; }
+.result-pos { font-weight: 800; color: #e10600; width: 34px; }
+.result-name { font-size: 18px; }
+.result-team { margin-left: auto; color: #9aa0a6; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; }

@@ -6,7 +6,11 @@
     var cd = document.getElementById('ev-cd');
     if (cd) {
       var left = LIGHTS_OUT - Date.now();
-      if (left <= 0) {
+      if (left <= -(2 * 3600 * 1000)) {
+        cd.style.fontFamily = "Formula1, 'Titillium Web', sans-serif";
+        cd.style.fontWeight = '900';
+        cd.textContent = 'VERSTAPPEN WINS';
+      } else if (left <= 0) {
         cd.textContent = 'LIGHTS OUT';
       } else {
         var s = Math.floor(left / 1000);
