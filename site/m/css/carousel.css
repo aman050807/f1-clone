@@ -1,0 +1,7 @@
+/* Carousel arrows (MUST WATCH, 2026 HIGHLIGHTS) */
+.f1x-car-arrows { display: inline-flex; gap: 8px; align-items: center; }
+.f1x-car-btn { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 9999px; border: 1px solid rgba(128,128,128,.45); background: transparent; color: inherit; cursor: pointer; transition: border-color .2s ease, opacity .2s ease; padding: 0; }
+.f1x-car-btn:hover:not(:disabled) { border-color: currentColor; }
+.f1x-car-btn:disabled { opacity: .25; cursor: default; }
+.f1x-car-btn svg { width: 18px; height: 18px; }
+@media (max-width: 735px) { .f1x-car-btn { width: 34px; height: 34px; } }
