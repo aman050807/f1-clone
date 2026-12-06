@@ -101,3 +101,13 @@ a{color:inherit}
 .result-pos { font-weight: 800; color: #e10600; width: 34px; }
 .result-name { font-size: 18px; }
 .result-team { margin-left: auto; color: #9aa0a6; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; }
+
+/* Result page */
+.hero-slim { padding-bottom: 20px; }
+.result-table td, .result-table th { padding: 10px 12px; }
+.result-table tr.nc td { color: #9aa0a6; }
+.result-table tr.champ td { background: rgba(225,6,0,.08); }
+.back { margin-top: 20px; }
+
+.btn-row { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn-ghost { background: transparent; border: 1px solid rgba(255,255,255,.35); }
