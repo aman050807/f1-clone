@@ -1,0 +1,4 @@
+/* 2026 Season section: tab switching + show-all */
+.f1x-hidden { display: none !important; }
+#tab-drivers, #tab-teams { user-select: none; }
+.js-showall svg { transition: transform .3s ease; }
