@@ -21,7 +21,7 @@ const DRIVERS = [
   "name": "George Russell",
   "code": "RUS",
   "team": "Mercedes",
-  "pts": 292,
+  "pts": 294,
   "wins": 3
  },
  {
@@ -29,7 +29,7 @@ const DRIVERS = [
   "name": "Lando Norris",
   "code": "NOR",
   "team": "McLaren",
-  "pts": 286,
+  "pts": 284,
   "wins": 3
  },
  {
@@ -86,7 +86,7 @@ const TEAMS = [
  {
   "pos": 1,
   "name": "Mercedes",
-  "pts": 734,
+  "pts": 736,
   "wins": 13
  },
  {
@@ -97,15 +97,15 @@ const TEAMS = [
  },
  {
   "pos": 3,
-  "name": "McLaren",
-  "pts": 486,
-  "wins": 3
- },
- {
-  "pos": 4,
   "name": "Red Bull",
   "pts": 485,
   "wins": 5
+ },
+ {
+  "pos": 4,
+  "name": "McLaren",
+  "pts": 484,
+  "wins": 3
  },
  {
   "pos": 5,
