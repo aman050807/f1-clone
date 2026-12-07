@@ -1,3 +1,25 @@
 @font-face{font-family:"KH Interference F1";src:url('../fonts/KHInterferenceF1-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"KH Interference F1";src:url('../fonts/KHInterferenceF1-Bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
 @media (max-width:734px){header nav.h-full{display:none}}
+.f1x-years{position:absolute;left:0;top:calc(100% + 6px);z-index:60;min-width:120px;margin:0;padding:6px 0;list-style:none;background:#fff;border:1px solid #d0d0d2;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.18);font-family:"Titillium Web",sans-serif;max-height:320px;overflow:auto}
+.f1x-years li{padding:8px 18px;font-weight:700;font-size:15px;color:#15151e;cursor:pointer}
+.f1x-years li:hover{background:#f0eeec}
+.f1x-years li.sel{color:#e10600}
+.f1x-modal{position:fixed;inset:0;z-index:2000;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;padding:16px}
+.f1x-modal-box{position:relative;background:#fff;color:#15151e;border-radius:16px;padding:32px 28px 28px;max-width:440px;width:100%;font-family:"Titillium Web",sans-serif}
+.f1x-modal-box h2{font-family:Formula1,sans-serif;font-size:22px;margin:0 0 12px}
+.f1x-modal-box p{margin:0 0 20px;line-height:1.45;font-size:15px;color:#38383f}
+.f1x-modal-x{position:absolute;top:10px;right:14px;border:0;background:none;font-size:28px;line-height:1;cursor:pointer;color:#15151e}
+.f1x-btn{display:inline-block;background:#e10600;color:#fff;font-weight:700;text-decoration:none;padding:12px 22px;border-radius:999px;font-size:15px}
+.f1x-btn:hover{background:#b80500}
+.f1x-link{font-family:"Titillium Web",sans-serif;font-weight:700;color:#15151e;text-decoration:none;font-size:15px}
+.f1x-link:hover{color:#e10600}
+.f1x-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.f1x-facts div{background:#f7f5f3;border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:4px;font-family:"Titillium Web",sans-serif}
+.f1x-facts span{font-size:12px;font-weight:700;color:#6b6b73;text-transform:uppercase}
+.f1x-facts b{font-size:18px;color:#15151e}
+.f1x-h2{font-family:Formula1,sans-serif;font-size:20px;margin:0}
+.f1x-pod>div{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.f1x-actions{display:flex;gap:12px;flex-wrap:wrap}
+.f1x-actions .f1x-btn{border:0;cursor:pointer;font-family:"Titillium Web",sans-serif}
+.f1x-pn{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #e0dedc;padding-top:20px}
