@@ -1,0 +1,1000 @@
+{
+ "sessions": {
+  "results-race-australia-qualifying.html": {
+   "round": "1279",
+   "slug": "australia",
+   "type": "qualifying",
+   "rows": 19
+  },
+  "results-race-china-qualifying.html": {
+   "round": "1280",
+   "slug": "china",
+   "type": "qualifying",
+   "rows": 22
+  },
+  "results-race-japan-qualifying.html": {
+   "round": "1281",
+   "slug": "japan",
+   "type": "qualifying",
+   "rows": 22
+  },
+  "results-race-miami-qualifying.html": {
+   "round": "1284",
+   "slug": "miami",
+   "type": "qualifying",
+   "rows": 22
+  },
+  "results-race-canada-qualifying.html": {
+   "round": "1285",
+   "slug": "canada",
+   "type": "qualifying",
+   "rows": 22
+  },
+  "results-race-monaco-qualifying.html": {
+   "round": "1286",
+   "slug": "monaco",
+   "type": "qualifying",
+   "rows": 22
+  },
+  "results-race-barcelona-catalunya-qualifying.html": {
+   "round": "1287",
+   "slug": "barcelona-catalunya",
+   "type": "qualifying",
+   "rows": 22
+  },
+  "results-race-austria-qualifying.html": {
+   "round": "1288",
+   "slug": "austria",
+   "type": "qualifying",
+   "rows": 22
+  },
+  "results-race-great-britain-qualifying.html": {
+   "round": "1289",
+   "slug": "great-britain",
+   "type": "qualifying",
+   "rows": 22
+  },
+  "results-race-belgium-qualifying.html": {
+   "round": "1290",
+   "slug": "belgium",
+   "type": "qualifying",
+   "rows": 22
+  },
+  "results-race-hungary-qualifying.html": {
+   "round": "1291",
+   "slug": "hungary",
+   "type": "qualifying",
+   "rows": 22
+  },
+  "results-race-netherlands-qualifying.html": {
+   "round": "1292",
+   "slug": "netherlands",
+   "type": "qualifying",
+   "rows": 22
+  },
+  "results-race-italy-qualifying.html": {
+   "round": "1293",
+   "slug": "italy",
+   "type": "qualifying",
+   "rows": 22
+  },
+  "results-race-spain-qualifying.html": {
+   "round": "1294",
+   "slug": "spain",
+   "type": "qualifying",
+   "rows": 20
+  },
+  "results-race-azerbaijan-qualifying.html": {
+   "round": "1295",
+   "slug": "azerbaijan",
+   "type": "qualifying",
+   "rows": 22
+  },
+  "results-race-singapore-qualifying.html": {
+   "round": "1296",
+   "slug": "singapore",
+   "type": "qualifying",
+   "rows": 22
+  },
+  "results-race-united-states-qualifying.html": {
+   "round": "1297",
+   "slug": "united-states",
+   "type": "qualifying",
+   "rows": 22
+  },
+  "results-race-mexico-qualifying.html": {
+   "round": "1298",
+   "slug": "mexico",
+   "type": "qualifying",
+   "rows": 22
+  },
+  "results-race-brazil-qualifying.html": {
+   "round": "1299",
+   "slug": "brazil",
+   "type": "qualifying",
+   "rows": 22
+  },
+  "results-race-las-vegas-qualifying.html": {
+   "round": "1300",
+   "slug": "las-vegas",
+   "type": "qualifying",
+   "rows": 22
+  },
+  "results-race-qatar-qualifying.html": {
+   "round": "1301",
+   "slug": "qatar",
+   "type": "qualifying",
+   "rows": 22
+  },
+  "results-race-abu-dhabi-qualifying.html": {
+   "round": "1302",
+   "slug": "abu-dhabi",
+   "type": "qualifying",
+   "rows": 22
+  },
+  "results-race-bahrain-qualifying.html": {
+   "round": "1308",
+   "slug": "bahrain",
+   "type": "qualifying",
+   "rows": 22
+  },
+  "results-race-australia-practice-1.html": {
+   "round": "1279",
+   "slug": "australia",
+   "type": "practice/1",
+   "rows": 21
+  },
+  "results-race-australia-practice-2.html": {
+   "round": "1279",
+   "slug": "australia",
+   "type": "practice/2",
+   "rows": 22
+  },
+  "results-race-australia-practice-3.html": {
+   "round": "1279",
+   "slug": "australia",
+   "type": "practice/3",
+   "rows": 21
+  },
+  "results-race-china-practice-1.html": {
+   "round": "1280",
+   "slug": "china",
+   "type": "practice/1",
+   "rows": 22
+  },
+  "results-race-japan-practice-1.html": {
+   "round": "1281",
+   "slug": "japan",
+   "type": "practice/1",
+   "rows": 22
+  },
+  "results-race-japan-practice-2.html": {
+   "round": "1281",
+   "slug": "japan",
+   "type": "practice/2",
+   "rows": 22
+  },
+  "results-race-japan-practice-3.html": {
+   "round": "1281",
+   "slug": "japan",
+   "type": "practice/3",
+   "rows": 22
+  },
+  "results-race-miami-practice-1.html": {
+   "round": "1284",
+   "slug": "miami",
+   "type": "practice/1",
+   "rows": 22
+  },
+  "results-race-canada-practice-1.html": {
+   "round": "1285",
+   "slug": "canada",
+   "type": "practice/1",
+   "rows": 22
+  },
+  "results-race-monaco-practice-1.html": {
+   "round": "1286",
+   "slug": "monaco",
+   "type": "practice/1",
+   "rows": 22
+  },
+  "results-race-monaco-practice-2.html": {
+   "round": "1286",
+   "slug": "monaco",
+   "type": "practice/2",
+   "rows": 22
+  },
+  "results-race-monaco-practice-3.html": {
+   "round": "1286",
+   "slug": "monaco",
+   "type": "practice/3",
+   "rows": 22
+  },
+  "results-race-barcelona-catalunya-practice-1.html": {
+   "round": "1287",
+   "slug": "barcelona-catalunya",
+   "type": "practice/1",
+   "rows": 21
+  },
+  "results-race-barcelona-catalunya-practice-2.html": {
+   "round": "1287",
+   "slug": "barcelona-catalunya",
+   "type": "practice/2",
+   "rows": 22
+  },
+  "results-race-barcelona-catalunya-practice-3.html": {
+   "round": "1287",
+   "slug": "barcelona-catalunya",
+   "type": "practice/3",
+   "rows": 22
+  },
+  "results-race-austria-practice-1.html": {
+   "round": "1288",
+   "slug": "austria",
+   "type": "practice/1",
+   "rows": 22
+  },
+  "results-race-austria-practice-2.html": {
+   "round": "1288",
+   "slug": "austria",
+   "type": "practice/2",
+   "rows": 22
+  },
+  "results-race-austria-practice-3.html": {
+   "round": "1288",
+   "slug": "austria",
+   "type": "practice/3",
+   "rows": 22
+  },
+  "results-race-great-britain-practice-1.html": {
+   "round": "1289",
+   "slug": "great-britain",
+   "type": "practice/1",
+   "rows": 22
+  },
+  "results-race-belgium-practice-1.html": {
+   "round": "1290",
+   "slug": "belgium",
+   "type": "practice/1",
+   "rows": 22
+  },
+  "results-race-belgium-practice-2.html": {
+   "round": "1290",
+   "slug": "belgium",
+   "type": "practice/2",
+   "rows": 22
+  },
+  "results-race-belgium-practice-3.html": {
+   "round": "1290",
+   "slug": "belgium",
+   "type": "practice/3",
+   "rows": 22
+  },
+  "results-race-hungary-practice-1.html": {
+   "round": "1291",
+   "slug": "hungary",
+   "type": "practice/1",
+   "rows": 22
+  },
+  "results-race-hungary-practice-2.html": {
+   "round": "1291",
+   "slug": "hungary",
+   "type": "practice/2",
+   "rows": 21
+  },
+  "results-race-hungary-practice-3.html": {
+   "round": "1291",
+   "slug": "hungary",
+   "type": "practice/3",
+   "rows": 22
+  },
+  "results-race-netherlands-practice-1.html": {
+   "round": "1292",
+   "slug": "netherlands",
+   "type": "practice/1",
+   "rows": 22
+  },
+  "results-race-italy-practice-1.html": {
+   "round": "1293",
+   "slug": "italy",
+   "type": "practice/1",
+   "rows": 22
+  },
+  "results-race-italy-practice-2.html": {
+   "round": "1293",
+   "slug": "italy",
+   "type": "practice/2",
+   "rows": 22
+  },
+  "results-race-italy-practice-3.html": {
+   "round": "1293",
+   "slug": "italy",
+   "type": "practice/3",
+   "rows": 22
+  },
+  "results-race-spain-practice-1.html": {
+   "round": "1294",
+   "slug": "spain",
+   "type": "practice/1",
+   "rows": 22
+  },
+  "results-race-spain-practice-2.html": {
+   "round": "1294",
+   "slug": "spain",
+   "type": "practice/2",
+   "rows": 22
+  },
+  "results-race-spain-practice-3.html": {
+   "round": "1294",
+   "slug": "spain",
+   "type": "practice/3",
+   "rows": 22
+  },
+  "results-race-azerbaijan-practice-1.html": {
+   "round": "1295",
+   "slug": "azerbaijan",
+   "type": "practice/1",
+   "rows": 22
+  },
+  "results-race-azerbaijan-practice-2.html": {
+   "round": "1295",
+   "slug": "azerbaijan",
+   "type": "practice/2",
+   "rows": 22
+  },
+  "results-race-azerbaijan-practice-3.html": {
+   "round": "1295",
+   "slug": "azerbaijan",
+   "type": "practice/3",
+   "rows": 22
+  },
+  "results-race-singapore-practice-1.html": {
+   "round": "1296",
+   "slug": "singapore",
+   "type": "practice/1",
+   "rows": 22
+  },
+  "results-race-united-states-practice-1.html": {
+   "round": "1297",
+   "slug": "united-states",
+   "type": "practice/1",
+   "rows": 22
+  },
+  "results-race-united-states-practice-2.html": {
+   "round": "1297",
+   "slug": "united-states",
+   "type": "practice/2",
+   "rows": 22
+  },
+  "results-race-united-states-practice-3.html": {
+   "round": "1297",
+   "slug": "united-states",
+   "type": "practice/3",
+   "rows": 22
+  },
+  "results-race-mexico-practice-1.html": {
+   "round": "1298",
+   "slug": "mexico",
+   "type": "practice/1",
+   "rows": 22
+  },
+  "results-race-mexico-practice-2.html": {
+   "round": "1298",
+   "slug": "mexico",
+   "type": "practice/2",
+   "rows": 22
+  },
+  "results-race-mexico-practice-3.html": {
+   "round": "1298",
+   "slug": "mexico",
+   "type": "practice/3",
+   "rows": 22
+  },
+  "results-race-brazil-practice-1.html": {
+   "round": "1299",
+   "slug": "brazil",
+   "type": "practice/1",
+   "rows": 22
+  },
+  "results-race-brazil-practice-2.html": {
+   "round": "1299",
+   "slug": "brazil",
+   "type": "practice/2",
+   "rows": 21
+  },
+  "results-race-brazil-practice-3.html": {
+   "round": "1299",
+   "slug": "brazil",
+   "type": "practice/3",
+   "rows": 22
+  },
+  "results-race-las-vegas-practice-2.html": {
+   "round": "1300",
+   "slug": "las-vegas",
+   "type": "practice/2",
+   "rows": 22
+  },
+  "results-race-las-vegas-practice-3.html": {
+   "round": "1300",
+   "slug": "las-vegas",
+   "type": "practice/3",
+   "rows": 22
+  },
+  "results-race-qatar-practice-1.html": {
+   "round": "1301",
+   "slug": "qatar",
+   "type": "practice/1",
+   "rows": 22
+  },
+  "results-race-qatar-practice-2.html": {
+   "round": "1301",
+   "slug": "qatar",
+   "type": "practice/2",
+   "rows": 22
+  },
+  "results-race-qatar-practice-3.html": {
+   "round": "1301",
+   "slug": "qatar",
+   "type": "practice/3",
+   "rows": 22
+  },
+  "results-race-abu-dhabi-practice-1.html": {
+   "round": "1302",
+   "slug": "abu-dhabi",
+   "type": "practice/1",
+   "rows": 22
+  },
+  "results-race-abu-dhabi-practice-2.html": {
+   "round": "1302",
+   "slug": "abu-dhabi",
+   "type": "practice/2",
+   "rows": 22
+  },
+  "results-race-abu-dhabi-practice-3.html": {
+   "round": "1302",
+   "slug": "abu-dhabi",
+   "type": "practice/3",
+   "rows": 22
+  },
+  "results-race-bahrain-practice-1.html": {
+   "round": "1308",
+   "slug": "bahrain",
+   "type": "practice/1",
+   "rows": 22
+  },
+  "results-race-bahrain-practice-2.html": {
+   "round": "1308",
+   "slug": "bahrain",
+   "type": "practice/2",
+   "rows": 22
+  },
+  "results-race-bahrain-practice-3.html": {
+   "round": "1308",
+   "slug": "bahrain",
+   "type": "practice/3",
+   "rows": 22
+  },
+  "results-race-australia-pit-stops.html": {
+   "round": "1279",
+   "slug": "australia",
+   "type": "pit-stop-summary",
+   "rows": 30
+  },
+  "results-race-australia-starting-grid.html": {
+   "round": "1279",
+   "slug": "australia",
+   "type": "starting-grid",
+   "rows": 22
+  },
+  "results-race-australia-fastest-laps.html": {
+   "round": "1279",
+   "slug": "australia",
+   "type": "fastest-laps",
+   "rows": 20
+  },
+  "results-race-china-sprint-qualifying.html": {
+   "round": "1280",
+   "slug": "china",
+   "type": "sprint-qualifying",
+   "rows": 21
+  },
+  "results-race-china-sprint.html": {
+   "round": "1280",
+   "slug": "china",
+   "type": "sprint-results",
+   "rows": 22
+  },
+  "results-race-china-sprint-grid.html": {
+   "round": "1280",
+   "slug": "china",
+   "type": "sprint-grid",
+   "rows": 22
+  },
+  "results-race-china-pit-stops.html": {
+   "round": "1280",
+   "slug": "china",
+   "type": "pit-stop-summary",
+   "rows": 19
+  },
+  "results-race-china-starting-grid.html": {
+   "round": "1280",
+   "slug": "china",
+   "type": "starting-grid",
+   "rows": 22
+  },
+  "results-race-china-fastest-laps.html": {
+   "round": "1280",
+   "slug": "china",
+   "type": "fastest-laps",
+   "rows": 18
+  },
+  "results-race-japan-pit-stops.html": {
+   "round": "1281",
+   "slug": "japan",
+   "type": "pit-stop-summary",
+   "rows": 26
+  },
+  "results-race-japan-starting-grid.html": {
+   "round": "1281",
+   "slug": "japan",
+   "type": "starting-grid",
+   "rows": 22
+  },
+  "results-race-japan-fastest-laps.html": {
+   "round": "1281",
+   "slug": "japan",
+   "type": "fastest-laps",
+   "rows": 22
+  },
+  "results-race-miami-sprint-qualifying.html": {
+   "round": "1284",
+   "slug": "miami",
+   "type": "sprint-qualifying",
+   "rows": 21
+  },
+  "results-race-miami-sprint.html": {
+   "round": "1284",
+   "slug": "miami",
+   "type": "sprint-results",
+   "rows": 22
+  },
+  "results-race-miami-sprint-grid.html": {
+   "round": "1284",
+   "slug": "miami",
+   "type": "sprint-grid",
+   "rows": 22
+  },
+  "results-race-miami-pit-stops.html": {
+   "round": "1284",
+   "slug": "miami",
+   "type": "pit-stop-summary",
+   "rows": 21
+  },
+  "results-race-miami-starting-grid.html": {
+   "round": "1284",
+   "slug": "miami",
+   "type": "starting-grid",
+   "rows": 22
+  },
+  "results-race-miami-fastest-laps.html": {
+   "round": "1284",
+   "slug": "miami",
+   "type": "fastest-laps",
+   "rows": 22
+  },
+  "results-race-canada-sprint-qualifying.html": {
+   "round": "1285",
+   "slug": "canada",
+   "type": "sprint-qualifying",
+   "rows": 20
+  },
+  "results-race-canada-sprint.html": {
+   "round": "1285",
+   "slug": "canada",
+   "type": "sprint-results",
+   "rows": 22
+  },
+  "results-race-canada-sprint-grid.html": {
+   "round": "1285",
+   "slug": "canada",
+   "type": "sprint-grid",
+   "rows": 22
+  },
+  "results-race-canada-pit-stops.html": {
+   "round": "1285",
+   "slug": "canada",
+   "type": "pit-stop-summary",
+   "rows": 30
+  },
+  "results-race-canada-starting-grid.html": {
+   "round": "1285",
+   "slug": "canada",
+   "type": "starting-grid",
+   "rows": 22
+  },
+  "results-race-canada-fastest-laps.html": {
+   "round": "1285",
+   "slug": "canada",
+   "type": "fastest-laps",
+   "rows": 21
+  },
+  "results-race-monaco-pit-stops.html": {
+   "round": "1286",
+   "slug": "monaco",
+   "type": "pit-stop-summary",
+   "rows": 28
+  },
+  "results-race-monaco-starting-grid.html": {
+   "round": "1286",
+   "slug": "monaco",
+   "type": "starting-grid",
+   "rows": 22
+  },
+  "results-race-monaco-fastest-laps.html": {
+   "round": "1286",
+   "slug": "monaco",
+   "type": "fastest-laps",
+   "rows": 21
+  },
+  "results-race-barcelona-catalunya-pit-stops.html": {
+   "round": "1287",
+   "slug": "barcelona-catalunya",
+   "type": "pit-stop-summary",
+   "rows": 47
+  },
+  "results-race-barcelona-catalunya-starting-grid.html": {
+   "round": "1287",
+   "slug": "barcelona-catalunya",
+   "type": "starting-grid",
+   "rows": 22
+  },
+  "results-race-barcelona-catalunya-fastest-laps.html": {
+   "round": "1287",
+   "slug": "barcelona-catalunya",
+   "type": "fastest-laps",
+   "rows": 22
+  },
+  "results-race-austria-pit-stops.html": {
+   "round": "1288",
+   "slug": "austria",
+   "type": "pit-stop-summary",
+   "rows": 41
+  },
+  "results-race-austria-starting-grid.html": {
+   "round": "1288",
+   "slug": "austria",
+   "type": "starting-grid",
+   "rows": 22
+  },
+  "results-race-austria-fastest-laps.html": {
+   "round": "1288",
+   "slug": "austria",
+   "type": "fastest-laps",
+   "rows": 21
+  },
+  "results-race-great-britain-sprint-qualifying.html": {
+   "round": "1289",
+   "slug": "great-britain",
+   "type": "sprint-qualifying",
+   "rows": 22
+  },
+  "results-race-great-britain-sprint.html": {
+   "round": "1289",
+   "slug": "great-britain",
+   "type": "sprint-results",
+   "rows": 22
+  },
+  "results-race-great-britain-sprint-grid.html": {
+   "round": "1289",
+   "slug": "great-britain",
+   "type": "sprint-grid",
+   "rows": 22
+  },
+  "results-race-great-britain-pit-stops.html": {
+   "round": "1289",
+   "slug": "great-britain",
+   "type": "pit-stop-summary",
+   "rows": 50
+  },
+  "results-race-great-britain-starting-grid.html": {
+   "round": "1289",
+   "slug": "great-britain",
+   "type": "starting-grid",
+   "rows": 22
+  },
+  "results-race-great-britain-fastest-laps.html": {
+   "round": "1289",
+   "slug": "great-britain",
+   "type": "fastest-laps",
+   "rows": 22
+  },
+  "results-race-belgium-pit-stops.html": {
+   "round": "1290",
+   "slug": "belgium",
+   "type": "pit-stop-summary",
+   "rows": 28
+  },
+  "results-race-belgium-starting-grid.html": {
+   "round": "1290",
+   "slug": "belgium",
+   "type": "starting-grid",
+   "rows": 22
+  },
+  "results-race-belgium-fastest-laps.html": {
+   "round": "1290",
+   "slug": "belgium",
+   "type": "fastest-laps",
+   "rows": 21
+  },
+  "results-race-hungary-pit-stops.html": {
+   "round": "1291",
+   "slug": "hungary",
+   "type": "pit-stop-summary",
+   "rows": 44
+  },
+  "results-race-hungary-starting-grid.html": {
+   "round": "1291",
+   "slug": "hungary",
+   "type": "starting-grid",
+   "rows": 22
+  },
+  "results-race-hungary-fastest-laps.html": {
+   "round": "1291",
+   "slug": "hungary",
+   "type": "fastest-laps",
+   "rows": 22
+  },
+  "results-race-netherlands-sprint-qualifying.html": {
+   "round": "1292",
+   "slug": "netherlands",
+   "type": "sprint-qualifying",
+   "rows": 22
+  },
+  "results-race-netherlands-sprint.html": {
+   "round": "1292",
+   "slug": "netherlands",
+   "type": "sprint-results",
+   "rows": 22
+  },
+  "results-race-netherlands-sprint-grid.html": {
+   "round": "1292",
+   "slug": "netherlands",
+   "type": "sprint-grid",
+   "rows": 22
+  },
+  "results-race-netherlands-pit-stops.html": {
+   "round": "1292",
+   "slug": "netherlands",
+   "type": "pit-stop-summary",
+   "rows": 42
+  },
+  "results-race-netherlands-starting-grid.html": {
+   "round": "1292",
+   "slug": "netherlands",
+   "type": "starting-grid",
+   "rows": 22
+  },
+  "results-race-netherlands-fastest-laps.html": {
+   "round": "1292",
+   "slug": "netherlands",
+   "type": "fastest-laps",
+   "rows": 20
+  },
+  "results-race-italy-pit-stops.html": {
+   "round": "1293",
+   "slug": "italy",
+   "type": "pit-stop-summary",
+   "rows": 9
+  },
+  "results-race-italy-starting-grid.html": {
+   "round": "1293",
+   "slug": "italy",
+   "type": "starting-grid",
+   "rows": 22
+  },
+  "results-race-italy-fastest-laps.html": {
+   "round": "1293",
+   "slug": "italy",
+   "type": "fastest-laps",
+   "rows": 21
+  },
+  "results-race-spain-pit-stops.html": {
+   "round": "1294",
+   "slug": "spain",
+   "type": "pit-stop-summary",
+   "rows": 25
+  },
+  "results-race-spain-starting-grid.html": {
+   "round": "1294",
+   "slug": "spain",
+   "type": "starting-grid",
+   "rows": 22
+  },
+  "results-race-spain-fastest-laps.html": {
+   "round": "1294",
+   "slug": "spain",
+   "type": "fastest-laps",
+   "rows": 22
+  },
+  "results-race-azerbaijan-pit-stops.html": {
+   "round": "1295",
+   "slug": "azerbaijan",
+   "type": "pit-stop-summary",
+   "rows": 20
+  },
+  "results-race-azerbaijan-starting-grid.html": {
+   "round": "1295",
+   "slug": "azerbaijan",
+   "type": "starting-grid",
+   "rows": 22
+  },
+  "results-race-azerbaijan-fastest-laps.html": {
+   "round": "1295",
+   "slug": "azerbaijan",
+   "type": "fastest-laps",
+   "rows": 22
+  },
+  "results-race-singapore-sprint-qualifying.html": {
+   "round": "1296",
+   "slug": "singapore",
+   "type": "sprint-qualifying",
+   "rows": 22
+  },
+  "results-race-singapore-sprint.html": {
+   "round": "1296",
+   "slug": "singapore",
+   "type": "sprint-results",
+   "rows": 22
+  },
+  "results-race-singapore-sprint-grid.html": {
+   "round": "1296",
+   "slug": "singapore",
+   "type": "sprint-grid",
+   "rows": 22
+  },
+  "results-race-singapore-pit-stops.html": {
+   "round": "1296",
+   "slug": "singapore",
+   "type": "pit-stop-summary",
+   "rows": 25
+  },
+  "results-race-singapore-starting-grid.html": {
+   "round": "1296",
+   "slug": "singapore",
+   "type": "starting-grid",
+   "rows": 22
+  },
+  "results-race-singapore-fastest-laps.html": {
+   "round": "1296",
+   "slug": "singapore",
+   "type": "fastest-laps",
+   "rows": 22
+  },
+  "results-race-united-states-pit-stops.html": {
+   "round": "1297",
+   "slug": "united-states",
+   "type": "pit-stop-summary",
+   "rows": 32
+  },
+  "results-race-united-states-starting-grid.html": {
+   "round": "1297",
+   "slug": "united-states",
+   "type": "starting-grid",
+   "rows": 22
+  },
+  "results-race-united-states-fastest-laps.html": {
+   "round": "1297",
+   "slug": "united-states",
+   "type": "fastest-laps",
+   "rows": 22
+  },
+  "results-race-mexico-pit-stops.html": {
+   "round": "1298",
+   "slug": "mexico",
+   "type": "pit-stop-summary",
+   "rows": 34
+  },
+  "results-race-mexico-starting-grid.html": {
+   "round": "1298",
+   "slug": "mexico",
+   "type": "starting-grid",
+   "rows": 22
+  },
+  "results-race-mexico-fastest-laps.html": {
+   "round": "1298",
+   "slug": "mexico",
+   "type": "fastest-laps",
+   "rows": 22
+  },
+  "results-race-brazil-pit-stops.html": {
+   "round": "1299",
+   "slug": "brazil",
+   "type": "pit-stop-summary",
+   "rows": 57
+  },
+  "results-race-brazil-starting-grid.html": {
+   "round": "1299",
+   "slug": "brazil",
+   "type": "starting-grid",
+   "rows": 22
+  },
+  "results-race-brazil-fastest-laps.html": {
+   "round": "1299",
+   "slug": "brazil",
+   "type": "fastest-laps",
+   "rows": 21
+  },
+  "results-race-las-vegas-pit-stops.html": {
+   "round": "1300",
+   "slug": "las-vegas",
+   "type": "pit-stop-summary",
+   "rows": 23
+  },
+  "results-race-las-vegas-starting-grid.html": {
+   "round": "1300",
+   "slug": "las-vegas",
+   "type": "starting-grid",
+   "rows": 22
+  },
+  "results-race-las-vegas-fastest-laps.html": {
+   "round": "1300",
+   "slug": "las-vegas",
+   "type": "fastest-laps",
+   "rows": 21
+  },
+  "results-race-qatar-pit-stops.html": {
+   "round": "1301",
+   "slug": "qatar",
+   "type": "pit-stop-summary",
+   "rows": 41
+  },
+  "results-race-qatar-starting-grid.html": {
+   "round": "1301",
+   "slug": "qatar",
+   "type": "starting-grid",
+   "rows": 22
+  },
+  "results-race-qatar-fastest-laps.html": {
+   "round": "1301",
+   "slug": "qatar",
+   "type": "fastest-laps",
+   "rows": 22
+  },
+  "results-race-abu-dhabi-pit-stops.html": {
+   "round": "1302",
+   "slug": "abu-dhabi",
+   "type": "pit-stop-summary",
+   "rows": 36
+  },
+  "results-race-abu-dhabi-starting-grid.html": {
+   "round": "1302",
+   "slug": "abu-dhabi",
+   "type": "starting-grid",
+   "rows": 22
+  },
+  "results-race-abu-dhabi-fastest-laps.html": {
+   "round": "1302",
+   "slug": "abu-dhabi",
+   "type": "fastest-laps",
+   "rows": 21
+  },
+  "results-race-bahrain-pit-stops.html": {
+   "round": "1308",
+   "slug": "bahrain",
+   "type": "pit-stop-summary",
+   "rows": 72
+  },
+  "results-race-bahrain-starting-grid.html": {
+   "round": "1308",
+   "slug": "bahrain",
+   "type": "starting-grid",
+   "rows": 22
+  },
+  "results-race-bahrain-fastest-laps.html": {
+   "round": "1308",
+   "slug": "bahrain",
+   "type": "fastest-laps",
+   "rows": 22
+  }
+ }
+}
