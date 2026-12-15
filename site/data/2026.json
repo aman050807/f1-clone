@@ -1,0 +1,494 @@
+{
+ "season": 2026,
+ "drivers": [
+  {
+   "position": "1",
+   "name": "Kimi Antonelli",
+   "code": "ANT",
+   "nationality": "ITA",
+   "team": "Mercedes",
+   "points": "442"
+  },
+  {
+   "position": "2",
+   "name": "Max Verstappen",
+   "code": "VER",
+   "nationality": "NED",
+   "team": "Red Bull Racing",
+   "points": "341"
+  },
+  {
+   "position": "3",
+   "name": "George Russell",
+   "code": "RUS",
+   "nationality": "GBR",
+   "team": "Mercedes",
+   "points": "294"
+  },
+  {
+   "position": "4",
+   "name": "Lando Norris",
+   "code": "NOR",
+   "nationality": "GBR",
+   "team": "McLaren",
+   "points": "284"
+  },
+  {
+   "position": "5",
+   "name": "Lewis Hamilton",
+   "code": "HAM",
+   "nationality": "GBR",
+   "team": "Ferrari",
+   "points": "283"
+  },
+  {
+   "position": "6",
+   "name": "Charles Leclerc",
+   "code": "LEC",
+   "nationality": "MON",
+   "team": "Ferrari",
+   "points": "262"
+  },
+  {
+   "position": "7",
+   "name": "Oscar Piastri",
+   "code": "PIA",
+   "nationality": "AUS",
+   "team": "McLaren",
+   "points": "200"
+  },
+  {
+   "position": "8",
+   "name": "Isack Hadjar",
+   "code": "HAD",
+   "nationality": "FRA",
+   "team": "Red Bull Racing",
+   "points": "130"
+  },
+  {
+   "position": "9",
+   "name": "Liam Lawson",
+   "code": "LAW",
+   "nationality": "NZL",
+   "team": "Racing Bulls",
+   "points": "91"
+  },
+  {
+   "position": "10",
+   "name": "Pierre Gasly",
+   "code": "GAS",
+   "nationality": "FRA",
+   "team": "Alpine",
+   "points": "54"
+  },
+  {
+   "position": "11",
+   "name": "Arvid Lindblad",
+   "code": "LIN",
+   "nationality": "GBR",
+   "team": "Racing Bulls",
+   "points": "38"
+  },
+  {
+   "position": "12",
+   "name": "Franco Colapinto",
+   "code": "COL",
+   "nationality": "ARG",
+   "team": "Alpine",
+   "points": "35"
+  },
+  {
+   "position": "13",
+   "name": "Oliver Bearman",
+   "code": "BEA",
+   "nationality": "GBR",
+   "team": "Haas F1 Team",
+   "points": "24"
+  },
+  {
+   "position": "14",
+   "name": "Gabriel Bortoleto",
+   "code": "BOR",
+   "nationality": "BRA",
+   "team": "Audi",
+   "points": "15"
+  },
+  {
+   "position": "15",
+   "name": "Nico Hulkenberg",
+   "code": "HUL",
+   "nationality": "GER",
+   "team": "Audi",
+   "points": "14"
+  },
+  {
+   "position": "16",
+   "name": "Carlos Sainz",
+   "code": "SAI",
+   "nationality": "ESP",
+   "team": "Williams",
+   "points": "11"
+  },
+  {
+   "position": "17",
+   "name": "Esteban Ocon",
+   "code": "OCO",
+   "nationality": "FRA",
+   "team": "Haas F1 Team",
+   "points": "7"
+  },
+  {
+   "position": "18",
+   "name": "Fernando Alonso",
+   "code": "ALO",
+   "nationality": "ESP",
+   "team": "Aston Martin",
+   "points": "7"
+  },
+  {
+   "position": "19",
+   "name": "Alexander Albon",
+   "code": "ALB",
+   "nationality": "THA",
+   "team": "Williams",
+   "points": "5"
+  },
+  {
+   "position": "20",
+   "name": "Yuki Tsunoda",
+   "code": "TSU",
+   "nationality": "JPN",
+   "team": "Racing Bulls",
+   "points": "1"
+  },
+  {
+   "position": "21",
+   "name": "Ryo Hirakawa",
+   "code": "HIR",
+   "nationality": "JPN",
+   "team": "Haas F1 Team",
+   "points": "1"
+  },
+  {
+   "position": "22",
+   "name": "Lance Stroll",
+   "code": "STR",
+   "nationality": "CAN",
+   "team": "Aston Martin",
+   "points": "0"
+  },
+  {
+   "position": "23",
+   "name": "Valtteri Bottas",
+   "code": "BOT",
+   "nationality": "FIN",
+   "team": "Cadillac",
+   "points": "0"
+  },
+  {
+   "position": "24",
+   "name": "Sergio Perez",
+   "code": "PER",
+   "nationality": "MEX",
+   "team": "Cadillac",
+   "points": "0"
+  },
+  {
+   "position": "25",
+   "name": "Rafael Camara",
+   "code": "CAM",
+   "nationality": "BRA",
+   "team": "Haas F1 Team",
+   "points": "0"
+  }
+ ],
+ "teams": [
+  {
+   "position": "1",
+   "name": "Mercedes",
+   "points": "736"
+  },
+  {
+   "position": "2",
+   "name": "Ferrari",
+   "points": "545"
+  },
+  {
+   "position": "3",
+   "name": "Red Bull Racing",
+   "points": "485"
+  },
+  {
+   "position": "4",
+   "name": "McLaren",
+   "points": "484"
+  },
+  {
+   "position": "5",
+   "name": "Racing Bulls",
+   "points": "116"
+  },
+  {
+   "position": "6",
+   "name": "Alpine",
+   "points": "89"
+  },
+  {
+   "position": "7",
+   "name": "Haas F1 Team",
+   "points": "32"
+  },
+  {
+   "position": "8",
+   "name": "Audi",
+   "points": "29"
+  },
+  {
+   "position": "9",
+   "name": "Williams",
+   "points": "16"
+  },
+  {
+   "position": "10",
+   "name": "Aston Martin",
+   "points": "7"
+  },
+  {
+   "position": "11",
+   "name": "Cadillac",
+   "points": "0"
+  }
+ ],
+ "calendar": [
+  {
+   "grand_prix": "Australia",
+   "date": "08 Mar",
+   "winner": "George Russell RUS",
+   "team": "Mercedes",
+   "laps": "58",
+   "time": "1:23:06.801",
+   "race_page": "results-race-australia.html",
+   "slug": "australia"
+  },
+  {
+   "grand_prix": "China",
+   "date": "15 Mar",
+   "winner": "Kimi Antonelli ANT",
+   "team": "Mercedes",
+   "laps": "56",
+   "time": "1:33:15.607",
+   "race_page": "results-race-china.html",
+   "slug": "china"
+  },
+  {
+   "grand_prix": "Japan",
+   "date": "29 Mar",
+   "winner": "Kimi Antonelli ANT",
+   "team": "Mercedes",
+   "laps": "53",
+   "time": "1:28:03.403",
+   "race_page": "results-race-japan.html",
+   "slug": "japan"
+  },
+  {
+   "grand_prix": "Miami",
+   "date": "03 May",
+   "winner": "Kimi Antonelli ANT",
+   "team": "Mercedes",
+   "laps": "57",
+   "time": "1:33:19.273",
+   "race_page": "results-race-miami.html",
+   "slug": "miami"
+  },
+  {
+   "grand_prix": "Canada",
+   "date": "24 May",
+   "winner": "Kimi Antonelli ANT",
+   "team": "Mercedes",
+   "laps": "68",
+   "time": "1:28:15.758",
+   "race_page": "results-race-canada.html",
+   "slug": "canada"
+  },
+  {
+   "grand_prix": "Monaco",
+   "date": "07 Jun",
+   "winner": "Kimi Antonelli ANT",
+   "team": "Mercedes",
+   "laps": "78",
+   "time": "2:23:31.243",
+   "race_page": "results-race-monaco.html",
+   "slug": "monaco"
+  },
+  {
+   "grand_prix": "Barcelona-Catalunya",
+   "date": "14 Jun",
+   "winner": "Lewis Hamilton HAM",
+   "team": "Ferrari",
+   "laps": "66",
+   "time": "1:32:28.105",
+   "race_page": "results-race-barcelona-catalunya.html",
+   "slug": "barcelona-catalunya"
+  },
+  {
+   "grand_prix": "Austria",
+   "date": "28 Jun",
+   "winner": "George Russell RUS",
+   "team": "Mercedes",
+   "laps": "71",
+   "time": "1:26:37.979",
+   "race_page": "results-race-austria.html",
+   "slug": "austria"
+  },
+  {
+   "grand_prix": "Great Britain",
+   "date": "05 Jul",
+   "winner": "Charles Leclerc LEC",
+   "team": "Ferrari",
+   "laps": "52",
+   "time": "1:27:11.335",
+   "race_page": "results-race-great-britain.html",
+   "slug": "great-britain"
+  },
+  {
+   "grand_prix": "Belgium",
+   "date": "19 Jul",
+   "winner": "Kimi Antonelli ANT",
+   "team": "Mercedes",
+   "laps": "44",
+   "time": "1:24:42.479",
+   "race_page": "results-race-belgium.html",
+   "slug": "belgium"
+  },
+  {
+   "grand_prix": "Hungary",
+   "date": "26 Jul",
+   "winner": "Lando Norris NOR",
+   "team": "McLaren",
+   "laps": "70",
+   "time": "1:39:56.180",
+   "race_page": "results-race-hungary.html",
+   "slug": "hungary"
+  },
+  {
+   "grand_prix": "Netherlands",
+   "date": "23 Aug",
+   "winner": "Lando Norris NOR",
+   "team": "McLaren",
+   "laps": "72",
+   "time": "2:04:44.859",
+   "race_page": "results-race-netherlands.html",
+   "slug": "netherlands"
+  },
+  {
+   "grand_prix": "Italy",
+   "date": "06 Sep",
+   "winner": "Kimi Antonelli ANT",
+   "team": "Mercedes",
+   "laps": "53",
+   "time": "1:51:15.281",
+   "race_page": "results-race-italy.html",
+   "slug": "italy"
+  },
+  {
+   "grand_prix": "Spain",
+   "date": "13 Sep",
+   "winner": "Kimi Antonelli ANT",
+   "team": "Mercedes",
+   "laps": "57",
+   "time": "1:34:23.754",
+   "race_page": "results-race-spain.html",
+   "slug": "spain"
+  },
+  {
+   "grand_prix": "Azerbaijan",
+   "date": "26 Sep",
+   "winner": "George Russell RUS",
+   "team": "Mercedes",
+   "laps": "51",
+   "time": "1:38:02.143",
+   "race_page": "results-race-azerbaijan.html",
+   "slug": "azerbaijan"
+  },
+  {
+   "grand_prix": "Bahrain",
+   "date": "04 Oct",
+   "winner": "Max Verstappen VER",
+   "team": "Red Bull Racing",
+   "laps": "55",
+   "time": "1:47:14.808",
+   "race_page": "results-race-bahrain.html",
+   "slug": "bahrain"
+  },
+  {
+   "grand_prix": "Singapore",
+   "date": "11 Oct",
+   "winner": "Max Verstappen VER",
+   "team": "Red Bull Racing",
+   "laps": "62",
+   "time": "1:42:00.785",
+   "race_page": "results-race-singapore.html",
+   "slug": "singapore"
+  },
+  {
+   "grand_prix": "United States",
+   "date": "25 Oct",
+   "winner": "Kimi Antonelli ANT",
+   "team": "Mercedes",
+   "laps": "56",
+   "time": "1:35:16.650",
+   "race_page": "results-race-united-states.html",
+   "slug": "united-states"
+  },
+  {
+   "grand_prix": "Mexico",
+   "date": "01 Nov",
+   "winner": "Max Verstappen VER",
+   "team": "Red Bull Racing",
+   "laps": "71",
+   "time": "2:20:28.772",
+   "race_page": "results-race-mexico.html",
+   "slug": "mexico"
+  },
+  {
+   "grand_prix": "Brazil",
+   "date": "08 Nov",
+   "winner": "Lando Norris NOR",
+   "team": "McLaren",
+   "laps": "71",
+   "time": "1:35:23.504",
+   "race_page": "results-race-brazil.html",
+   "slug": "brazil"
+  },
+  {
+   "grand_prix": "Las Vegas",
+   "date": "21 Nov",
+   "winner": "Max Verstappen VER",
+   "team": "Red Bull Racing",
+   "laps": "50",
+   "time": "1:27:39.624",
+   "race_page": "results-race-las-vegas.html",
+   "slug": "las-vegas"
+  },
+  {
+   "grand_prix": "Qatar",
+   "date": "29 Nov",
+   "winner": "Kimi Antonelli ANT",
+   "team": "Mercedes",
+   "laps": "57",
+   "time": "1:23:58.209",
+   "race_page": "results-race-qatar.html",
+   "slug": "qatar"
+  },
+  {
+   "grand_prix": "Abu Dhabi",
+   "date": "06 Dec",
+   "winner": "Max Verstappen VER",
+   "team": "Red Bull Racing",
+   "laps": "58",
+   "time": "1:27:36.635",
+   "race_page": "results-race-abu-dhabi.html",
+   "slug": "abu-dhabi"
+  }
+ ]
+}
