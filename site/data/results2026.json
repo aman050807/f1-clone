@@ -1,0 +1,3594 @@
+{
+"alexander-albon": [
+{
+"date": "08 Mar",
+"gp": "Australia",
+"pos": "12",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "15 Mar",
+"gp": "China",
+"pos": "DNS",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "29 Mar",
+"gp": "Japan",
+"pos": "20",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "03 May",
+"gp": "Miami",
+"pos": "10",
+"pts": "1",
+"team": "Williams"
+},
+{
+"date": "24 May",
+"gp": "Canada",
+"pos": "DNF",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "07 Jun",
+"gp": "Monaco",
+"pos": "8",
+"pts": "4",
+"team": "Williams"
+},
+{
+"date": "14 Jun",
+"gp": "Barcelona-Catalunya",
+"pos": "NC",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "28 Jun",
+"gp": "Austria",
+"pos": "17",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "05 Jul",
+"gp": "Great Britain",
+"pos": "DNF",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "19 Jul",
+"gp": "Belgium",
+"pos": "15",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "26 Jul",
+"gp": "Hungary",
+"pos": "17",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "23 Aug",
+"gp": "Netherlands",
+"pos": "DNF",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "06 Sep",
+"gp": "Italy",
+"pos": "17",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "13 Sep",
+"gp": "Spain",
+"pos": "15",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "26 Sep",
+"gp": "Azerbaijan",
+"pos": "DNF",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "04 Oct",
+"gp": "Bahrain",
+"pos": "DNF",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "11 Oct",
+"gp": "Singapore",
+"pos": "DNF",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "25 Oct",
+"gp": "United States",
+"pos": "17",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "01 Nov",
+"gp": "Mexico",
+"pos": "11",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "08 Nov",
+"gp": "Brazil",
+"pos": "15",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "21 Nov",
+"gp": "Las Vegas",
+"pos": "DNS",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "29 Nov",
+"gp": "Qatar",
+"pos": "17",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "06 Dec",
+"gp": "Abu Dhabi",
+"pos": "17",
+"pts": "0",
+"team": "Williams"
+}
+],
+"arvid-lindblad": [
+{
+"date": "08 Mar",
+"gp": "Australia",
+"pos": "8",
+"pts": "4",
+"team": "Racing Bulls"
+},
+{
+"date": "15 Mar",
+"gp": "China",
+"pos": "12",
+"pts": "0",
+"team": "Racing Bulls"
+},
+{
+"date": "29 Mar",
+"gp": "Japan",
+"pos": "14",
+"pts": "0",
+"team": "Racing Bulls"
+},
+{
+"date": "03 May",
+"gp": "Miami",
+"pos": "14",
+"pts": "0",
+"team": "Racing Bulls"
+},
+{
+"date": "24 May",
+"gp": "Canada",
+"pos": "DNS",
+"pts": "1",
+"team": "Racing Bulls"
+},
+{
+"date": "07 Jun",
+"gp": "Monaco",
+"pos": "6",
+"pts": "8",
+"team": "Racing Bulls"
+},
+{
+"date": "14 Jun",
+"gp": "Barcelona-Catalunya",
+"pos": "9",
+"pts": "2",
+"team": "Racing Bulls"
+},
+{
+"date": "28 Jun",
+"gp": "Austria",
+"pos": "10",
+"pts": "1",
+"team": "Racing Bulls"
+},
+{
+"date": "05 Jul",
+"gp": "Great Britain",
+"pos": "7",
+"pts": "6",
+"team": "Racing Bulls"
+},
+{
+"date": "19 Jul",
+"gp": "Belgium",
+"pos": "9",
+"pts": "2",
+"team": "Racing Bulls"
+},
+{
+"date": "26 Jul",
+"gp": "Hungary",
+"pos": "10",
+"pts": "1",
+"team": "Racing Bulls"
+},
+{
+"date": "23 Aug",
+"gp": "Netherlands",
+"pos": "12",
+"pts": "0",
+"team": "Racing Bulls"
+},
+{
+"date": "06 Sep",
+"gp": "Italy",
+"pos": "8",
+"pts": "4",
+"team": "Racing Bulls"
+},
+{
+"date": "13 Sep",
+"gp": "Spain",
+"pos": "9",
+"pts": "2",
+"team": "Racing Bulls"
+},
+{
+"date": "26 Sep",
+"gp": "Azerbaijan",
+"pos": "7",
+"pts": "6",
+"team": "Racing Bulls"
+},
+{
+"date": "04 Oct",
+"gp": "Bahrain",
+"pos": "10",
+"pts": "1",
+"team": "Racing Bulls"
+},
+{
+"date": "11 Oct",
+"gp": "Singapore",
+"pos": "15",
+"pts": "0",
+"team": "Racing Bulls"
+},
+{
+"date": "25 Oct",
+"gp": "United States",
+"pos": "12",
+"pts": "0",
+"team": "Racing Bulls"
+},
+{
+"date": "01 Nov",
+"gp": "Mexico",
+"pos": "DNF",
+"pts": "0",
+"team": "Racing Bulls"
+},
+{
+"date": "08 Nov",
+"gp": "Brazil",
+"pos": "11",
+"pts": "0",
+"team": "Racing Bulls"
+},
+{
+"date": "21 Nov",
+"gp": "Las Vegas",
+"pos": "DNF",
+"pts": "0",
+"team": "Racing Bulls"
+},
+{
+"date": "29 Nov",
+"gp": "Qatar",
+"pos": "DNF",
+"pts": "0",
+"team": "Racing Bulls"
+},
+{
+"date": "06 Dec",
+"gp": "Abu Dhabi",
+"pos": "DNF",
+"pts": "0",
+"team": "Racing Bulls"
+}
+],
+"carlos-sainz": [
+{
+"date": "08 Mar",
+"gp": "Australia",
+"pos": "15",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "15 Mar",
+"gp": "China",
+"pos": "9",
+"pts": "2",
+"team": "Williams"
+},
+{
+"date": "29 Mar",
+"gp": "Japan",
+"pos": "15",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "03 May",
+"gp": "Miami",
+"pos": "9",
+"pts": "2",
+"team": "Williams"
+},
+{
+"date": "24 May",
+"gp": "Canada",
+"pos": "9",
+"pts": "2",
+"team": "Williams"
+},
+{
+"date": "07 Jun",
+"gp": "Monaco",
+"pos": "DNF",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "14 Jun",
+"gp": "Barcelona-Catalunya",
+"pos": "12",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "28 Jun",
+"gp": "Austria",
+"pos": "DNF",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "05 Jul",
+"gp": "Great Britain",
+"pos": "17",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "19 Jul",
+"gp": "Belgium",
+"pos": "16",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "26 Jul",
+"gp": "Hungary",
+"pos": "18",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "23 Aug",
+"gp": "Netherlands",
+"pos": "16",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "06 Sep",
+"gp": "Italy",
+"pos": "13",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "13 Sep",
+"gp": "Spain",
+"pos": "DNF",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "26 Sep",
+"gp": "Azerbaijan",
+"pos": "10",
+"pts": "1",
+"team": "Williams"
+},
+{
+"date": "04 Oct",
+"gp": "Bahrain",
+"pos": "17",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "11 Oct",
+"gp": "Singapore",
+"pos": "14",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "25 Oct",
+"gp": "United States",
+"pos": "18",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "01 Nov",
+"gp": "Mexico",
+"pos": "12",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "08 Nov",
+"gp": "Brazil",
+"pos": "19",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "21 Nov",
+"gp": "Las Vegas",
+"pos": "8",
+"pts": "4",
+"team": "Williams"
+},
+{
+"date": "29 Nov",
+"gp": "Qatar",
+"pos": "15",
+"pts": "0",
+"team": "Williams"
+},
+{
+"date": "06 Dec",
+"gp": "Abu Dhabi",
+"pos": "14",
+"pts": "0",
+"team": "Williams"
+}
+],
+"charles-leclerc": [
+{
+"date": "08 Mar",
+"gp": "Australia",
+"pos": "3",
+"pts": "15",
+"team": "Ferrari"
+},
+{
+"date": "15 Mar",
+"gp": "China",
+"pos": "4",
+"pts": "19",
+"team": "Ferrari"
+},
+{
+"date": "29 Mar",
+"gp": "Japan",
+"pos": "3",
+"pts": "15",
+"team": "Ferrari"
+},
+{
+"date": "03 May",
+"gp": "Miami",
+"pos": "8",
+"pts": "10",
+"team": "Ferrari"
+},
+{
+"date": "24 May",
+"gp": "Canada",
+"pos": "4",
+"pts": "16",
+"team": "Ferrari"
+},
+{
+"date": "07 Jun",
+"gp": "Monaco",
+"pos": "DNF",
+"pts": "0",
+"team": "Ferrari"
+},
+{
+"date": "14 Jun",
+"gp": "Barcelona-Catalunya",
+"pos": "DNF",
+"pts": "0",
+"team": "Ferrari"
+},
+{
+"date": "28 Jun",
+"gp": "Austria",
+"pos": "8",
+"pts": "4",
+"team": "Ferrari"
+},
+{
+"date": "05 Jul",
+"gp": "Great Britain",
+"pos": "1",
+"pts": "29",
+"team": "Ferrari"
+},
+{
+"date": "19 Jul",
+"gp": "Belgium",
+"pos": "2",
+"pts": "18",
+"team": "Ferrari"
+},
+{
+"date": "26 Jul",
+"gp": "Hungary",
+"pos": "4",
+"pts": "12",
+"team": "Ferrari"
+},
+{
+"date": "23 Aug",
+"gp": "Netherlands",
+"pos": "5",
+"pts": "17",
+"team": "Ferrari"
+},
+{
+"date": "06 Sep",
+"gp": "Italy",
+"pos": "DNF",
+"pts": "0",
+"team": "Ferrari"
+},
+{
+"date": "13 Sep",
+"gp": "Spain",
+"pos": "4",
+"pts": "12",
+"team": "Ferrari"
+},
+{
+"date": "26 Sep",
+"gp": "Azerbaijan",
+"pos": "4",
+"pts": "12",
+"team": "Ferrari"
+},
+{
+"date": "04 Oct",
+"gp": "Bahrain",
+"pos": "4",
+"pts": "12",
+"team": "Ferrari"
+},
+{
+"date": "11 Oct",
+"gp": "Singapore",
+"pos": "2",
+"pts": "24",
+"team": "Ferrari"
+},
+{
+"date": "25 Oct",
+"gp": "United States",
+"pos": "2",
+"pts": "18",
+"team": "Ferrari"
+},
+{
+"date": "01 Nov",
+"gp": "Mexico",
+"pos": "4",
+"pts": "12",
+"team": "Ferrari"
+},
+{
+"date": "08 Nov",
+"gp": "Brazil",
+"pos": "8",
+"pts": "4",
+"team": "Ferrari"
+},
+{
+"date": "21 Nov",
+"gp": "Las Vegas",
+"pos": "10",
+"pts": "1",
+"team": "Ferrari"
+},
+{
+"date": "29 Nov",
+"gp": "Qatar",
+"pos": "7",
+"pts": "6",
+"team": "Ferrari"
+},
+{
+"date": "06 Dec",
+"gp": "Abu Dhabi",
+"pos": "7",
+"pts": "6",
+"team": "Ferrari"
+}
+],
+"esteban-ocon": [
+{
+"date": "08 Mar",
+"gp": "Australia",
+"pos": "11",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "15 Mar",
+"gp": "China",
+"pos": "14",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "29 Mar",
+"gp": "Japan",
+"pos": "10",
+"pts": "1",
+"team": "Haas F1 Team"
+},
+{
+"date": "03 May",
+"gp": "Miami",
+"pos": "13",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "24 May",
+"gp": "Canada",
+"pos": "14",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "07 Jun",
+"gp": "Monaco",
+"pos": "9",
+"pts": "2",
+"team": "Haas F1 Team"
+},
+{
+"date": "14 Jun",
+"gp": "Barcelona-Catalunya",
+"pos": "13",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "28 Jun",
+"gp": "Austria",
+"pos": "16",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "05 Jul",
+"gp": "Great Britain",
+"pos": "13",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "19 Jul",
+"gp": "Belgium",
+"pos": "17",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "26 Jul",
+"gp": "Hungary",
+"pos": "16",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "23 Aug",
+"gp": "Netherlands",
+"pos": "DNF",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "06 Sep",
+"gp": "Italy",
+"pos": "16",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "13 Sep",
+"gp": "Spain",
+"pos": "11",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "26 Sep",
+"gp": "Azerbaijan",
+"pos": "8",
+"pts": "4",
+"team": "Haas F1 Team"
+},
+{
+"date": "04 Oct",
+"gp": "Bahrain",
+"pos": "15",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "11 Oct",
+"gp": "Singapore",
+"pos": "13",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "25 Oct",
+"gp": "United States",
+"pos": "14",
+"pts": "0",
+"team": "Haas F1 Team"
+}
+],
+"fernando-alonso": [
+{
+"date": "08 Mar",
+"gp": "Australia",
+"pos": "DNF",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "15 Mar",
+"gp": "China",
+"pos": "DNF",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "29 Mar",
+"gp": "Japan",
+"pos": "18",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "03 May",
+"gp": "Miami",
+"pos": "15",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "24 May",
+"gp": "Canada",
+"pos": "DNF",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "07 Jun",
+"gp": "Monaco",
+"pos": "10",
+"pts": "1",
+"team": "Aston Martin"
+},
+{
+"date": "14 Jun",
+"gp": "Barcelona-Catalunya",
+"pos": "DNF",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "28 Jun",
+"gp": "Austria",
+"pos": "18",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "05 Jul",
+"gp": "Great Britain",
+"pos": "18",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "19 Jul",
+"gp": "Belgium",
+"pos": "19",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "26 Jul",
+"gp": "Hungary",
+"pos": "14",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "23 Aug",
+"gp": "Netherlands",
+"pos": "9",
+"pts": "2",
+"team": "Aston Martin"
+},
+{
+"date": "06 Sep",
+"gp": "Italy",
+"pos": "DNF",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "13 Sep",
+"gp": "Spain",
+"pos": "17",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "26 Sep",
+"gp": "Azerbaijan",
+"pos": "DNF",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "04 Oct",
+"gp": "Bahrain",
+"pos": "8",
+"pts": "4",
+"team": "Aston Martin"
+},
+{
+"date": "11 Oct",
+"gp": "Singapore",
+"pos": "16",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "25 Oct",
+"gp": "United States",
+"pos": "16",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "01 Nov",
+"gp": "Mexico",
+"pos": "DNF",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "08 Nov",
+"gp": "Brazil",
+"pos": "12",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "21 Nov",
+"gp": "Las Vegas",
+"pos": "DNF",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "29 Nov",
+"gp": "Qatar",
+"pos": "DNF",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "06 Dec",
+"gp": "Abu Dhabi",
+"pos": "16",
+"pts": "0",
+"team": "Aston Martin"
+}
+],
+"franco-colapinto": [
+{
+"date": "08 Mar",
+"gp": "Australia",
+"pos": "14",
+"pts": "0",
+"team": "Alpine"
+},
+{
+"date": "15 Mar",
+"gp": "China",
+"pos": "10",
+"pts": "1",
+"team": "Alpine"
+},
+{
+"date": "29 Mar",
+"gp": "Japan",
+"pos": "16",
+"pts": "0",
+"team": "Alpine"
+},
+{
+"date": "03 May",
+"gp": "Miami",
+"pos": "7",
+"pts": "6",
+"team": "Alpine"
+},
+{
+"date": "24 May",
+"gp": "Canada",
+"pos": "6",
+"pts": "8",
+"team": "Alpine"
+},
+{
+"date": "07 Jun",
+"gp": "Monaco",
+"pos": "14",
+"pts": "0",
+"team": "Alpine"
+},
+{
+"date": "14 Jun",
+"gp": "Barcelona-Catalunya",
+"pos": "10",
+"pts": "1",
+"team": "Alpine"
+},
+{
+"date": "28 Jun",
+"gp": "Austria",
+"pos": "15",
+"pts": "0",
+"team": "Alpine"
+},
+{
+"date": "05 Jul",
+"gp": "Great Britain",
+"pos": "9",
+"pts": "2",
+"team": "Alpine"
+},
+{
+"date": "19 Jul",
+"gp": "Belgium",
+"pos": "10",
+"pts": "1",
+"team": "Alpine"
+},
+{
+"date": "26 Jul",
+"gp": "Hungary",
+"pos": "15",
+"pts": "0",
+"team": "Alpine"
+},
+{
+"date": "23 Aug",
+"gp": "Netherlands",
+"pos": "14",
+"pts": "0",
+"team": "Alpine"
+},
+{
+"date": "06 Sep",
+"gp": "Italy",
+"pos": "9",
+"pts": "2",
+"team": "Alpine"
+},
+{
+"date": "13 Sep",
+"gp": "Spain",
+"pos": "7",
+"pts": "6",
+"team": "Alpine"
+},
+{
+"date": "26 Sep",
+"gp": "Azerbaijan",
+"pos": "DNF",
+"pts": "0",
+"team": "Alpine"
+},
+{
+"date": "04 Oct",
+"gp": "Bahrain",
+"pos": "13",
+"pts": "0",
+"team": "Alpine"
+},
+{
+"date": "11 Oct",
+"gp": "Singapore",
+"pos": "DNF",
+"pts": "0",
+"team": "Alpine"
+},
+{
+"date": "25 Oct",
+"gp": "United States",
+"pos": "DNF",
+"pts": "0",
+"team": "Alpine"
+},
+{
+"date": "01 Nov",
+"gp": "Mexico",
+"pos": "15",
+"pts": "0",
+"team": "Alpine"
+},
+{
+"date": "08 Nov",
+"gp": "Brazil",
+"pos": "13",
+"pts": "0",
+"team": "Alpine"
+},
+{
+"date": "21 Nov",
+"gp": "Las Vegas",
+"pos": "6",
+"pts": "8",
+"team": "Alpine"
+},
+{
+"date": "29 Nov",
+"gp": "Qatar",
+"pos": "13",
+"pts": "0",
+"team": "Alpine"
+},
+{
+"date": "06 Dec",
+"gp": "Abu Dhabi",
+"pos": "11",
+"pts": "0",
+"team": "Alpine"
+}
+],
+"gabriel-bortoleto": [
+{
+"date": "08 Mar",
+"gp": "Australia",
+"pos": "9",
+"pts": "2",
+"team": "Audi"
+},
+{
+"date": "15 Mar",
+"gp": "China",
+"pos": "DNS",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "29 Mar",
+"gp": "Japan",
+"pos": "13",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "03 May",
+"gp": "Miami",
+"pos": "12",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "24 May",
+"gp": "Canada",
+"pos": "13",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "07 Jun",
+"gp": "Monaco",
+"pos": "11",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "14 Jun",
+"gp": "Barcelona-Catalunya",
+"pos": "11",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "28 Jun",
+"gp": "Austria",
+"pos": "11",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "05 Jul",
+"gp": "Great Britain",
+"pos": "8",
+"pts": "4",
+"team": "Audi"
+},
+{
+"date": "19 Jul",
+"gp": "Belgium",
+"pos": "8",
+"pts": "4",
+"team": "Audi"
+},
+{
+"date": "26 Jul",
+"gp": "Hungary",
+"pos": "11",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "23 Aug",
+"gp": "Netherlands",
+"pos": "13",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "06 Sep",
+"gp": "Italy",
+"pos": "11",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "13 Sep",
+"gp": "Spain",
+"pos": "13",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "26 Sep",
+"gp": "Azerbaijan",
+"pos": "15",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "04 Oct",
+"gp": "Bahrain",
+"pos": "18",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "11 Oct",
+"gp": "Singapore",
+"pos": "DNF",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "25 Oct",
+"gp": "United States",
+"pos": "13",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "01 Nov",
+"gp": "Mexico",
+"pos": "8",
+"pts": "4",
+"team": "Audi"
+},
+{
+"date": "08 Nov",
+"gp": "Brazil",
+"pos": "16",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "21 Nov",
+"gp": "Las Vegas",
+"pos": "12",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "29 Nov",
+"gp": "Qatar",
+"pos": "10",
+"pts": "1",
+"team": "Audi"
+},
+{
+"date": "06 Dec",
+"gp": "Abu Dhabi",
+"pos": "DNF",
+"pts": "0",
+"team": "Audi"
+}
+],
+"george-russell": [
+{
+"date": "08 Mar",
+"gp": "Australia",
+"pos": "1",
+"pts": "25",
+"team": "Mercedes"
+},
+{
+"date": "15 Mar",
+"gp": "China",
+"pos": "2",
+"pts": "26",
+"team": "Mercedes"
+},
+{
+"date": "29 Mar",
+"gp": "Japan",
+"pos": "4",
+"pts": "12",
+"team": "Mercedes"
+},
+{
+"date": "03 May",
+"gp": "Miami",
+"pos": "4",
+"pts": "17",
+"team": "Mercedes"
+},
+{
+"date": "24 May",
+"gp": "Canada",
+"pos": "DNF",
+"pts": "8",
+"team": "Mercedes"
+},
+{
+"date": "07 Jun",
+"gp": "Monaco",
+"pos": "12",
+"pts": "0",
+"team": "Mercedes"
+},
+{
+"date": "14 Jun",
+"gp": "Barcelona-Catalunya",
+"pos": "2",
+"pts": "18",
+"team": "Mercedes"
+},
+{
+"date": "28 Jun",
+"gp": "Austria",
+"pos": "1",
+"pts": "25",
+"team": "Mercedes"
+},
+{
+"date": "05 Jul",
+"gp": "Great Britain",
+"pos": "2",
+"pts": "23",
+"team": "Mercedes"
+},
+{
+"date": "19 Jul",
+"gp": "Belgium",
+"pos": "DNF",
+"pts": "0",
+"team": "Mercedes"
+},
+{
+"date": "26 Jul",
+"gp": "Hungary",
+"pos": "7",
+"pts": "6",
+"team": "Mercedes"
+},
+{
+"date": "23 Aug",
+"gp": "Netherlands",
+"pos": "3",
+"pts": "23",
+"team": "Mercedes"
+},
+{
+"date": "06 Sep",
+"gp": "Italy",
+"pos": "2",
+"pts": "18",
+"team": "Mercedes"
+},
+{
+"date": "13 Sep",
+"gp": "Spain",
+"pos": "5",
+"pts": "10",
+"team": "Mercedes"
+},
+{
+"date": "26 Sep",
+"gp": "Azerbaijan",
+"pos": "1",
+"pts": "25",
+"team": "Mercedes"
+},
+{
+"date": "04 Oct",
+"gp": "Bahrain",
+"pos": "DNF",
+"pts": "0",
+"team": "Mercedes"
+},
+{
+"date": "11 Oct",
+"gp": "Singapore",
+"pos": "9",
+"pts": "2",
+"team": "Mercedes"
+},
+{
+"date": "25 Oct",
+"gp": "United States",
+"pos": "8",
+"pts": "4",
+"team": "Mercedes"
+},
+{
+"date": "01 Nov",
+"gp": "Mexico",
+"pos": "6",
+"pts": "8",
+"team": "Mercedes"
+},
+{
+"date": "08 Nov",
+"gp": "Brazil",
+"pos": "4",
+"pts": "12",
+"team": "Mercedes"
+},
+{
+"date": "21 Nov",
+"gp": "Las Vegas",
+"pos": "9",
+"pts": "2",
+"team": "Mercedes"
+},
+{
+"date": "29 Nov",
+"gp": "Qatar",
+"pos": "2",
+"pts": "18",
+"team": "Mercedes"
+},
+{
+"date": "06 Dec",
+"gp": "Abu Dhabi",
+"pos": "4",
+"pts": "12",
+"team": "Mercedes"
+}
+],
+"isack-hadjar": [
+{
+"date": "08 Mar",
+"gp": "Australia",
+"pos": "DNF",
+"pts": "0",
+"team": "Red Bull Racing"
+},
+{
+"date": "15 Mar",
+"gp": "China",
+"pos": "8",
+"pts": "4",
+"team": "Red Bull Racing"
+},
+{
+"date": "29 Mar",
+"gp": "Japan",
+"pos": "12",
+"pts": "0",
+"team": "Red Bull Racing"
+},
+{
+"date": "03 May",
+"gp": "Miami",
+"pos": "DNF",
+"pts": "0",
+"team": "Red Bull Racing"
+},
+{
+"date": "24 May",
+"gp": "Canada",
+"pos": "5",
+"pts": "10",
+"team": "Red Bull Racing"
+},
+{
+"date": "07 Jun",
+"gp": "Monaco",
+"pos": "3",
+"pts": "15",
+"team": "Red Bull Racing"
+},
+{
+"date": "14 Jun",
+"gp": "Barcelona-Catalunya",
+"pos": "6",
+"pts": "8",
+"team": "Red Bull Racing"
+},
+{
+"date": "28 Jun",
+"gp": "Austria",
+"pos": "6",
+"pts": "8",
+"team": "Red Bull Racing"
+},
+{
+"date": "05 Jul",
+"gp": "Great Britain",
+"pos": "5",
+"pts": "10",
+"team": "Red Bull Racing"
+},
+{
+"date": "19 Jul",
+"gp": "Belgium",
+"pos": "6",
+"pts": "8",
+"team": "Red Bull Racing"
+},
+{
+"date": "26 Jul",
+"gp": "Hungary",
+"pos": "6",
+"pts": "8",
+"team": "Red Bull Racing"
+},
+{
+"date": "26 Sep",
+"gp": "Azerbaijan",
+"pos": "3",
+"pts": "15",
+"team": "Red Bull Racing"
+},
+{
+"date": "04 Oct",
+"gp": "Bahrain",
+"pos": "5",
+"pts": "10",
+"team": "Red Bull Racing"
+},
+{
+"date": "11 Oct",
+"gp": "Singapore",
+"pos": "10",
+"pts": "1",
+"team": "Red Bull Racing"
+},
+{
+"date": "25 Oct",
+"gp": "United States",
+"pos": "6",
+"pts": "8",
+"team": "Red Bull Racing"
+},
+{
+"date": "01 Nov",
+"gp": "Mexico",
+"pos": "9",
+"pts": "2",
+"team": "Red Bull Racing"
+},
+{
+"date": "08 Nov",
+"gp": "Brazil",
+"pos": "3",
+"pts": "15",
+"team": "Red Bull Racing"
+},
+{
+"date": "21 Nov",
+"gp": "Las Vegas",
+"pos": "15",
+"pts": "0",
+"team": "Red Bull Racing"
+},
+{
+"date": "29 Nov",
+"gp": "Qatar",
+"pos": "8",
+"pts": "4",
+"team": "Red Bull Racing"
+},
+{
+"date": "06 Dec",
+"gp": "Abu Dhabi",
+"pos": "8",
+"pts": "4",
+"team": "Red Bull Racing"
+}
+],
+"kimi-antonelli": [
+{
+"date": "08 Mar",
+"gp": "Australia",
+"pos": "2",
+"pts": "18",
+"team": "Mercedes"
+},
+{
+"date": "15 Mar",
+"gp": "China",
+"pos": "1",
+"pts": "29",
+"team": "Mercedes"
+},
+{
+"date": "29 Mar",
+"gp": "Japan",
+"pos": "1",
+"pts": "25",
+"team": "Mercedes"
+},
+{
+"date": "03 May",
+"gp": "Miami",
+"pos": "1",
+"pts": "28",
+"team": "Mercedes"
+},
+{
+"date": "24 May",
+"gp": "Canada",
+"pos": "1",
+"pts": "31",
+"team": "Mercedes"
+},
+{
+"date": "07 Jun",
+"gp": "Monaco",
+"pos": "1",
+"pts": "25",
+"team": "Mercedes"
+},
+{
+"date": "14 Jun",
+"gp": "Barcelona-Catalunya",
+"pos": "DNF",
+"pts": "0",
+"team": "Mercedes"
+},
+{
+"date": "28 Jun",
+"gp": "Austria",
+"pos": "3",
+"pts": "15",
+"team": "Mercedes"
+},
+{
+"date": "05 Jul",
+"gp": "Great Britain",
+"pos": "15",
+"pts": "8",
+"team": "Mercedes"
+},
+{
+"date": "19 Jul",
+"gp": "Belgium",
+"pos": "1",
+"pts": "25",
+"team": "Mercedes"
+},
+{
+"date": "26 Jul",
+"gp": "Hungary",
+"pos": "3",
+"pts": "15",
+"team": "Mercedes"
+},
+{
+"date": "23 Aug",
+"gp": "Netherlands",
+"pos": "2",
+"pts": "23",
+"team": "Mercedes"
+},
+{
+"date": "06 Sep",
+"gp": "Italy",
+"pos": "1",
+"pts": "25",
+"team": "Mercedes"
+},
+{
+"date": "13 Sep",
+"gp": "Spain",
+"pos": "1",
+"pts": "25",
+"team": "Mercedes"
+},
+{
+"date": "26 Sep",
+"gp": "Azerbaijan",
+"pos": "5",
+"pts": "10",
+"team": "Mercedes"
+},
+{
+"date": "04 Oct",
+"gp": "Bahrain",
+"pos": "2",
+"pts": "18",
+"team": "Mercedes"
+},
+{
+"date": "11 Oct",
+"gp": "Singapore",
+"pos": "3",
+"pts": "20",
+"team": "Mercedes"
+},
+{
+"date": "25 Oct",
+"gp": "United States",
+"pos": "1",
+"pts": "25",
+"team": "Mercedes"
+},
+{
+"date": "01 Nov",
+"gp": "Mexico",
+"pos": "3",
+"pts": "15",
+"team": "Mercedes"
+},
+{
+"date": "08 Nov",
+"gp": "Brazil",
+"pos": "5",
+"pts": "10",
+"team": "Mercedes"
+},
+{
+"date": "21 Nov",
+"gp": "Las Vegas",
+"pos": "4",
+"pts": "12",
+"team": "Mercedes"
+},
+{
+"date": "29 Nov",
+"gp": "Qatar",
+"pos": "1",
+"pts": "25",
+"team": "Mercedes"
+},
+{
+"date": "06 Dec",
+"gp": "Abu Dhabi",
+"pos": "3",
+"pts": "15",
+"team": "Mercedes"
+}
+],
+"lance-stroll": [
+{
+"date": "08 Mar",
+"gp": "Australia",
+"pos": "NC",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "15 Mar",
+"gp": "China",
+"pos": "DNF",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "29 Mar",
+"gp": "Japan",
+"pos": "DNF",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "03 May",
+"gp": "Miami",
+"pos": "17",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "24 May",
+"gp": "Canada",
+"pos": "15",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "07 Jun",
+"gp": "Monaco",
+"pos": "DNF",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "14 Jun",
+"gp": "Barcelona-Catalunya",
+"pos": "DNF",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "28 Jun",
+"gp": "Austria",
+"pos": "DNF",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "05 Jul",
+"gp": "Great Britain",
+"pos": "19",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "19 Jul",
+"gp": "Belgium",
+"pos": "DNF",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "26 Jul",
+"gp": "Hungary",
+"pos": "13",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "23 Aug",
+"gp": "Netherlands",
+"pos": "DNF",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "06 Sep",
+"gp": "Italy",
+"pos": "DNF",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "13 Sep",
+"gp": "Spain",
+"pos": "DNF",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "26 Sep",
+"gp": "Azerbaijan",
+"pos": "DNF",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "04 Oct",
+"gp": "Bahrain",
+"pos": "12",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "11 Oct",
+"gp": "Singapore",
+"pos": "DNF",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "25 Oct",
+"gp": "United States",
+"pos": "15",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "01 Nov",
+"gp": "Mexico",
+"pos": "DNF",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "08 Nov",
+"gp": "Brazil",
+"pos": "DNF",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "21 Nov",
+"gp": "Las Vegas",
+"pos": "17",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "29 Nov",
+"gp": "Qatar",
+"pos": "DNF",
+"pts": "0",
+"team": "Aston Martin"
+},
+{
+"date": "06 Dec",
+"gp": "Abu Dhabi",
+"pos": "18",
+"pts": "0",
+"team": "Aston Martin"
+}
+],
+"lando-norris": [
+{
+"date": "08 Mar",
+"gp": "Australia",
+"pos": "5",
+"pts": "10",
+"team": "McLaren"
+},
+{
+"date": "15 Mar",
+"gp": "China",
+"pos": "DNS",
+"pts": "5",
+"team": "McLaren"
+},
+{
+"date": "29 Mar",
+"gp": "Japan",
+"pos": "5",
+"pts": "10",
+"team": "McLaren"
+},
+{
+"date": "03 May",
+"gp": "Miami",
+"pos": "2",
+"pts": "26",
+"team": "McLaren"
+},
+{
+"date": "24 May",
+"gp": "Canada",
+"pos": "DNF",
+"pts": "7",
+"team": "McLaren"
+},
+{
+"date": "07 Jun",
+"gp": "Monaco",
+"pos": "DNF",
+"pts": "0",
+"team": "McLaren"
+},
+{
+"date": "14 Jun",
+"gp": "Barcelona-Catalunya",
+"pos": "3",
+"pts": "15",
+"team": "McLaren"
+},
+{
+"date": "28 Jun",
+"gp": "Austria",
+"pos": "7",
+"pts": "6",
+"team": "McLaren"
+},
+{
+"date": "05 Jul",
+"gp": "Great Britain",
+"pos": "4",
+"pts": "18",
+"team": "McLaren"
+},
+{
+"date": "19 Jul",
+"gp": "Belgium",
+"pos": "7",
+"pts": "6",
+"team": "McLaren"
+},
+{
+"date": "26 Jul",
+"gp": "Hungary",
+"pos": "1",
+"pts": "25",
+"team": "McLaren"
+},
+{
+"date": "23 Aug",
+"gp": "Netherlands",
+"pos": "1",
+"pts": "31",
+"team": "McLaren"
+},
+{
+"date": "06 Sep",
+"gp": "Italy",
+"pos": "4",
+"pts": "12",
+"team": "McLaren"
+},
+{
+"date": "13 Sep",
+"gp": "Spain",
+"pos": "3",
+"pts": "15",
+"team": "McLaren"
+},
+{
+"date": "26 Sep",
+"gp": "Azerbaijan",
+"pos": "DNF",
+"pts": "0",
+"team": "McLaren"
+},
+{
+"date": "04 Oct",
+"gp": "Bahrain",
+"pos": "9",
+"pts": "2",
+"team": "McLaren"
+},
+{
+"date": "11 Oct",
+"gp": "Singapore",
+"pos": "4",
+"pts": "13",
+"team": "McLaren"
+},
+{
+"date": "25 Oct",
+"gp": "United States",
+"pos": "5",
+"pts": "10",
+"team": "McLaren"
+},
+{
+"date": "01 Nov",
+"gp": "Mexico",
+"pos": "5",
+"pts": "10",
+"team": "McLaren"
+},
+{
+"date": "08 Nov",
+"gp": "Brazil",
+"pos": "1",
+"pts": "25",
+"team": "McLaren"
+},
+{
+"date": "21 Nov",
+"gp": "Las Vegas",
+"pos": "2",
+"pts": "18",
+"team": "McLaren"
+},
+{
+"date": "29 Nov",
+"gp": "Qatar",
+"pos": "5",
+"pts": "10",
+"team": "McLaren"
+},
+{
+"date": "06 Dec",
+"gp": "Abu Dhabi",
+"pos": "5",
+"pts": "10",
+"team": "McLaren"
+}
+],
+"lewis-hamilton": [
+{
+"date": "08 Mar",
+"gp": "Australia",
+"pos": "4",
+"pts": "12",
+"team": "Ferrari"
+},
+{
+"date": "15 Mar",
+"gp": "China",
+"pos": "3",
+"pts": "21",
+"team": "Ferrari"
+},
+{
+"date": "29 Mar",
+"gp": "Japan",
+"pos": "6",
+"pts": "8",
+"team": "Ferrari"
+},
+{
+"date": "03 May",
+"gp": "Miami",
+"pos": "6",
+"pts": "10",
+"team": "Ferrari"
+},
+{
+"date": "24 May",
+"gp": "Canada",
+"pos": "2",
+"pts": "21",
+"team": "Ferrari"
+},
+{
+"date": "07 Jun",
+"gp": "Monaco",
+"pos": "2",
+"pts": "18",
+"team": "Ferrari"
+},
+{
+"date": "14 Jun",
+"gp": "Barcelona-Catalunya",
+"pos": "1",
+"pts": "25",
+"team": "Ferrari"
+},
+{
+"date": "28 Jun",
+"gp": "Austria",
+"pos": "5",
+"pts": "10",
+"team": "Ferrari"
+},
+{
+"date": "05 Jul",
+"gp": "Great Britain",
+"pos": "3",
+"pts": "22",
+"team": "Ferrari"
+},
+{
+"date": "19 Jul",
+"gp": "Belgium",
+"pos": "4",
+"pts": "12",
+"team": "Ferrari"
+},
+{
+"date": "26 Jul",
+"gp": "Hungary",
+"pos": "5",
+"pts": "10",
+"team": "Ferrari"
+},
+{
+"date": "23 Aug",
+"gp": "Netherlands",
+"pos": "4",
+"pts": "14",
+"team": "Ferrari"
+},
+{
+"date": "06 Sep",
+"gp": "Italy",
+"pos": "6",
+"pts": "8",
+"team": "Ferrari"
+},
+{
+"date": "13 Sep",
+"gp": "Spain",
+"pos": "DNF",
+"pts": "0",
+"team": "Ferrari"
+},
+{
+"date": "26 Sep",
+"gp": "Azerbaijan",
+"pos": "6",
+"pts": "8",
+"team": "Ferrari"
+},
+{
+"date": "04 Oct",
+"gp": "Bahrain",
+"pos": "3",
+"pts": "15",
+"team": "Ferrari"
+},
+{
+"date": "11 Oct",
+"gp": "Singapore",
+"pos": "6",
+"pts": "15",
+"team": "Ferrari"
+},
+{
+"date": "25 Oct",
+"gp": "United States",
+"pos": "4",
+"pts": "12",
+"team": "Ferrari"
+},
+{
+"date": "01 Nov",
+"gp": "Mexico",
+"pos": "2",
+"pts": "18",
+"team": "Ferrari"
+},
+{
+"date": "08 Nov",
+"gp": "Brazil",
+"pos": "9",
+"pts": "2",
+"team": "Ferrari"
+},
+{
+"date": "21 Nov",
+"gp": "Las Vegas",
+"pos": "7",
+"pts": "6",
+"team": "Ferrari"
+},
+{
+"date": "29 Nov",
+"gp": "Qatar",
+"pos": "6",
+"pts": "8",
+"team": "Ferrari"
+},
+{
+"date": "06 Dec",
+"gp": "Abu Dhabi",
+"pos": "6",
+"pts": "8",
+"team": "Ferrari"
+}
+],
+"liam-lawson": [
+{
+"date": "08 Mar",
+"gp": "Australia",
+"pos": "13",
+"pts": "0",
+"team": "Racing Bulls"
+},
+{
+"date": "15 Mar",
+"gp": "China",
+"pos": "7",
+"pts": "8",
+"team": "Racing Bulls"
+},
+{
+"date": "29 Mar",
+"gp": "Japan",
+"pos": "9",
+"pts": "2",
+"team": "Racing Bulls"
+},
+{
+"date": "03 May",
+"gp": "Miami",
+"pos": "DNF",
+"pts": "0",
+"team": "Racing Bulls"
+},
+{
+"date": "24 May",
+"gp": "Canada",
+"pos": "7",
+"pts": "6",
+"team": "Racing Bulls"
+},
+{
+"date": "07 Jun",
+"gp": "Monaco",
+"pos": "5",
+"pts": "10",
+"team": "Racing Bulls"
+},
+{
+"date": "14 Jun",
+"gp": "Barcelona-Catalunya",
+"pos": "8",
+"pts": "4",
+"team": "Racing Bulls"
+},
+{
+"date": "28 Jun",
+"gp": "Austria",
+"pos": "9",
+"pts": "2",
+"team": "Racing Bulls"
+},
+{
+"date": "05 Jul",
+"gp": "Great Britain",
+"pos": "6",
+"pts": "9",
+"team": "Racing Bulls"
+},
+{
+"date": "19 Jul",
+"gp": "Belgium",
+"pos": "12",
+"pts": "0",
+"team": "Racing Bulls"
+},
+{
+"date": "26 Jul",
+"gp": "Hungary",
+"pos": "8",
+"pts": "4",
+"team": "Racing Bulls"
+},
+{
+"date": "23 Aug",
+"gp": "Netherlands",
+"pos": "7",
+"pts": "6",
+"team": "Red Bull Racing"
+},
+{
+"date": "06 Sep",
+"gp": "Italy",
+"pos": "14",
+"pts": "0",
+"team": "Red Bull Racing"
+},
+{
+"date": "13 Sep",
+"gp": "Spain",
+"pos": "6",
+"pts": "8",
+"team": "Red Bull Racing"
+},
+{
+"date": "26 Sep",
+"gp": "Azerbaijan",
+"pos": "12",
+"pts": "0",
+"team": "Racing Bulls"
+},
+{
+"date": "04 Oct",
+"gp": "Bahrain",
+"pos": "7",
+"pts": "6",
+"team": "Racing Bulls"
+},
+{
+"date": "11 Oct",
+"gp": "Singapore",
+"pos": "7",
+"pts": "10",
+"team": "Racing Bulls"
+},
+{
+"date": "25 Oct",
+"gp": "United States",
+"pos": "9",
+"pts": "2",
+"team": "Racing Bulls"
+},
+{
+"date": "01 Nov",
+"gp": "Mexico",
+"pos": "7",
+"pts": "6",
+"team": "Racing Bulls"
+},
+{
+"date": "08 Nov",
+"gp": "Brazil",
+"pos": "7",
+"pts": "6",
+"team": "Racing Bulls"
+},
+{
+"date": "21 Nov",
+"gp": "Las Vegas",
+"pos": "14",
+"pts": "0",
+"team": "Racing Bulls"
+},
+{
+"date": "29 Nov",
+"gp": "Qatar",
+"pos": "9",
+"pts": "2",
+"team": "Racing Bulls"
+},
+{
+"date": "06 Dec",
+"gp": "Abu Dhabi",
+"pos": "13",
+"pts": "0",
+"team": "Racing Bulls"
+}
+],
+"max-verstappen": [
+{
+"date": "08 Mar",
+"gp": "Australia",
+"pos": "6",
+"pts": "8",
+"team": "Red Bull Racing"
+},
+{
+"date": "15 Mar",
+"gp": "China",
+"pos": "DNF",
+"pts": "0",
+"team": "Red Bull Racing"
+},
+{
+"date": "29 Mar",
+"gp": "Japan",
+"pos": "8",
+"pts": "4",
+"team": "Red Bull Racing"
+},
+{
+"date": "03 May",
+"gp": "Miami",
+"pos": "5",
+"pts": "14",
+"team": "Red Bull Racing"
+},
+{
+"date": "24 May",
+"gp": "Canada",
+"pos": "3",
+"pts": "17",
+"team": "Red Bull Racing"
+},
+{
+"date": "07 Jun",
+"gp": "Monaco",
+"pos": "DNF",
+"pts": "0",
+"team": "Red Bull Racing"
+},
+{
+"date": "14 Jun",
+"gp": "Barcelona-Catalunya",
+"pos": "4",
+"pts": "12",
+"team": "Red Bull Racing"
+},
+{
+"date": "28 Jun",
+"gp": "Austria",
+"pos": "2",
+"pts": "18",
+"team": "Red Bull Racing"
+},
+{
+"date": "05 Jul",
+"gp": "Great Britain",
+"pos": "DNF",
+"pts": "3",
+"team": "Red Bull Racing"
+},
+{
+"date": "19 Jul",
+"gp": "Belgium",
+"pos": "3",
+"pts": "15",
+"team": "Red Bull Racing"
+},
+{
+"date": "26 Jul",
+"gp": "Hungary",
+"pos": "2",
+"pts": "18",
+"team": "Red Bull Racing"
+},
+{
+"date": "23 Aug",
+"gp": "Netherlands",
+"pos": "DNF",
+"pts": "3",
+"team": "Red Bull Racing"
+},
+{
+"date": "06 Sep",
+"gp": "Italy",
+"pos": "3",
+"pts": "15",
+"team": "Red Bull Racing"
+},
+{
+"date": "13 Sep",
+"gp": "Spain",
+"pos": "2",
+"pts": "18",
+"team": "Red Bull Racing"
+},
+{
+"date": "26 Sep",
+"gp": "Azerbaijan",
+"pos": "2",
+"pts": "18",
+"team": "Red Bull Racing"
+},
+{
+"date": "04 Oct",
+"gp": "Bahrain",
+"pos": "1",
+"pts": "25",
+"team": "Red Bull Racing"
+},
+{
+"date": "11 Oct",
+"gp": "Singapore",
+"pos": "1",
+"pts": "33",
+"team": "Red Bull Racing"
+},
+{
+"date": "25 Oct",
+"gp": "United States",
+"pos": "3",
+"pts": "15",
+"team": "Red Bull Racing"
+},
+{
+"date": "01 Nov",
+"gp": "Mexico",
+"pos": "1",
+"pts": "25",
+"team": "Red Bull Racing"
+},
+{
+"date": "08 Nov",
+"gp": "Brazil",
+"pos": "2",
+"pts": "18",
+"team": "Red Bull Racing"
+},
+{
+"date": "21 Nov",
+"gp": "Las Vegas",
+"pos": "1",
+"pts": "25",
+"team": "Red Bull Racing"
+},
+{
+"date": "29 Nov",
+"gp": "Qatar",
+"pos": "4",
+"pts": "12",
+"team": "Red Bull Racing"
+},
+{
+"date": "06 Dec",
+"gp": "Abu Dhabi",
+"pos": "1",
+"pts": "25",
+"team": "Red Bull Racing"
+}
+],
+"nico-hulkenberg": [
+{
+"date": "08 Mar",
+"gp": "Australia",
+"pos": "DNS",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "15 Mar",
+"gp": "China",
+"pos": "11",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "29 Mar",
+"gp": "Japan",
+"pos": "11",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "03 May",
+"gp": "Miami",
+"pos": "DNF",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "24 May",
+"gp": "Canada",
+"pos": "12",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "07 Jun",
+"gp": "Monaco",
+"pos": "13",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "14 Jun",
+"gp": "Barcelona-Catalunya",
+"pos": "DNF",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "28 Jun",
+"gp": "Austria",
+"pos": "12",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "05 Jul",
+"gp": "Great Britain",
+"pos": "DNF",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "19 Jul",
+"gp": "Belgium",
+"pos": "13",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "26 Jul",
+"gp": "Hungary",
+"pos": "9",
+"pts": "2",
+"team": "Audi"
+},
+{
+"date": "23 Aug",
+"gp": "Netherlands",
+"pos": "8",
+"pts": "4",
+"team": "Audi"
+},
+{
+"date": "06 Sep",
+"gp": "Italy",
+"pos": "12",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "13 Sep",
+"gp": "Spain",
+"pos": "10",
+"pts": "1",
+"team": "Audi"
+},
+{
+"date": "26 Sep",
+"gp": "Azerbaijan",
+"pos": "11",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "04 Oct",
+"gp": "Bahrain",
+"pos": "11",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "11 Oct",
+"gp": "Singapore",
+"pos": "8",
+"pts": "6",
+"team": "Audi"
+},
+{
+"date": "25 Oct",
+"gp": "United States",
+"pos": "11",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "01 Nov",
+"gp": "Mexico",
+"pos": "14",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "08 Nov",
+"gp": "Brazil",
+"pos": "10",
+"pts": "1",
+"team": "Audi"
+},
+{
+"date": "21 Nov",
+"gp": "Las Vegas",
+"pos": "11",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "29 Nov",
+"gp": "Qatar",
+"pos": "12",
+"pts": "0",
+"team": "Audi"
+},
+{
+"date": "06 Dec",
+"gp": "Abu Dhabi",
+"pos": "12",
+"pts": "0",
+"team": "Audi"
+}
+],
+"oliver-bearman": [
+{
+"date": "08 Mar",
+"gp": "Australia",
+"pos": "7",
+"pts": "6",
+"team": "Haas F1 Team"
+},
+{
+"date": "15 Mar",
+"gp": "China",
+"pos": "5",
+"pts": "11",
+"team": "Haas F1 Team"
+},
+{
+"date": "29 Mar",
+"gp": "Japan",
+"pos": "DNF",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "03 May",
+"gp": "Miami",
+"pos": "11",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "24 May",
+"gp": "Canada",
+"pos": "10",
+"pts": "1",
+"team": "Haas F1 Team"
+},
+{
+"date": "07 Jun",
+"gp": "Monaco",
+"pos": "DNF",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "14 Jun",
+"gp": "Barcelona-Catalunya",
+"pos": "DNF",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "28 Jun",
+"gp": "Austria",
+"pos": "14",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "05 Jul",
+"gp": "Great Britain",
+"pos": "12",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "19 Jul",
+"gp": "Belgium",
+"pos": "14",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "26 Jul",
+"gp": "Hungary",
+"pos": "19",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "23 Aug",
+"gp": "Netherlands",
+"pos": "DNF",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "06 Sep",
+"gp": "Italy",
+"pos": "15",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "13 Sep",
+"gp": "Spain",
+"pos": "16",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "26 Sep",
+"gp": "Azerbaijan",
+"pos": "9",
+"pts": "2",
+"team": "Haas F1 Team"
+},
+{
+"date": "04 Oct",
+"gp": "Bahrain",
+"pos": "14",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "11 Oct",
+"gp": "Singapore",
+"pos": "12",
+"pts": "3",
+"team": "Haas F1 Team"
+},
+{
+"date": "25 Oct",
+"gp": "United States",
+"pos": "DNF",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "01 Nov",
+"gp": "Mexico",
+"pos": "DNF",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "08 Nov",
+"gp": "Brazil",
+"pos": "17",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "21 Nov",
+"gp": "Las Vegas",
+"pos": "13",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "29 Nov",
+"gp": "Qatar",
+"pos": "11",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "06 Dec",
+"gp": "Abu Dhabi",
+"pos": "10",
+"pts": "1",
+"team": "Haas F1 Team"
+}
+],
+"oscar-piastri": [
+{
+"date": "08 Mar",
+"gp": "Australia",
+"pos": "DNS",
+"pts": "0",
+"team": "McLaren"
+},
+{
+"date": "15 Mar",
+"gp": "China",
+"pos": "DNS",
+"pts": "3",
+"team": "McLaren"
+},
+{
+"date": "29 Mar",
+"gp": "Japan",
+"pos": "2",
+"pts": "18",
+"team": "McLaren"
+},
+{
+"date": "03 May",
+"gp": "Miami",
+"pos": "3",
+"pts": "22",
+"team": "McLaren"
+},
+{
+"date": "24 May",
+"gp": "Canada",
+"pos": "11",
+"pts": "5",
+"team": "McLaren"
+},
+{
+"date": "07 Jun",
+"gp": "Monaco",
+"pos": "4",
+"pts": "12",
+"team": "McLaren"
+},
+{
+"date": "14 Jun",
+"gp": "Barcelona-Catalunya",
+"pos": "5",
+"pts": "10",
+"team": "McLaren"
+},
+{
+"date": "28 Jun",
+"gp": "Austria",
+"pos": "4",
+"pts": "12",
+"team": "McLaren"
+},
+{
+"date": "05 Jul",
+"gp": "Great Britain",
+"pos": "11",
+"pts": "2",
+"team": "McLaren"
+},
+{
+"date": "19 Jul",
+"gp": "Belgium",
+"pos": "5",
+"pts": "10",
+"team": "McLaren"
+},
+{
+"date": "26 Jul",
+"gp": "Hungary",
+"pos": "DNF",
+"pts": "0",
+"team": "McLaren"
+},
+{
+"date": "23 Aug",
+"gp": "Netherlands",
+"pos": "6",
+"pts": "12",
+"team": "McLaren"
+},
+{
+"date": "06 Sep",
+"gp": "Italy",
+"pos": "5",
+"pts": "10",
+"team": "McLaren"
+},
+{
+"date": "13 Sep",
+"gp": "Spain",
+"pos": "8",
+"pts": "4",
+"team": "McLaren"
+},
+{
+"date": "26 Sep",
+"gp": "Azerbaijan",
+"pos": "13",
+"pts": "0",
+"team": "McLaren"
+},
+{
+"date": "04 Oct",
+"gp": "Bahrain",
+"pos": "6",
+"pts": "8",
+"team": "McLaren"
+},
+{
+"date": "11 Oct",
+"gp": "Singapore",
+"pos": "5",
+"pts": "10",
+"team": "McLaren"
+},
+{
+"date": "25 Oct",
+"gp": "United States",
+"pos": "7",
+"pts": "6",
+"team": "McLaren"
+},
+{
+"date": "01 Nov",
+"gp": "Mexico",
+"pos": "13",
+"pts": "0",
+"team": "McLaren"
+},
+{
+"date": "08 Nov",
+"gp": "Brazil",
+"pos": "6",
+"pts": "8",
+"team": "McLaren"
+},
+{
+"date": "21 Nov",
+"gp": "Las Vegas",
+"pos": "3",
+"pts": "15",
+"team": "McLaren"
+},
+{
+"date": "29 Nov",
+"gp": "Qatar",
+"pos": "3",
+"pts": "15",
+"team": "McLaren"
+},
+{
+"date": "06 Dec",
+"gp": "Abu Dhabi",
+"pos": "2",
+"pts": "18",
+"team": "McLaren"
+}
+],
+"pierre-gasly": [
+{
+"date": "08 Mar",
+"gp": "Australia",
+"pos": "10",
+"pts": "1",
+"team": "Alpine"
+},
+{
+"date": "15 Mar",
+"gp": "China",
+"pos": "6",
+"pts": "8",
+"team": "Alpine"
+},
+{
+"date": "29 Mar",
+"gp": "Japan",
+"pos": "7",
+"pts": "6",
+"team": "Alpine"
+},
+{
+"date": "03 May",
+"gp": "Miami",
+"pos": "DNF",
+"pts": "1",
+"team": "Alpine"
+},
+{
+"date": "24 May",
+"gp": "Canada",
+"pos": "8",
+"pts": "4",
+"team": "Alpine"
+},
+{
+"date": "07 Jun",
+"gp": "Monaco",
+"pos": "7",
+"pts": "6",
+"team": "Alpine"
+},
+{
+"date": "14 Jun",
+"gp": "Barcelona-Catalunya",
+"pos": "7",
+"pts": "6",
+"team": "Alpine"
+},
+{
+"date": "28 Jun",
+"gp": "Austria",
+"pos": "13",
+"pts": "0",
+"team": "Alpine"
+},
+{
+"date": "05 Jul",
+"gp": "Great Britain",
+"pos": "10",
+"pts": "1",
+"team": "Alpine"
+},
+{
+"date": "19 Jul",
+"gp": "Belgium",
+"pos": "11",
+"pts": "0",
+"team": "Alpine"
+},
+{
+"date": "26 Jul",
+"gp": "Hungary",
+"pos": "12",
+"pts": "0",
+"team": "Alpine"
+},
+{
+"date": "23 Aug",
+"gp": "Netherlands",
+"pos": "10",
+"pts": "2",
+"team": "Alpine"
+},
+{
+"date": "06 Sep",
+"gp": "Italy",
+"pos": "7",
+"pts": "6",
+"team": "Alpine"
+},
+{
+"date": "13 Sep",
+"gp": "Spain",
+"pos": "12",
+"pts": "0",
+"team": "Alpine"
+},
+{
+"date": "26 Sep",
+"gp": "Azerbaijan",
+"pos": "DNF",
+"pts": "0",
+"team": "Alpine"
+},
+{
+"date": "04 Oct",
+"gp": "Bahrain",
+"pos": "16",
+"pts": "0",
+"team": "Alpine"
+},
+{
+"date": "11 Oct",
+"gp": "Singapore",
+"pos": "11",
+"pts": "0",
+"team": "Alpine"
+},
+{
+"date": "25 Oct",
+"gp": "United States",
+"pos": "10",
+"pts": "1",
+"team": "Alpine"
+},
+{
+"date": "01 Nov",
+"gp": "Mexico",
+"pos": "17",
+"pts": "0",
+"team": "Alpine"
+},
+{
+"date": "08 Nov",
+"gp": "Brazil",
+"pos": "14",
+"pts": "0",
+"team": "Alpine"
+},
+{
+"date": "21 Nov",
+"gp": "Las Vegas",
+"pos": "5",
+"pts": "10",
+"team": "Alpine"
+},
+{
+"date": "29 Nov",
+"gp": "Qatar",
+"pos": "14",
+"pts": "0",
+"team": "Alpine"
+},
+{
+"date": "06 Dec",
+"gp": "Abu Dhabi",
+"pos": "9",
+"pts": "2",
+"team": "Alpine"
+}
+],
+"rafael-camara": [
+{
+"date": "08 Nov",
+"gp": "Brazil",
+"pos": "20",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "21 Nov",
+"gp": "Las Vegas",
+"pos": "16",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "29 Nov",
+"gp": "Qatar",
+"pos": "16",
+"pts": "0",
+"team": "Haas F1 Team"
+},
+{
+"date": "06 Dec",
+"gp": "Abu Dhabi",
+"pos": "15",
+"pts": "0",
+"team": "Haas F1 Team"
+}
+],
+"ryo-hirakawa": [
+{
+"date": "01 Nov",
+"gp": "Mexico",
+"pos": "10",
+"pts": "1",
+"team": "Haas F1 Team"
+}
+],
+"sergio-perez": [
+{
+"date": "08 Mar",
+"gp": "Australia",
+"pos": "16",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "15 Mar",
+"gp": "China",
+"pos": "15",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "29 Mar",
+"gp": "Japan",
+"pos": "17",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "03 May",
+"gp": "Miami",
+"pos": "16",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "24 May",
+"gp": "Canada",
+"pos": "DNF",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "07 Jun",
+"gp": "Monaco",
+"pos": "15",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "14 Jun",
+"gp": "Barcelona-Catalunya",
+"pos": "14",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "28 Jun",
+"gp": "Austria",
+"pos": "DNF",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "05 Jul",
+"gp": "Great Britain",
+"pos": "14",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "19 Jul",
+"gp": "Belgium",
+"pos": "DNF",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "26 Jul",
+"gp": "Hungary",
+"pos": "DNF",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "23 Aug",
+"gp": "Netherlands",
+"pos": "15",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "06 Sep",
+"gp": "Italy",
+"pos": "18",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "13 Sep",
+"gp": "Spain",
+"pos": "DNF",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "26 Sep",
+"gp": "Azerbaijan",
+"pos": "14",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "04 Oct",
+"gp": "Bahrain",
+"pos": "19",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "11 Oct",
+"gp": "Singapore",
+"pos": "17",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "25 Oct",
+"gp": "United States",
+"pos": "19",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "01 Nov",
+"gp": "Mexico",
+"pos": "16",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "08 Nov",
+"gp": "Brazil",
+"pos": "18",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "21 Nov",
+"gp": "Las Vegas",
+"pos": "DNF",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "29 Nov",
+"gp": "Qatar",
+"pos": "18",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "06 Dec",
+"gp": "Abu Dhabi",
+"pos": "19",
+"pts": "0",
+"team": "Cadillac"
+}
+],
+"valtteri-bottas": [
+{
+"date": "08 Mar",
+"gp": "Australia",
+"pos": "DNF",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "15 Mar",
+"gp": "China",
+"pos": "13",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "29 Mar",
+"gp": "Japan",
+"pos": "19",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "03 May",
+"gp": "Miami",
+"pos": "18",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "24 May",
+"gp": "Canada",
+"pos": "16",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "07 Jun",
+"gp": "Monaco",
+"pos": "DNF",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "14 Jun",
+"gp": "Barcelona-Catalunya",
+"pos": "DNF",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "28 Jun",
+"gp": "Austria",
+"pos": "DNF",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "05 Jul",
+"gp": "Great Britain",
+"pos": "16",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "19 Jul",
+"gp": "Belgium",
+"pos": "18",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "26 Jul",
+"gp": "Hungary",
+"pos": "DNF",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "23 Aug",
+"gp": "Netherlands",
+"pos": "DNF",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "06 Sep",
+"gp": "Italy",
+"pos": "19",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "13 Sep",
+"gp": "Spain",
+"pos": "18",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "26 Sep",
+"gp": "Azerbaijan",
+"pos": "DNF",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "04 Oct",
+"gp": "Bahrain",
+"pos": "DNF",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "11 Oct",
+"gp": "Singapore",
+"pos": "19",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "25 Oct",
+"gp": "United States",
+"pos": "DNF",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "01 Nov",
+"gp": "Mexico",
+"pos": "DNF",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "08 Nov",
+"gp": "Brazil",
+"pos": "DNS",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "21 Nov",
+"gp": "Las Vegas",
+"pos": "18",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "29 Nov",
+"gp": "Qatar",
+"pos": "19",
+"pts": "0",
+"team": "Cadillac"
+},
+{
+"date": "06 Dec",
+"gp": "Abu Dhabi",
+"pos": "DNF",
+"pts": "0",
+"team": "Cadillac"
+}
+],
+"yuki-tsunoda": [
+{
+"date": "23 Aug",
+"gp": "Netherlands",
+"pos": "11",
+"pts": "0",
+"team": "Racing Bulls"
+},
+{
+"date": "06 Sep",
+"gp": "Italy",
+"pos": "10",
+"pts": "1",
+"team": "Racing Bulls"
+},
+{
+"date": "13 Sep",
+"gp": "Spain",
+"pos": "14",
+"pts": "0",
+"team": "Racing Bulls"
+}
+]
+}
