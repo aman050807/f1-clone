@@ -1,0 +1,4602 @@
+{
+"Abu Dhabi": [
+{
+"driver": "Max Verstappen",
+"laps": "58",
+"pos": "1",
+"pts": "25",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "1:27:36.635"
+},
+{
+"driver": "Oscar Piastri",
+"laps": "58",
+"pos": "2",
+"pts": "18",
+"retired": false,
+"team": "McLaren",
+"time": "+1.672s"
+},
+{
+"driver": "Kimi Antonelli",
+"laps": "58",
+"pos": "3",
+"pts": "15",
+"retired": false,
+"team": "Mercedes",
+"time": "+2.315s"
+},
+{
+"driver": "George Russell",
+"laps": "58",
+"pos": "4",
+"pts": "12",
+"retired": false,
+"team": "Mercedes",
+"time": "+9.533s"
+},
+{
+"driver": "Lando Norris",
+"laps": "58",
+"pos": "5",
+"pts": "10",
+"retired": false,
+"team": "McLaren",
+"time": "+13.790s"
+},
+{
+"driver": "Lewis Hamilton",
+"laps": "58",
+"pos": "6",
+"pts": "8",
+"retired": false,
+"team": "Ferrari",
+"time": "+15.802s"
+},
+{
+"driver": "Charles Leclerc",
+"laps": "58",
+"pos": "7",
+"pts": "6",
+"retired": false,
+"team": "Ferrari",
+"time": "+17.050s"
+},
+{
+"driver": "Isack Hadjar",
+"laps": "58",
+"pos": "8",
+"pts": "4",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+23.772s"
+},
+{
+"driver": "Pierre Gasly",
+"laps": "58",
+"pos": "9",
+"pts": "2",
+"retired": false,
+"team": "Alpine",
+"time": "+74.443s"
+},
+{
+"driver": "Oliver Bearman",
+"laps": "58",
+"pos": "10",
+"pts": "1",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+83.174s"
+},
+{
+"driver": "Franco Colapinto",
+"laps": "58",
+"pos": "11",
+"pts": "0",
+"retired": false,
+"team": "Alpine",
+"time": "+85.366s"
+},
+{
+"driver": "Nico Hulkenberg",
+"laps": "58",
+"pos": "12",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+86.310s"
+},
+{
+"driver": "Liam Lawson",
+"laps": "58",
+"pos": "13",
+"pts": "0",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+86.852s"
+},
+{
+"driver": "Carlos Sainz",
+"laps": "57",
+"pos": "14",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+1 lap"
+},
+{
+"driver": "Rafael Camara",
+"laps": "57",
+"pos": "15",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+1 lap"
+},
+{
+"driver": "Fernando Alonso",
+"laps": "57",
+"pos": "16",
+"pts": "0",
+"retired": false,
+"team": "Aston Martin",
+"time": "+1 lap"
+},
+{
+"driver": "Alexander Albon",
+"laps": "57",
+"pos": "17",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+1 lap"
+},
+{
+"driver": "Lance Stroll",
+"laps": "57",
+"pos": "18",
+"pts": "0",
+"retired": false,
+"team": "Aston Martin",
+"time": "+1 lap"
+},
+{
+"driver": "Sergio Perez",
+"laps": "56",
+"pos": "19",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+2 laps"
+},
+{
+"driver": "Gabriel Bortoleto",
+"laps": "36",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Audi",
+"time": "DNF"
+},
+{
+"driver": "Valtteri Bottas",
+"laps": "23",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Cadillac",
+"time": "DNF"
+},
+{
+"driver": "Arvid Lindblad",
+"laps": "0",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Racing Bulls",
+"time": "DNF"
+}
+],
+"Australia": [
+{
+"driver": "George Russell",
+"laps": "58",
+"pos": "1",
+"pts": "25",
+"retired": false,
+"team": "Mercedes",
+"time": "1:23:06.801"
+},
+{
+"driver": "Kimi Antonelli",
+"laps": "58",
+"pos": "2",
+"pts": "18",
+"retired": false,
+"team": "Mercedes",
+"time": "+2.974s"
+},
+{
+"driver": "Charles Leclerc",
+"laps": "58",
+"pos": "3",
+"pts": "15",
+"retired": false,
+"team": "Ferrari",
+"time": "+15.519s"
+},
+{
+"driver": "Lewis Hamilton",
+"laps": "58",
+"pos": "4",
+"pts": "12",
+"retired": false,
+"team": "Ferrari",
+"time": "+16.144s"
+},
+{
+"driver": "Lando Norris",
+"laps": "58",
+"pos": "5",
+"pts": "10",
+"retired": false,
+"team": "McLaren",
+"time": "+51.741s"
+},
+{
+"driver": "Max Verstappen",
+"laps": "58",
+"pos": "6",
+"pts": "8",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+54.617s"
+},
+{
+"driver": "Oliver Bearman",
+"laps": "57",
+"pos": "7",
+"pts": "6",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+1 lap"
+},
+{
+"driver": "Arvid Lindblad",
+"laps": "57",
+"pos": "8",
+"pts": "4",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+1 lap"
+},
+{
+"driver": "Gabriel Bortoleto",
+"laps": "57",
+"pos": "9",
+"pts": "2",
+"retired": false,
+"team": "Audi",
+"time": "+1 lap"
+},
+{
+"driver": "Pierre Gasly",
+"laps": "57",
+"pos": "10",
+"pts": "1",
+"retired": false,
+"team": "Alpine",
+"time": "+1 lap"
+},
+{
+"driver": "Esteban Ocon",
+"laps": "57",
+"pos": "11",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+1 lap"
+},
+{
+"driver": "Alexander Albon",
+"laps": "57",
+"pos": "12",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+1 lap"
+},
+{
+"driver": "Liam Lawson",
+"laps": "57",
+"pos": "13",
+"pts": "0",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+1 lap"
+},
+{
+"driver": "Franco Colapinto",
+"laps": "56",
+"pos": "14",
+"pts": "0",
+"retired": false,
+"team": "Alpine",
+"time": "+2 laps"
+},
+{
+"driver": "Carlos Sainz",
+"laps": "56",
+"pos": "15",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+2 laps"
+},
+{
+"driver": "Sergio Perez",
+"laps": "55",
+"pos": "16",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+3 laps"
+},
+{
+"driver": "Lance Stroll",
+"laps": "43",
+"pos": "NC",
+"pts": "0",
+"retired": false,
+"team": "Aston Martin",
+"time": "+15 laps"
+},
+{
+"driver": "Fernando Alonso",
+"laps": "21",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Aston Martin",
+"time": "DNF"
+},
+{
+"driver": "Valtteri Bottas",
+"laps": "15",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Cadillac",
+"time": "DNF"
+},
+{
+"driver": "Isack Hadjar",
+"laps": "10",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Red Bull Racing",
+"time": "DNF"
+},
+{
+"driver": "Oscar Piastri",
+"laps": "0",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "McLaren",
+"time": "DNS"
+},
+{
+"driver": "Nico Hulkenberg",
+"laps": "0",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Audi",
+"time": "DNS"
+}
+],
+"Austria": [
+{
+"driver": "George Russell",
+"laps": "71",
+"pos": "1",
+"pts": "25",
+"retired": false,
+"team": "Mercedes",
+"time": "1:26:37.979"
+},
+{
+"driver": "Max Verstappen",
+"laps": "71",
+"pos": "2",
+"pts": "18",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+1.611s"
+},
+{
+"driver": "Kimi Antonelli",
+"laps": "71",
+"pos": "3",
+"pts": "15",
+"retired": false,
+"team": "Mercedes",
+"time": "+1.986s"
+},
+{
+"driver": "Oscar Piastri",
+"laps": "71",
+"pos": "4",
+"pts": "12",
+"retired": false,
+"team": "McLaren",
+"time": "+21.809s"
+},
+{
+"driver": "Lewis Hamilton",
+"laps": "71",
+"pos": "5",
+"pts": "10",
+"retired": false,
+"team": "Ferrari",
+"time": "+26.393s"
+},
+{
+"driver": "Isack Hadjar",
+"laps": "71",
+"pos": "6",
+"pts": "8",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+29.399s"
+},
+{
+"driver": "Lando Norris",
+"laps": "71",
+"pos": "7",
+"pts": "6",
+"retired": false,
+"team": "McLaren",
+"time": "+31.505s"
+},
+{
+"driver": "Charles Leclerc",
+"laps": "71",
+"pos": "8",
+"pts": "4",
+"retired": false,
+"team": "Ferrari",
+"time": "+45.659s"
+},
+{
+"driver": "Liam Lawson",
+"laps": "70",
+"pos": "9",
+"pts": "2",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+1 lap"
+},
+{
+"driver": "Arvid Lindblad",
+"laps": "70",
+"pos": "10",
+"pts": "1",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+1 lap"
+},
+{
+"driver": "Gabriel Bortoleto",
+"laps": "70",
+"pos": "11",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+1 lap"
+},
+{
+"driver": "Nico Hulkenberg",
+"laps": "70",
+"pos": "12",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+1 lap"
+},
+{
+"driver": "Pierre Gasly",
+"laps": "70",
+"pos": "13",
+"pts": "0",
+"retired": false,
+"team": "Alpine",
+"time": "+1 lap"
+},
+{
+"driver": "Oliver Bearman",
+"laps": "70",
+"pos": "14",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+1 lap"
+},
+{
+"driver": "Franco Colapinto",
+"laps": "70",
+"pos": "15",
+"pts": "0",
+"retired": false,
+"team": "Alpine",
+"time": "+1 lap"
+},
+{
+"driver": "Esteban Ocon",
+"laps": "69",
+"pos": "16",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+2 laps"
+},
+{
+"driver": "Alexander Albon",
+"laps": "69",
+"pos": "17",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+2 laps"
+},
+{
+"driver": "Fernando Alonso",
+"laps": "68",
+"pos": "18",
+"pts": "0",
+"retired": false,
+"team": "Aston Martin",
+"time": "+3 laps"
+},
+{
+"driver": "Lance Stroll",
+"laps": "45",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Aston Martin",
+"time": "DNF"
+},
+{
+"driver": "Carlos Sainz",
+"laps": "23",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Williams",
+"time": "DNF"
+},
+{
+"driver": "Sergio Perez",
+"laps": "4",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Cadillac",
+"time": "DNF"
+},
+{
+"driver": "Valtteri Bottas",
+"laps": "2",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Cadillac",
+"time": "DNF"
+}
+],
+"Azerbaijan": [
+{
+"driver": "George Russell",
+"laps": "51",
+"pos": "1",
+"pts": "25",
+"retired": false,
+"team": "Mercedes",
+"time": "1:38:02.143"
+},
+{
+"driver": "Max Verstappen",
+"laps": "51",
+"pos": "2",
+"pts": "18",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+0.196s"
+},
+{
+"driver": "Isack Hadjar",
+"laps": "51",
+"pos": "3",
+"pts": "15",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+10.704s"
+},
+{
+"driver": "Charles Leclerc",
+"laps": "51",
+"pos": "4",
+"pts": "12",
+"retired": false,
+"team": "Ferrari",
+"time": "+14.136s"
+},
+{
+"driver": "Kimi Antonelli",
+"laps": "51",
+"pos": "5",
+"pts": "10",
+"retired": false,
+"team": "Mercedes",
+"time": "+14.512s"
+},
+{
+"driver": "Lewis Hamilton",
+"laps": "51",
+"pos": "6",
+"pts": "8",
+"retired": false,
+"team": "Ferrari",
+"time": "+22.382s"
+},
+{
+"driver": "Arvid Lindblad",
+"laps": "51",
+"pos": "7",
+"pts": "6",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+31.159s"
+},
+{
+"driver": "Esteban Ocon",
+"laps": "51",
+"pos": "8",
+"pts": "4",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+31.189s"
+},
+{
+"driver": "Oliver Bearman",
+"laps": "51",
+"pos": "9",
+"pts": "2",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+31.929s"
+},
+{
+"driver": "Carlos Sainz",
+"laps": "51",
+"pos": "10",
+"pts": "1",
+"retired": false,
+"team": "Williams",
+"time": "+32.416s"
+},
+{
+"driver": "Nico Hulkenberg",
+"laps": "51",
+"pos": "11",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+33.231s"
+},
+{
+"driver": "Liam Lawson",
+"laps": "51",
+"pos": "12",
+"pts": "0",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+34.013s"
+},
+{
+"driver": "Oscar Piastri",
+"laps": "51",
+"pos": "13",
+"pts": "0",
+"retired": false,
+"team": "McLaren",
+"time": "+36.401s"
+},
+{
+"driver": "Sergio Perez",
+"laps": "51",
+"pos": "14",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+41.400s"
+},
+{
+"driver": "Gabriel Bortoleto",
+"laps": "51",
+"pos": "15",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+44.230s"
+},
+{
+"driver": "Valtteri Bottas",
+"laps": "49",
+"pos": "16",
+"pts": "0",
+"retired": true,
+"team": "Cadillac",
+"time": "DNF"
+},
+{
+"driver": "Franco Colapinto",
+"laps": "36",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Alpine",
+"time": "DNF"
+},
+{
+"driver": "Pierre Gasly",
+"laps": "35",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Alpine",
+"time": "DNF"
+},
+{
+"driver": "Lando Norris",
+"laps": "35",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "McLaren",
+"time": "DNF"
+},
+{
+"driver": "Alexander Albon",
+"laps": "29",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Williams",
+"time": "DNF"
+},
+{
+"driver": "Fernando Alonso",
+"laps": "20",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Aston Martin",
+"time": "DNF"
+},
+{
+"driver": "Lance Stroll",
+"laps": "7",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Aston Martin",
+"time": "DNF"
+}
+],
+"Bahrain": [
+{
+"driver": "Max Verstappen",
+"laps": "55",
+"pos": "1",
+"pts": "25",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "1:47:14.808"
+},
+{
+"driver": "Kimi Antonelli",
+"laps": "55",
+"pos": "2",
+"pts": "18",
+"retired": false,
+"team": "Mercedes",
+"time": "+2.307s"
+},
+{
+"driver": "Lewis Hamilton",
+"laps": "55",
+"pos": "3",
+"pts": "15",
+"retired": false,
+"team": "Ferrari",
+"time": "+4.919s"
+},
+{
+"driver": "Charles Leclerc",
+"laps": "55",
+"pos": "4",
+"pts": "12",
+"retired": false,
+"team": "Ferrari",
+"time": "+7.258s"
+},
+{
+"driver": "Isack Hadjar",
+"laps": "55",
+"pos": "5",
+"pts": "10",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+8.571s"
+},
+{
+"driver": "Oscar Piastri",
+"laps": "55",
+"pos": "6",
+"pts": "8",
+"retired": false,
+"team": "McLaren",
+"time": "+9.454s"
+},
+{
+"driver": "Liam Lawson",
+"laps": "55",
+"pos": "7",
+"pts": "6",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+12.753s"
+},
+{
+"driver": "Fernando Alonso",
+"laps": "55",
+"pos": "8",
+"pts": "4",
+"retired": false,
+"team": "Aston Martin",
+"time": "+13.372s"
+},
+{
+"driver": "Lando Norris",
+"laps": "55",
+"pos": "9",
+"pts": "2",
+"retired": false,
+"team": "McLaren",
+"time": "+13.993s"
+},
+{
+"driver": "Arvid Lindblad",
+"laps": "55",
+"pos": "10",
+"pts": "1",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+15.928s"
+},
+{
+"driver": "Nico Hulkenberg",
+"laps": "55",
+"pos": "11",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+17.404s"
+},
+{
+"driver": "Lance Stroll",
+"laps": "55",
+"pos": "12",
+"pts": "0",
+"retired": false,
+"team": "Aston Martin",
+"time": "+18.052s"
+},
+{
+"driver": "Franco Colapinto",
+"laps": "55",
+"pos": "13",
+"pts": "0",
+"retired": false,
+"team": "Alpine",
+"time": "+18.997s"
+},
+{
+"driver": "Oliver Bearman",
+"laps": "55",
+"pos": "14",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+22.305s"
+},
+{
+"driver": "Esteban Ocon",
+"laps": "55",
+"pos": "15",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+22.532s"
+},
+{
+"driver": "Pierre Gasly",
+"laps": "55",
+"pos": "16",
+"pts": "0",
+"retired": false,
+"team": "Alpine",
+"time": "+23.315s"
+},
+{
+"driver": "Carlos Sainz",
+"laps": "55",
+"pos": "17",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+25.431s"
+},
+{
+"driver": "Gabriel Bortoleto",
+"laps": "55",
+"pos": "18",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+28.233s"
+},
+{
+"driver": "Sergio Perez",
+"laps": "55",
+"pos": "19",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+29.310s"
+},
+{
+"driver": "George Russell",
+"laps": "49",
+"pos": "20",
+"pts": "0",
+"retired": true,
+"team": "Mercedes",
+"time": "DNF"
+},
+{
+"driver": "Alexander Albon",
+"laps": "41",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Williams",
+"time": "DNF"
+},
+{
+"driver": "Valtteri Bottas",
+"laps": "7",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Cadillac",
+"time": "DNF"
+}
+],
+"Barcelona-Catalunya": [
+{
+"driver": "Lewis Hamilton",
+"laps": "66",
+"pos": "1",
+"pts": "25",
+"retired": false,
+"team": "Ferrari",
+"time": "1:32:28.105"
+},
+{
+"driver": "George Russell",
+"laps": "66",
+"pos": "2",
+"pts": "18",
+"retired": false,
+"team": "Mercedes",
+"time": "+19.561s"
+},
+{
+"driver": "Lando Norris",
+"laps": "66",
+"pos": "3",
+"pts": "15",
+"retired": false,
+"team": "McLaren",
+"time": "+23.719s"
+},
+{
+"driver": "Max Verstappen",
+"laps": "66",
+"pos": "4",
+"pts": "12",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+40.497s"
+},
+{
+"driver": "Oscar Piastri",
+"laps": "66",
+"pos": "5",
+"pts": "10",
+"retired": false,
+"team": "McLaren",
+"time": "+58.661s"
+},
+{
+"driver": "Isack Hadjar",
+"laps": "65",
+"pos": "6",
+"pts": "8",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+1 lap"
+},
+{
+"driver": "Pierre Gasly",
+"laps": "65",
+"pos": "7",
+"pts": "6",
+"retired": false,
+"team": "Alpine",
+"time": "+1 lap"
+},
+{
+"driver": "Liam Lawson",
+"laps": "65",
+"pos": "8",
+"pts": "4",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+1 lap"
+},
+{
+"driver": "Arvid Lindblad",
+"laps": "65",
+"pos": "9",
+"pts": "2",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+1 lap"
+},
+{
+"driver": "Franco Colapinto",
+"laps": "65",
+"pos": "10",
+"pts": "1",
+"retired": false,
+"team": "Alpine",
+"time": "+1 lap"
+},
+{
+"driver": "Gabriel Bortoleto",
+"laps": "64",
+"pos": "11",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+2 laps"
+},
+{
+"driver": "Carlos Sainz",
+"laps": "64",
+"pos": "12",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+2 laps"
+},
+{
+"driver": "Esteban Ocon",
+"laps": "64",
+"pos": "13",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+2 laps"
+},
+{
+"driver": "Sergio Perez",
+"laps": "63",
+"pos": "14",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+3 laps"
+},
+{
+"driver": "Charles Leclerc",
+"laps": "62",
+"pos": "15",
+"pts": "0",
+"retired": true,
+"team": "Ferrari",
+"time": "DNF"
+},
+{
+"driver": "Kimi Antonelli",
+"laps": "61",
+"pos": "16",
+"pts": "0",
+"retired": true,
+"team": "Mercedes",
+"time": "DNF"
+},
+{
+"driver": "Oliver Bearman",
+"laps": "60",
+"pos": "17",
+"pts": "0",
+"retired": true,
+"team": "Haas F1 Team",
+"time": "DNF"
+},
+{
+"driver": "Alexander Albon",
+"laps": "55",
+"pos": "NC",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+11 laps"
+},
+{
+"driver": "Fernando Alonso",
+"laps": "37",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Aston Martin",
+"time": "DNF"
+},
+{
+"driver": "Nico Hulkenberg",
+"laps": "29",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Audi",
+"time": "DNF"
+},
+{
+"driver": "Valtteri Bottas",
+"laps": "15",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Cadillac",
+"time": "DNF"
+},
+{
+"driver": "Lance Stroll",
+"laps": "5",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Aston Martin",
+"time": "DNF"
+}
+],
+"Belgium": [
+{
+"driver": "Kimi Antonelli",
+"laps": "44",
+"pos": "1",
+"pts": "25",
+"retired": false,
+"team": "Mercedes",
+"time": "1:24:42.479"
+},
+{
+"driver": "Charles Leclerc",
+"laps": "44",
+"pos": "2",
+"pts": "18",
+"retired": false,
+"team": "Ferrari",
+"time": "+1.952s"
+},
+{
+"driver": "Max Verstappen",
+"laps": "44",
+"pos": "3",
+"pts": "15",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+11.586s"
+},
+{
+"driver": "Lewis Hamilton",
+"laps": "44",
+"pos": "4",
+"pts": "12",
+"retired": false,
+"team": "Ferrari",
+"time": "+17.245s"
+},
+{
+"driver": "Oscar Piastri",
+"laps": "44",
+"pos": "5",
+"pts": "10",
+"retired": false,
+"team": "McLaren",
+"time": "+18.988s"
+},
+{
+"driver": "Isack Hadjar",
+"laps": "44",
+"pos": "6",
+"pts": "8",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+23.307s"
+},
+{
+"driver": "Lando Norris",
+"laps": "44",
+"pos": "7",
+"pts": "6",
+"retired": false,
+"team": "McLaren",
+"time": "+24.014s"
+},
+{
+"driver": "Gabriel Bortoleto",
+"laps": "44",
+"pos": "8",
+"pts": "4",
+"retired": false,
+"team": "Audi",
+"time": "+49.140s"
+},
+{
+"driver": "Arvid Lindblad",
+"laps": "44",
+"pos": "9",
+"pts": "2",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+50.406s"
+},
+{
+"driver": "Franco Colapinto",
+"laps": "44",
+"pos": "10",
+"pts": "1",
+"retired": false,
+"team": "Alpine",
+"time": "+76.037s"
+},
+{
+"driver": "Pierre Gasly",
+"laps": "44",
+"pos": "11",
+"pts": "0",
+"retired": false,
+"team": "Alpine",
+"time": "+76.991s"
+},
+{
+"driver": "Liam Lawson",
+"laps": "44",
+"pos": "12",
+"pts": "0",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+77.523s"
+},
+{
+"driver": "Nico Hulkenberg",
+"laps": "44",
+"pos": "13",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+78.348s"
+},
+{
+"driver": "Oliver Bearman",
+"laps": "44",
+"pos": "14",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+94.465s"
+},
+{
+"driver": "Alexander Albon",
+"laps": "44",
+"pos": "15",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+104.684s"
+},
+{
+"driver": "Carlos Sainz",
+"laps": "44",
+"pos": "16",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+105.856s"
+},
+{
+"driver": "Esteban Ocon",
+"laps": "44",
+"pos": "17",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+110.925s"
+},
+{
+"driver": "Valtteri Bottas",
+"laps": "43",
+"pos": "18",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+1 lap"
+},
+{
+"driver": "Fernando Alonso",
+"laps": "42",
+"pos": "19",
+"pts": "0",
+"retired": false,
+"team": "Aston Martin",
+"time": "+2 laps"
+},
+{
+"driver": "Lance Stroll",
+"laps": "25",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Aston Martin",
+"time": "DNF"
+},
+{
+"driver": "Sergio Perez",
+"laps": "13",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Cadillac",
+"time": "DNF"
+},
+{
+"driver": "George Russell",
+"laps": "0",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Mercedes",
+"time": "DNF"
+}
+],
+"Brazil": [
+{
+"driver": "Lando Norris",
+"laps": "71",
+"pos": "1",
+"pts": "25",
+"retired": false,
+"team": "McLaren",
+"time": "1:35:23.504"
+},
+{
+"driver": "Max Verstappen",
+"laps": "71",
+"pos": "2",
+"pts": "18",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+14.602s"
+},
+{
+"driver": "Isack Hadjar",
+"laps": "71",
+"pos": "3",
+"pts": "15",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+24.485s"
+},
+{
+"driver": "George Russell",
+"laps": "71",
+"pos": "4",
+"pts": "12",
+"retired": false,
+"team": "Mercedes",
+"time": "+33.991s"
+},
+{
+"driver": "Kimi Antonelli",
+"laps": "71",
+"pos": "5",
+"pts": "10",
+"retired": false,
+"team": "Mercedes",
+"time": "+41.017s"
+},
+{
+"driver": "Oscar Piastri",
+"laps": "71",
+"pos": "6",
+"pts": "8",
+"retired": false,
+"team": "McLaren",
+"time": "+56.475s"
+},
+{
+"driver": "Liam Lawson",
+"laps": "71",
+"pos": "7",
+"pts": "6",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+75.402s"
+},
+{
+"driver": "Charles Leclerc",
+"laps": "71",
+"pos": "8",
+"pts": "4",
+"retired": false,
+"team": "Ferrari",
+"time": "+78.586s"
+},
+{
+"driver": "Lewis Hamilton",
+"laps": "70",
+"pos": "9",
+"pts": "2",
+"retired": false,
+"team": "Ferrari",
+"time": "+1 lap"
+},
+{
+"driver": "Nico Hulkenberg",
+"laps": "70",
+"pos": "10",
+"pts": "1",
+"retired": false,
+"team": "Audi",
+"time": "+1 lap"
+},
+{
+"driver": "Arvid Lindblad",
+"laps": "70",
+"pos": "11",
+"pts": "0",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+1 lap"
+},
+{
+"driver": "Fernando Alonso",
+"laps": "70",
+"pos": "12",
+"pts": "0",
+"retired": false,
+"team": "Aston Martin",
+"time": "+1 lap"
+},
+{
+"driver": "Franco Colapinto",
+"laps": "70",
+"pos": "13",
+"pts": "0",
+"retired": false,
+"team": "Alpine",
+"time": "+1 lap"
+},
+{
+"driver": "Pierre Gasly",
+"laps": "70",
+"pos": "14",
+"pts": "0",
+"retired": false,
+"team": "Alpine",
+"time": "+1 lap"
+},
+{
+"driver": "Alexander Albon",
+"laps": "70",
+"pos": "15",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+1 lap"
+},
+{
+"driver": "Gabriel Bortoleto",
+"laps": "70",
+"pos": "16",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+1 lap"
+},
+{
+"driver": "Oliver Bearman",
+"laps": "70",
+"pos": "17",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+1 lap"
+},
+{
+"driver": "Sergio Perez",
+"laps": "69",
+"pos": "18",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+2 laps"
+},
+{
+"driver": "Carlos Sainz",
+"laps": "69",
+"pos": "19",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+2 laps"
+},
+{
+"driver": "Rafael Camara",
+"laps": "69",
+"pos": "20",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+2 laps"
+},
+{
+"driver": "Lance Stroll",
+"laps": "30",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Aston Martin",
+"time": "DNF"
+},
+{
+"driver": "Valtteri Bottas",
+"laps": "0",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Cadillac",
+"time": "DNS"
+}
+],
+"Canada": [
+{
+"driver": "Kimi Antonelli",
+"laps": "68",
+"pos": "1",
+"pts": "25",
+"retired": false,
+"team": "Mercedes",
+"time": "1:28:15.758"
+},
+{
+"driver": "Lewis Hamilton",
+"laps": "68",
+"pos": "2",
+"pts": "18",
+"retired": false,
+"team": "Ferrari",
+"time": "+10.768s"
+},
+{
+"driver": "Max Verstappen",
+"laps": "68",
+"pos": "3",
+"pts": "15",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+11.276s"
+},
+{
+"driver": "Charles Leclerc",
+"laps": "68",
+"pos": "4",
+"pts": "12",
+"retired": false,
+"team": "Ferrari",
+"time": "+44.151s"
+},
+{
+"driver": "Isack Hadjar",
+"laps": "67",
+"pos": "5",
+"pts": "10",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+1 lap"
+},
+{
+"driver": "Franco Colapinto",
+"laps": "67",
+"pos": "6",
+"pts": "8",
+"retired": false,
+"team": "Alpine",
+"time": "+1 lap"
+},
+{
+"driver": "Liam Lawson",
+"laps": "67",
+"pos": "7",
+"pts": "6",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+1 lap"
+},
+{
+"driver": "Pierre Gasly",
+"laps": "67",
+"pos": "8",
+"pts": "4",
+"retired": false,
+"team": "Alpine",
+"time": "+1 lap"
+},
+{
+"driver": "Carlos Sainz",
+"laps": "67",
+"pos": "9",
+"pts": "2",
+"retired": false,
+"team": "Williams",
+"time": "+1 lap"
+},
+{
+"driver": "Oliver Bearman",
+"laps": "67",
+"pos": "10",
+"pts": "1",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+1 lap"
+},
+{
+"driver": "Oscar Piastri",
+"laps": "66",
+"pos": "11",
+"pts": "0",
+"retired": false,
+"team": "McLaren",
+"time": "+2 laps"
+},
+{
+"driver": "Nico Hulkenberg",
+"laps": "66",
+"pos": "12",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+2 laps"
+},
+{
+"driver": "Gabriel Bortoleto",
+"laps": "66",
+"pos": "13",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+2 laps"
+},
+{
+"driver": "Esteban Ocon",
+"laps": "66",
+"pos": "14",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+2 laps"
+},
+{
+"driver": "Lance Stroll",
+"laps": "64",
+"pos": "15",
+"pts": "0",
+"retired": false,
+"team": "Aston Martin",
+"time": "+4 laps"
+},
+{
+"driver": "Valtteri Bottas",
+"laps": "64",
+"pos": "16",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+4 laps"
+},
+{
+"driver": "Sergio Perez",
+"laps": "39",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Cadillac",
+"time": "DNF"
+},
+{
+"driver": "Lando Norris",
+"laps": "38",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "McLaren",
+"time": "DNF"
+},
+{
+"driver": "George Russell",
+"laps": "29",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Mercedes",
+"time": "DNF"
+},
+{
+"driver": "Fernando Alonso",
+"laps": "23",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Aston Martin",
+"time": "DNF"
+},
+{
+"driver": "Alexander Albon",
+"laps": "11",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Williams",
+"time": "DNF"
+},
+{
+"driver": "Arvid Lindblad",
+"laps": "0",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Racing Bulls",
+"time": "DNS"
+}
+],
+"China": [
+{
+"driver": "Kimi Antonelli",
+"laps": "56",
+"pos": "1",
+"pts": "25",
+"retired": false,
+"team": "Mercedes",
+"time": "1:33:15.607"
+},
+{
+"driver": "George Russell",
+"laps": "56",
+"pos": "2",
+"pts": "18",
+"retired": false,
+"team": "Mercedes",
+"time": "+5.515s"
+},
+{
+"driver": "Lewis Hamilton",
+"laps": "56",
+"pos": "3",
+"pts": "15",
+"retired": false,
+"team": "Ferrari",
+"time": "+25.267s"
+},
+{
+"driver": "Charles Leclerc",
+"laps": "56",
+"pos": "4",
+"pts": "12",
+"retired": false,
+"team": "Ferrari",
+"time": "+28.894s"
+},
+{
+"driver": "Oliver Bearman",
+"laps": "56",
+"pos": "5",
+"pts": "10",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+57.268s"
+},
+{
+"driver": "Pierre Gasly",
+"laps": "56",
+"pos": "6",
+"pts": "8",
+"retired": false,
+"team": "Alpine",
+"time": "+59.647s"
+},
+{
+"driver": "Liam Lawson",
+"laps": "56",
+"pos": "7",
+"pts": "6",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+80.588s"
+},
+{
+"driver": "Isack Hadjar",
+"laps": "56",
+"pos": "8",
+"pts": "4",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+87.247s"
+},
+{
+"driver": "Carlos Sainz",
+"laps": "55",
+"pos": "9",
+"pts": "2",
+"retired": false,
+"team": "Williams",
+"time": "+1 lap"
+},
+{
+"driver": "Franco Colapinto",
+"laps": "55",
+"pos": "10",
+"pts": "1",
+"retired": false,
+"team": "Alpine",
+"time": "+1 lap"
+},
+{
+"driver": "Nico Hulkenberg",
+"laps": "55",
+"pos": "11",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+1 lap"
+},
+{
+"driver": "Arvid Lindblad",
+"laps": "55",
+"pos": "12",
+"pts": "0",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+1 lap"
+},
+{
+"driver": "Valtteri Bottas",
+"laps": "55",
+"pos": "13",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+1 lap"
+},
+{
+"driver": "Esteban Ocon",
+"laps": "55",
+"pos": "14",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+1 lap"
+},
+{
+"driver": "Sergio Perez",
+"laps": "55",
+"pos": "15",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+1 lap"
+},
+{
+"driver": "Max Verstappen",
+"laps": "45",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Red Bull Racing",
+"time": "DNF"
+},
+{
+"driver": "Fernando Alonso",
+"laps": "32",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Aston Martin",
+"time": "DNF"
+},
+{
+"driver": "Lance Stroll",
+"laps": "9",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Aston Martin",
+"time": "DNF"
+},
+{
+"driver": "Oscar Piastri",
+"laps": "0",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "McLaren",
+"time": "DNS"
+},
+{
+"driver": "Lando Norris",
+"laps": "0",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "McLaren",
+"time": "DNS"
+},
+{
+"driver": "Gabriel Bortoleto",
+"laps": "0",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Audi",
+"time": "DNS"
+},
+{
+"driver": "Alexander Albon",
+"laps": "0",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Williams",
+"time": "DNS"
+}
+],
+"Great Britain": [
+{
+"driver": "Charles Leclerc",
+"laps": "52",
+"pos": "1",
+"pts": "25",
+"retired": false,
+"team": "Ferrari",
+"time": "1:27:11.335"
+},
+{
+"driver": "George Russell",
+"laps": "52",
+"pos": "2",
+"pts": "18",
+"retired": false,
+"team": "Mercedes",
+"time": "+0.427s"
+},
+{
+"driver": "Lewis Hamilton",
+"laps": "52",
+"pos": "3",
+"pts": "15",
+"retired": false,
+"team": "Ferrari",
+"time": "+0.772s"
+},
+{
+"driver": "Lando Norris",
+"laps": "52",
+"pos": "4",
+"pts": "12",
+"retired": false,
+"team": "McLaren",
+"time": "+1.149s"
+},
+{
+"driver": "Isack Hadjar",
+"laps": "52",
+"pos": "5",
+"pts": "10",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+1.598s"
+},
+{
+"driver": "Liam Lawson",
+"laps": "52",
+"pos": "6",
+"pts": "8",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+2.023s"
+},
+{
+"driver": "Arvid Lindblad",
+"laps": "52",
+"pos": "7",
+"pts": "6",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+2.214s"
+},
+{
+"driver": "Gabriel Bortoleto",
+"laps": "52",
+"pos": "8",
+"pts": "4",
+"retired": false,
+"team": "Audi",
+"time": "+2.413s"
+},
+{
+"driver": "Franco Colapinto",
+"laps": "52",
+"pos": "9",
+"pts": "2",
+"retired": false,
+"team": "Alpine",
+"time": "+3.229s"
+},
+{
+"driver": "Pierre Gasly",
+"laps": "52",
+"pos": "10",
+"pts": "1",
+"retired": false,
+"team": "Alpine",
+"time": "+3.445s"
+},
+{
+"driver": "Oscar Piastri",
+"laps": "52",
+"pos": "11",
+"pts": "0",
+"retired": false,
+"team": "McLaren",
+"time": "+4.014s"
+},
+{
+"driver": "Oliver Bearman",
+"laps": "52",
+"pos": "12",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+5.245s"
+},
+{
+"driver": "Esteban Ocon",
+"laps": "52",
+"pos": "13",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+5.512s"
+},
+{
+"driver": "Sergio Perez",
+"laps": "52",
+"pos": "14",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+7.403s"
+},
+{
+"driver": "Kimi Antonelli",
+"laps": "52",
+"pos": "15",
+"pts": "0",
+"retired": false,
+"team": "Mercedes",
+"time": "+8.005s"
+},
+{
+"driver": "Valtteri Bottas",
+"laps": "52",
+"pos": "16",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+8.162s"
+},
+{
+"driver": "Carlos Sainz",
+"laps": "51",
+"pos": "17",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+1 lap"
+},
+{
+"driver": "Fernando Alonso",
+"laps": "51",
+"pos": "18",
+"pts": "0",
+"retired": false,
+"team": "Aston Martin",
+"time": "+1 lap"
+},
+{
+"driver": "Lance Stroll",
+"laps": "51",
+"pos": "19",
+"pts": "0",
+"retired": false,
+"team": "Aston Martin",
+"time": "+1 lap"
+},
+{
+"driver": "Max Verstappen",
+"laps": "46",
+"pos": "20",
+"pts": "0",
+"retired": true,
+"team": "Red Bull Racing",
+"time": "DNF"
+},
+{
+"driver": "Alexander Albon",
+"laps": "43",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Williams",
+"time": "DNF"
+},
+{
+"driver": "Nico Hulkenberg",
+"laps": "36",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Audi",
+"time": "DNF"
+}
+],
+"Hungary": [
+{
+"driver": "Lando Norris",
+"laps": "70",
+"pos": "1",
+"pts": "25",
+"retired": false,
+"team": "McLaren",
+"time": "1:39:56.180"
+},
+{
+"driver": "Max Verstappen",
+"laps": "70",
+"pos": "2",
+"pts": "18",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+15.080s"
+},
+{
+"driver": "Kimi Antonelli",
+"laps": "70",
+"pos": "3",
+"pts": "15",
+"retired": false,
+"team": "Mercedes",
+"time": "+18.728s"
+},
+{
+"driver": "Charles Leclerc",
+"laps": "70",
+"pos": "4",
+"pts": "12",
+"retired": false,
+"team": "Ferrari",
+"time": "+23.840s"
+},
+{
+"driver": "Lewis Hamilton",
+"laps": "70",
+"pos": "5",
+"pts": "10",
+"retired": false,
+"team": "Ferrari",
+"time": "+24.540s"
+},
+{
+"driver": "Isack Hadjar",
+"laps": "70",
+"pos": "6",
+"pts": "8",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+55.488s"
+},
+{
+"driver": "George Russell",
+"laps": "70",
+"pos": "7",
+"pts": "6",
+"retired": false,
+"team": "Mercedes",
+"time": "+57.503s"
+},
+{
+"driver": "Liam Lawson",
+"laps": "69",
+"pos": "8",
+"pts": "4",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+1 lap"
+},
+{
+"driver": "Nico Hulkenberg",
+"laps": "69",
+"pos": "9",
+"pts": "2",
+"retired": false,
+"team": "Audi",
+"time": "+1 lap"
+},
+{
+"driver": "Arvid Lindblad",
+"laps": "69",
+"pos": "10",
+"pts": "1",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+1 lap"
+},
+{
+"driver": "Gabriel Bortoleto",
+"laps": "69",
+"pos": "11",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+1 lap"
+},
+{
+"driver": "Pierre Gasly",
+"laps": "69",
+"pos": "12",
+"pts": "0",
+"retired": false,
+"team": "Alpine",
+"time": "+1 lap"
+},
+{
+"driver": "Lance Stroll",
+"laps": "69",
+"pos": "13",
+"pts": "0",
+"retired": false,
+"team": "Aston Martin",
+"time": "+1 lap"
+},
+{
+"driver": "Fernando Alonso",
+"laps": "69",
+"pos": "14",
+"pts": "0",
+"retired": false,
+"team": "Aston Martin",
+"time": "+1 lap"
+},
+{
+"driver": "Franco Colapinto",
+"laps": "68",
+"pos": "15",
+"pts": "0",
+"retired": false,
+"team": "Alpine",
+"time": "+2 laps"
+},
+{
+"driver": "Esteban Ocon",
+"laps": "68",
+"pos": "16",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+2 laps"
+},
+{
+"driver": "Alexander Albon",
+"laps": "68",
+"pos": "17",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+2 laps"
+},
+{
+"driver": "Carlos Sainz",
+"laps": "68",
+"pos": "18",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+2 laps"
+},
+{
+"driver": "Oliver Bearman",
+"laps": "68",
+"pos": "19",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+2 laps"
+},
+{
+"driver": "Oscar Piastri",
+"laps": "55",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "McLaren",
+"time": "DNF"
+},
+{
+"driver": "Sergio Perez",
+"laps": "48",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Cadillac",
+"time": "DNF"
+},
+{
+"driver": "Valtteri Bottas",
+"laps": "13",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Cadillac",
+"time": "DNF"
+}
+],
+"Italy": [
+{
+"driver": "Kimi Antonelli",
+"laps": "53",
+"pos": "1",
+"pts": "25",
+"retired": false,
+"team": "Mercedes",
+"time": "1:51:15.281"
+},
+{
+"driver": "George Russell",
+"laps": "53",
+"pos": "2",
+"pts": "18",
+"retired": false,
+"team": "Mercedes",
+"time": "+3.857s"
+},
+{
+"driver": "Max Verstappen",
+"laps": "53",
+"pos": "3",
+"pts": "15",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+14.718s"
+},
+{
+"driver": "Lando Norris",
+"laps": "53",
+"pos": "4",
+"pts": "12",
+"retired": false,
+"team": "McLaren",
+"time": "+19.056s"
+},
+{
+"driver": "Oscar Piastri",
+"laps": "53",
+"pos": "5",
+"pts": "10",
+"retired": false,
+"team": "McLaren",
+"time": "+19.253s"
+},
+{
+"driver": "Lewis Hamilton",
+"laps": "53",
+"pos": "6",
+"pts": "8",
+"retired": false,
+"team": "Ferrari",
+"time": "+24.655s"
+},
+{
+"driver": "Pierre Gasly",
+"laps": "53",
+"pos": "7",
+"pts": "6",
+"retired": false,
+"team": "Alpine",
+"time": "+27.351s"
+},
+{
+"driver": "Arvid Lindblad",
+"laps": "53",
+"pos": "8",
+"pts": "4",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+45.136s"
+},
+{
+"driver": "Franco Colapinto",
+"laps": "53",
+"pos": "9",
+"pts": "2",
+"retired": false,
+"team": "Alpine",
+"time": "+47.353s"
+},
+{
+"driver": "Yuki Tsunoda",
+"laps": "53",
+"pos": "10",
+"pts": "1",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+58.187s"
+},
+{
+"driver": "Gabriel Bortoleto",
+"laps": "53",
+"pos": "11",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+65.187s"
+},
+{
+"driver": "Nico Hulkenberg",
+"laps": "53",
+"pos": "12",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+66.187s"
+},
+{
+"driver": "Carlos Sainz",
+"laps": "53",
+"pos": "13",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+74.117s"
+},
+{
+"driver": "Liam Lawson",
+"laps": "53",
+"pos": "14",
+"pts": "0",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+75.609s"
+},
+{
+"driver": "Oliver Bearman",
+"laps": "53",
+"pos": "15",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+78.958s"
+},
+{
+"driver": "Esteban Ocon",
+"laps": "52",
+"pos": "16",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+1 lap"
+},
+{
+"driver": "Alexander Albon",
+"laps": "52",
+"pos": "17",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+1 lap"
+},
+{
+"driver": "Sergio Perez",
+"laps": "52",
+"pos": "18",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+1 lap"
+},
+{
+"driver": "Valtteri Bottas",
+"laps": "51",
+"pos": "19",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+2 laps"
+},
+{
+"driver": "Lance Stroll",
+"laps": "26",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Aston Martin",
+"time": "DNF"
+},
+{
+"driver": "Fernando Alonso",
+"laps": "23",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Aston Martin",
+"time": "DNF"
+},
+{
+"driver": "Charles Leclerc",
+"laps": "1",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Ferrari",
+"time": "DNF"
+}
+],
+"Japan": [
+{
+"driver": "Kimi Antonelli",
+"laps": "53",
+"pos": "1",
+"pts": "25",
+"retired": false,
+"team": "Mercedes",
+"time": "1:28:03.403"
+},
+{
+"driver": "Oscar Piastri",
+"laps": "53",
+"pos": "2",
+"pts": "18",
+"retired": false,
+"team": "McLaren",
+"time": "+13.722s"
+},
+{
+"driver": "Charles Leclerc",
+"laps": "53",
+"pos": "3",
+"pts": "15",
+"retired": false,
+"team": "Ferrari",
+"time": "+15.270s"
+},
+{
+"driver": "George Russell",
+"laps": "53",
+"pos": "4",
+"pts": "12",
+"retired": false,
+"team": "Mercedes",
+"time": "+15.754s"
+},
+{
+"driver": "Lando Norris",
+"laps": "53",
+"pos": "5",
+"pts": "10",
+"retired": false,
+"team": "McLaren",
+"time": "+23.479s"
+},
+{
+"driver": "Lewis Hamilton",
+"laps": "53",
+"pos": "6",
+"pts": "8",
+"retired": false,
+"team": "Ferrari",
+"time": "+25.037s"
+},
+{
+"driver": "Pierre Gasly",
+"laps": "53",
+"pos": "7",
+"pts": "6",
+"retired": false,
+"team": "Alpine",
+"time": "+32.340s"
+},
+{
+"driver": "Max Verstappen",
+"laps": "53",
+"pos": "8",
+"pts": "4",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+32.677s"
+},
+{
+"driver": "Liam Lawson",
+"laps": "53",
+"pos": "9",
+"pts": "2",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+50.180s"
+},
+{
+"driver": "Esteban Ocon",
+"laps": "53",
+"pos": "10",
+"pts": "1",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+51.216s"
+},
+{
+"driver": "Nico Hulkenberg",
+"laps": "53",
+"pos": "11",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+52.280s"
+},
+{
+"driver": "Isack Hadjar",
+"laps": "53",
+"pos": "12",
+"pts": "0",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+56.154s"
+},
+{
+"driver": "Gabriel Bortoleto",
+"laps": "53",
+"pos": "13",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+59.078s"
+},
+{
+"driver": "Arvid Lindblad",
+"laps": "53",
+"pos": "14",
+"pts": "0",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+59.848s"
+},
+{
+"driver": "Carlos Sainz",
+"laps": "53",
+"pos": "15",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+65.008s"
+},
+{
+"driver": "Franco Colapinto",
+"laps": "53",
+"pos": "16",
+"pts": "0",
+"retired": false,
+"team": "Alpine",
+"time": "+65.773s"
+},
+{
+"driver": "Sergio Perez",
+"laps": "53",
+"pos": "17",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+92.453s"
+},
+{
+"driver": "Fernando Alonso",
+"laps": "52",
+"pos": "18",
+"pts": "0",
+"retired": false,
+"team": "Aston Martin",
+"time": "+1 lap"
+},
+{
+"driver": "Valtteri Bottas",
+"laps": "52",
+"pos": "19",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+1 lap"
+},
+{
+"driver": "Alexander Albon",
+"laps": "51",
+"pos": "20",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+2 laps"
+},
+{
+"driver": "Lance Stroll",
+"laps": "30",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Aston Martin",
+"time": "DNF"
+},
+{
+"driver": "Oliver Bearman",
+"laps": "20",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Haas F1 Team",
+"time": "DNF"
+}
+],
+"Las Vegas": [
+{
+"driver": "Max Verstappen",
+"laps": "50",
+"pos": "1",
+"pts": "25",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "1:27:39.624"
+},
+{
+"driver": "Lando Norris",
+"laps": "50",
+"pos": "2",
+"pts": "18",
+"retired": false,
+"team": "McLaren",
+"time": "+0.639s"
+},
+{
+"driver": "Oscar Piastri",
+"laps": "50",
+"pos": "3",
+"pts": "15",
+"retired": false,
+"team": "McLaren",
+"time": "+1.529s"
+},
+{
+"driver": "Kimi Antonelli",
+"laps": "50",
+"pos": "4",
+"pts": "12",
+"retired": false,
+"team": "Mercedes",
+"time": "+2.574s"
+},
+{
+"driver": "Pierre Gasly",
+"laps": "50",
+"pos": "5",
+"pts": "10",
+"retired": false,
+"team": "Alpine",
+"time": "+2.927s"
+},
+{
+"driver": "Franco Colapinto",
+"laps": "50",
+"pos": "6",
+"pts": "8",
+"retired": false,
+"team": "Alpine",
+"time": "+7.955s"
+},
+{
+"driver": "Lewis Hamilton",
+"laps": "50",
+"pos": "7",
+"pts": "6",
+"retired": false,
+"team": "Ferrari",
+"time": "+12.795s"
+},
+{
+"driver": "Carlos Sainz",
+"laps": "50",
+"pos": "8",
+"pts": "4",
+"retired": false,
+"team": "Williams",
+"time": "+12.938s"
+},
+{
+"driver": "George Russell",
+"laps": "50",
+"pos": "9",
+"pts": "2",
+"retired": false,
+"team": "Mercedes",
+"time": "+13.192s"
+},
+{
+"driver": "Charles Leclerc",
+"laps": "50",
+"pos": "10",
+"pts": "1",
+"retired": false,
+"team": "Ferrari",
+"time": "+17.554s"
+},
+{
+"driver": "Nico Hulkenberg",
+"laps": "50",
+"pos": "11",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+22.720s"
+},
+{
+"driver": "Gabriel Bortoleto",
+"laps": "50",
+"pos": "12",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+28.602s"
+},
+{
+"driver": "Oliver Bearman",
+"laps": "50",
+"pos": "13",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+28.843s"
+},
+{
+"driver": "Liam Lawson",
+"laps": "50",
+"pos": "14",
+"pts": "0",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+36.588s"
+},
+{
+"driver": "Isack Hadjar",
+"laps": "50",
+"pos": "15",
+"pts": "0",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+46.488s"
+},
+{
+"driver": "Rafael Camara",
+"laps": "50",
+"pos": "16",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+47.814s"
+},
+{
+"driver": "Lance Stroll",
+"laps": "50",
+"pos": "17",
+"pts": "0",
+"retired": false,
+"team": "Aston Martin",
+"time": "+68.353s"
+},
+{
+"driver": "Valtteri Bottas",
+"laps": "50",
+"pos": "18",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+71.673s"
+},
+{
+"driver": "Fernando Alonso",
+"laps": "49",
+"pos": "19",
+"pts": "0",
+"retired": true,
+"team": "Aston Martin",
+"time": "DNF"
+},
+{
+"driver": "Arvid Lindblad",
+"laps": "19",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Racing Bulls",
+"time": "DNF"
+},
+{
+"driver": "Sergio Perez",
+"laps": "17",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Cadillac",
+"time": "DNF"
+},
+{
+"driver": "Alexander Albon",
+"laps": "0",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Williams",
+"time": "DNS"
+}
+],
+"Mexico": [
+{
+"driver": "Max Verstappen",
+"laps": "71",
+"pos": "1",
+"pts": "25",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "2:20:28.772"
+},
+{
+"driver": "Lewis Hamilton",
+"laps": "71",
+"pos": "2",
+"pts": "18",
+"retired": false,
+"team": "Ferrari",
+"time": "+0.799s"
+},
+{
+"driver": "Kimi Antonelli",
+"laps": "71",
+"pos": "3",
+"pts": "15",
+"retired": false,
+"team": "Mercedes",
+"time": "+4.006s"
+},
+{
+"driver": "Charles Leclerc",
+"laps": "71",
+"pos": "4",
+"pts": "12",
+"retired": false,
+"team": "Ferrari",
+"time": "+10.707s"
+},
+{
+"driver": "Lando Norris",
+"laps": "71",
+"pos": "5",
+"pts": "10",
+"retired": false,
+"team": "McLaren",
+"time": "+11.778s"
+},
+{
+"driver": "George Russell",
+"laps": "71",
+"pos": "6",
+"pts": "8",
+"retired": false,
+"team": "Mercedes",
+"time": "+12.263s"
+},
+{
+"driver": "Liam Lawson",
+"laps": "71",
+"pos": "7",
+"pts": "6",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+20.899s"
+},
+{
+"driver": "Gabriel Bortoleto",
+"laps": "71",
+"pos": "8",
+"pts": "4",
+"retired": false,
+"team": "Audi",
+"time": "+22.041s"
+},
+{
+"driver": "Isack Hadjar",
+"laps": "71",
+"pos": "9",
+"pts": "2",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+22.503s"
+},
+{
+"driver": "Ryo Hirakawa",
+"laps": "71",
+"pos": "10",
+"pts": "1",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+25.373s"
+},
+{
+"driver": "Alexander Albon",
+"laps": "71",
+"pos": "11",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+27.562s"
+},
+{
+"driver": "Carlos Sainz",
+"laps": "71",
+"pos": "12",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+28.638s"
+},
+{
+"driver": "Oscar Piastri",
+"laps": "71",
+"pos": "13",
+"pts": "0",
+"retired": false,
+"team": "McLaren",
+"time": "+29.475s"
+},
+{
+"driver": "Nico Hulkenberg",
+"laps": "71",
+"pos": "14",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+29.977s"
+},
+{
+"driver": "Franco Colapinto",
+"laps": "71",
+"pos": "15",
+"pts": "0",
+"retired": false,
+"team": "Alpine",
+"time": "+30.204s"
+},
+{
+"driver": "Sergio Perez",
+"laps": "71",
+"pos": "16",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+30.695s"
+},
+{
+"driver": "Pierre Gasly",
+"laps": "71",
+"pos": "17",
+"pts": "0",
+"retired": false,
+"team": "Alpine",
+"time": "+51.483s"
+},
+{
+"driver": "Arvid Lindblad",
+"laps": "58",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Racing Bulls",
+"time": "DNF"
+},
+{
+"driver": "Oliver Bearman",
+"laps": "47",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Haas F1 Team",
+"time": "DNF"
+},
+{
+"driver": "Valtteri Bottas",
+"laps": "42",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Cadillac",
+"time": "DNF"
+},
+{
+"driver": "Lance Stroll",
+"laps": "5",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Aston Martin",
+"time": "DNF"
+},
+{
+"driver": "Fernando Alonso",
+"laps": "5",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Aston Martin",
+"time": "DNF"
+}
+],
+"Miami": [
+{
+"driver": "Kimi Antonelli",
+"laps": "57",
+"pos": "1",
+"pts": "25",
+"retired": false,
+"team": "Mercedes",
+"time": "1:33:19.273"
+},
+{
+"driver": "Lando Norris",
+"laps": "57",
+"pos": "2",
+"pts": "18",
+"retired": false,
+"team": "McLaren",
+"time": "+3.264s"
+},
+{
+"driver": "Oscar Piastri",
+"laps": "57",
+"pos": "3",
+"pts": "15",
+"retired": false,
+"team": "McLaren",
+"time": "+27.092s"
+},
+{
+"driver": "George Russell",
+"laps": "57",
+"pos": "4",
+"pts": "12",
+"retired": false,
+"team": "Mercedes",
+"time": "+43.051s"
+},
+{
+"driver": "Max Verstappen",
+"laps": "57",
+"pos": "5",
+"pts": "10",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+48.949s"
+},
+{
+"driver": "Lewis Hamilton",
+"laps": "57",
+"pos": "6",
+"pts": "8",
+"retired": false,
+"team": "Ferrari",
+"time": "+53.753s"
+},
+{
+"driver": "Franco Colapinto",
+"laps": "57",
+"pos": "7",
+"pts": "6",
+"retired": false,
+"team": "Alpine",
+"time": "+61.871s"
+},
+{
+"driver": "Charles Leclerc",
+"laps": "57",
+"pos": "8",
+"pts": "4",
+"retired": false,
+"team": "Ferrari",
+"time": "+64.245s"
+},
+{
+"driver": "Carlos Sainz",
+"laps": "57",
+"pos": "9",
+"pts": "2",
+"retired": false,
+"team": "Williams",
+"time": "+82.072s"
+},
+{
+"driver": "Alexander Albon",
+"laps": "57",
+"pos": "10",
+"pts": "1",
+"retired": false,
+"team": "Williams",
+"time": "+90.972s"
+},
+{
+"driver": "Oliver Bearman",
+"laps": "56",
+"pos": "11",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+1 lap"
+},
+{
+"driver": "Gabriel Bortoleto",
+"laps": "56",
+"pos": "12",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+1 lap"
+},
+{
+"driver": "Esteban Ocon",
+"laps": "56",
+"pos": "13",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+1 lap"
+},
+{
+"driver": "Arvid Lindblad",
+"laps": "56",
+"pos": "14",
+"pts": "0",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+1 lap"
+},
+{
+"driver": "Fernando Alonso",
+"laps": "56",
+"pos": "15",
+"pts": "0",
+"retired": false,
+"team": "Aston Martin",
+"time": "+1 lap"
+},
+{
+"driver": "Sergio Perez",
+"laps": "56",
+"pos": "16",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+1 lap"
+},
+{
+"driver": "Lance Stroll",
+"laps": "56",
+"pos": "17",
+"pts": "0",
+"retired": false,
+"team": "Aston Martin",
+"time": "+1 lap"
+},
+{
+"driver": "Valtteri Bottas",
+"laps": "55",
+"pos": "18",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+2 laps"
+},
+{
+"driver": "Nico Hulkenberg",
+"laps": "7",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Audi",
+"time": "DNF"
+},
+{
+"driver": "Liam Lawson",
+"laps": "6",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Racing Bulls",
+"time": "DNF"
+},
+{
+"driver": "Pierre Gasly",
+"laps": "4",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Alpine",
+"time": "DNF"
+},
+{
+"driver": "Isack Hadjar",
+"laps": "4",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Red Bull Racing",
+"time": "DNF"
+}
+],
+"Monaco": [
+{
+"driver": "Kimi Antonelli",
+"laps": "78",
+"pos": "1",
+"pts": "25",
+"retired": false,
+"team": "Mercedes",
+"time": "2:23:31.243"
+},
+{
+"driver": "Lewis Hamilton",
+"laps": "78",
+"pos": "2",
+"pts": "18",
+"retired": false,
+"team": "Ferrari",
+"time": "+6.271s"
+},
+{
+"driver": "Isack Hadjar",
+"laps": "78",
+"pos": "3",
+"pts": "15",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+23.394s"
+},
+{
+"driver": "Oscar Piastri",
+"laps": "78",
+"pos": "4",
+"pts": "12",
+"retired": false,
+"team": "McLaren",
+"time": "+24.261s"
+},
+{
+"driver": "Liam Lawson",
+"laps": "78",
+"pos": "5",
+"pts": "10",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+26.553s"
+},
+{
+"driver": "Arvid Lindblad",
+"laps": "78",
+"pos": "6",
+"pts": "8",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+29.010s"
+},
+{
+"driver": "Pierre Gasly",
+"laps": "78",
+"pos": "7",
+"pts": "6",
+"retired": false,
+"team": "Alpine",
+"time": "+30.369s"
+},
+{
+"driver": "Alexander Albon",
+"laps": "78",
+"pos": "8",
+"pts": "4",
+"retired": false,
+"team": "Williams",
+"time": "+33.413s"
+},
+{
+"driver": "Esteban Ocon",
+"laps": "78",
+"pos": "9",
+"pts": "2",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+37.140s"
+},
+{
+"driver": "Fernando Alonso",
+"laps": "78",
+"pos": "10",
+"pts": "1",
+"retired": false,
+"team": "Aston Martin",
+"time": "+41.899s"
+},
+{
+"driver": "Gabriel Bortoleto",
+"laps": "78",
+"pos": "11",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+42.748s"
+},
+{
+"driver": "George Russell",
+"laps": "78",
+"pos": "12",
+"pts": "0",
+"retired": false,
+"team": "Mercedes",
+"time": "+43.353s"
+},
+{
+"driver": "Nico Hulkenberg",
+"laps": "78",
+"pos": "13",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+44.102s"
+},
+{
+"driver": "Franco Colapinto",
+"laps": "78",
+"pos": "14",
+"pts": "0",
+"retired": false,
+"team": "Alpine",
+"time": "+48.964s"
+},
+{
+"driver": "Sergio Perez",
+"laps": "78",
+"pos": "15",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+49.153s"
+},
+{
+"driver": "Carlos Sainz",
+"laps": "70",
+"pos": "16",
+"pts": "0",
+"retired": true,
+"team": "Williams",
+"time": "DNF"
+},
+{
+"driver": "Charles Leclerc",
+"laps": "64",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Ferrari",
+"time": "DNF"
+},
+{
+"driver": "Lance Stroll",
+"laps": "56",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Aston Martin",
+"time": "DNF"
+},
+{
+"driver": "Lando Norris",
+"laps": "43",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "McLaren",
+"time": "DNF"
+},
+{
+"driver": "Oliver Bearman",
+"laps": "27",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Haas F1 Team",
+"time": "DNF"
+},
+{
+"driver": "Valtteri Bottas",
+"laps": "15",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Cadillac",
+"time": "DNF"
+},
+{
+"driver": "Max Verstappen",
+"laps": "0",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Red Bull Racing",
+"time": "DNF"
+}
+],
+"Netherlands": [
+{
+"driver": "Lando Norris",
+"laps": "72",
+"pos": "1",
+"pts": "25",
+"retired": false,
+"team": "McLaren",
+"time": "2:04:44.859"
+},
+{
+"driver": "Kimi Antonelli",
+"laps": "72",
+"pos": "2",
+"pts": "18",
+"retired": false,
+"team": "Mercedes",
+"time": "+11.536s"
+},
+{
+"driver": "George Russell",
+"laps": "72",
+"pos": "3",
+"pts": "15",
+"retired": false,
+"team": "Mercedes",
+"time": "+15.906s"
+},
+{
+"driver": "Lewis Hamilton",
+"laps": "72",
+"pos": "4",
+"pts": "12",
+"retired": false,
+"team": "Ferrari",
+"time": "+16.755s"
+},
+{
+"driver": "Charles Leclerc",
+"laps": "72",
+"pos": "5",
+"pts": "10",
+"retired": false,
+"team": "Ferrari",
+"time": "+17.258s"
+},
+{
+"driver": "Oscar Piastri",
+"laps": "72",
+"pos": "6",
+"pts": "8",
+"retired": false,
+"team": "McLaren",
+"time": "+32.332s"
+},
+{
+"driver": "Liam Lawson",
+"laps": "72",
+"pos": "7",
+"pts": "6",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+79.915s"
+},
+{
+"driver": "Nico Hulkenberg",
+"laps": "71",
+"pos": "8",
+"pts": "4",
+"retired": false,
+"team": "Audi",
+"time": "+1 lap"
+},
+{
+"driver": "Fernando Alonso",
+"laps": "71",
+"pos": "9",
+"pts": "2",
+"retired": false,
+"team": "Aston Martin",
+"time": "+1 lap"
+},
+{
+"driver": "Pierre Gasly",
+"laps": "71",
+"pos": "10",
+"pts": "1",
+"retired": false,
+"team": "Alpine",
+"time": "+1 lap"
+},
+{
+"driver": "Yuki Tsunoda",
+"laps": "71",
+"pos": "11",
+"pts": "0",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+1 lap"
+},
+{
+"driver": "Arvid Lindblad",
+"laps": "71",
+"pos": "12",
+"pts": "0",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+1 lap"
+},
+{
+"driver": "Gabriel Bortoleto",
+"laps": "71",
+"pos": "13",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+1 lap"
+},
+{
+"driver": "Franco Colapinto",
+"laps": "70",
+"pos": "14",
+"pts": "0",
+"retired": false,
+"team": "Alpine",
+"time": "+2 laps"
+},
+{
+"driver": "Sergio Perez",
+"laps": "70",
+"pos": "15",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+2 laps"
+},
+{
+"driver": "Carlos Sainz",
+"laps": "70",
+"pos": "16",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+2 laps"
+},
+{
+"driver": "Alexander Albon",
+"laps": "66",
+"pos": "17",
+"pts": "0",
+"retired": true,
+"team": "Williams",
+"time": "DNF"
+},
+{
+"driver": "Valtteri Bottas",
+"laps": "61",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Cadillac",
+"time": "DNF"
+},
+{
+"driver": "Esteban Ocon",
+"laps": "52",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Haas F1 Team",
+"time": "DNF"
+},
+{
+"driver": "Lance Stroll",
+"laps": "45",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Aston Martin",
+"time": "DNF"
+},
+{
+"driver": "Oliver Bearman",
+"laps": "2",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Haas F1 Team",
+"time": "DNF"
+},
+{
+"driver": "Max Verstappen",
+"laps": "0",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Red Bull Racing",
+"time": "DNF"
+}
+],
+"Qatar": [
+{
+"driver": "Kimi Antonelli",
+"laps": "57",
+"pos": "1",
+"pts": "25",
+"retired": false,
+"team": "Mercedes",
+"time": "1:23:58.209"
+},
+{
+"driver": "George Russell",
+"laps": "57",
+"pos": "2",
+"pts": "18",
+"retired": false,
+"team": "Mercedes",
+"time": "+31.476s"
+},
+{
+"driver": "Oscar Piastri",
+"laps": "57",
+"pos": "3",
+"pts": "15",
+"retired": false,
+"team": "McLaren",
+"time": "+33.017s"
+},
+{
+"driver": "Max Verstappen",
+"laps": "57",
+"pos": "4",
+"pts": "12",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+34.254s"
+},
+{
+"driver": "Lando Norris",
+"laps": "57",
+"pos": "5",
+"pts": "10",
+"retired": false,
+"team": "McLaren",
+"time": "+39.131s"
+},
+{
+"driver": "Lewis Hamilton",
+"laps": "57",
+"pos": "6",
+"pts": "8",
+"retired": false,
+"team": "Ferrari",
+"time": "+57.518s"
+},
+{
+"driver": "Charles Leclerc",
+"laps": "57",
+"pos": "7",
+"pts": "6",
+"retired": false,
+"team": "Ferrari",
+"time": "+58.001s"
+},
+{
+"driver": "Isack Hadjar",
+"laps": "57",
+"pos": "8",
+"pts": "4",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+59.323s"
+},
+{
+"driver": "Liam Lawson",
+"laps": "56",
+"pos": "9",
+"pts": "2",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+1 lap"
+},
+{
+"driver": "Gabriel Bortoleto",
+"laps": "56",
+"pos": "10",
+"pts": "1",
+"retired": false,
+"team": "Audi",
+"time": "+1 lap"
+},
+{
+"driver": "Oliver Bearman",
+"laps": "56",
+"pos": "11",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+1 lap"
+},
+{
+"driver": "Nico Hulkenberg",
+"laps": "56",
+"pos": "12",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+1 lap"
+},
+{
+"driver": "Franco Colapinto",
+"laps": "56",
+"pos": "13",
+"pts": "0",
+"retired": false,
+"team": "Alpine",
+"time": "+1 lap"
+},
+{
+"driver": "Pierre Gasly",
+"laps": "56",
+"pos": "14",
+"pts": "0",
+"retired": false,
+"team": "Alpine",
+"time": "+1 lap"
+},
+{
+"driver": "Carlos Sainz",
+"laps": "56",
+"pos": "15",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+1 lap"
+},
+{
+"driver": "Rafael Camara",
+"laps": "56",
+"pos": "16",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+1 lap"
+},
+{
+"driver": "Alexander Albon",
+"laps": "55",
+"pos": "17",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+2 laps"
+},
+{
+"driver": "Sergio Perez",
+"laps": "55",
+"pos": "18",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+2 laps"
+},
+{
+"driver": "Valtteri Bottas",
+"laps": "54",
+"pos": "19",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+3 laps"
+},
+{
+"driver": "Fernando Alonso",
+"laps": "34",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Aston Martin",
+"time": "DNF"
+},
+{
+"driver": "Lance Stroll",
+"laps": "25",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Aston Martin",
+"time": "DNF"
+},
+{
+"driver": "Arvid Lindblad",
+"laps": "12",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Racing Bulls",
+"time": "DNF"
+}
+],
+"Singapore": [
+{
+"driver": "Max Verstappen",
+"laps": "62",
+"pos": "1",
+"pts": "25",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "1:42:00.785"
+},
+{
+"driver": "Charles Leclerc",
+"laps": "62",
+"pos": "2",
+"pts": "18",
+"retired": false,
+"team": "Ferrari",
+"time": "+7.335s"
+},
+{
+"driver": "Kimi Antonelli",
+"laps": "62",
+"pos": "3",
+"pts": "15",
+"retired": false,
+"team": "Mercedes",
+"time": "+24.573s"
+},
+{
+"driver": "Lando Norris",
+"laps": "62",
+"pos": "4",
+"pts": "12",
+"retired": false,
+"team": "McLaren",
+"time": "+40.506s"
+},
+{
+"driver": "Oscar Piastri",
+"laps": "62",
+"pos": "5",
+"pts": "10",
+"retired": false,
+"team": "McLaren",
+"time": "+49.644s"
+},
+{
+"driver": "Lewis Hamilton",
+"laps": "62",
+"pos": "6",
+"pts": "8",
+"retired": false,
+"team": "Ferrari",
+"time": "+53.188s"
+},
+{
+"driver": "Liam Lawson",
+"laps": "62",
+"pos": "7",
+"pts": "6",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+81.666s"
+},
+{
+"driver": "Nico Hulkenberg",
+"laps": "62",
+"pos": "8",
+"pts": "4",
+"retired": false,
+"team": "Audi",
+"time": "+83.386s"
+},
+{
+"driver": "George Russell",
+"laps": "62",
+"pos": "9",
+"pts": "2",
+"retired": false,
+"team": "Mercedes",
+"time": "+84.677s"
+},
+{
+"driver": "Isack Hadjar",
+"laps": "62",
+"pos": "10",
+"pts": "1",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+90.862s"
+},
+{
+"driver": "Pierre Gasly",
+"laps": "61",
+"pos": "11",
+"pts": "0",
+"retired": false,
+"team": "Alpine",
+"time": "+1 lap"
+},
+{
+"driver": "Oliver Bearman",
+"laps": "61",
+"pos": "12",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+1 lap"
+},
+{
+"driver": "Esteban Ocon",
+"laps": "61",
+"pos": "13",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+1 lap"
+},
+{
+"driver": "Carlos Sainz",
+"laps": "61",
+"pos": "14",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+1 lap"
+},
+{
+"driver": "Arvid Lindblad",
+"laps": "61",
+"pos": "15",
+"pts": "0",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+1 lap"
+},
+{
+"driver": "Fernando Alonso",
+"laps": "61",
+"pos": "16",
+"pts": "0",
+"retired": false,
+"team": "Aston Martin",
+"time": "+1 lap"
+},
+{
+"driver": "Sergio Perez",
+"laps": "60",
+"pos": "17",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+2 laps"
+},
+{
+"driver": "Alexander Albon",
+"laps": "59",
+"pos": "18",
+"pts": "0",
+"retired": true,
+"team": "Williams",
+"time": "DNF"
+},
+{
+"driver": "Valtteri Bottas",
+"laps": "59",
+"pos": "19",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+3 laps"
+},
+{
+"driver": "Lance Stroll",
+"laps": "36",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Aston Martin",
+"time": "DNF"
+},
+{
+"driver": "Franco Colapinto",
+"laps": "29",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Alpine",
+"time": "DNF"
+},
+{
+"driver": "Gabriel Bortoleto",
+"laps": "7",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Audi",
+"time": "DNF"
+}
+],
+"Spain": [
+{
+"driver": "Kimi Antonelli",
+"laps": "57",
+"pos": "1",
+"pts": "25",
+"retired": false,
+"team": "Mercedes",
+"time": "1:34:23.754"
+},
+{
+"driver": "Max Verstappen",
+"laps": "57",
+"pos": "2",
+"pts": "18",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+4.351s"
+},
+{
+"driver": "Lando Norris",
+"laps": "57",
+"pos": "3",
+"pts": "15",
+"retired": false,
+"team": "McLaren",
+"time": "+5.089s"
+},
+{
+"driver": "Charles Leclerc",
+"laps": "57",
+"pos": "4",
+"pts": "12",
+"retired": false,
+"team": "Ferrari",
+"time": "+29.116s"
+},
+{
+"driver": "George Russell",
+"laps": "57",
+"pos": "5",
+"pts": "10",
+"retired": false,
+"team": "Mercedes",
+"time": "+29.829s"
+},
+{
+"driver": "Liam Lawson",
+"laps": "57",
+"pos": "6",
+"pts": "8",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+86.746s"
+},
+{
+"driver": "Franco Colapinto",
+"laps": "57",
+"pos": "7",
+"pts": "6",
+"retired": false,
+"team": "Alpine",
+"time": "+94.281s"
+},
+{
+"driver": "Oscar Piastri",
+"laps": "57",
+"pos": "8",
+"pts": "4",
+"retired": false,
+"team": "McLaren",
+"time": "+95.839s"
+},
+{
+"driver": "Arvid Lindblad",
+"laps": "56",
+"pos": "9",
+"pts": "2",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+1 lap"
+},
+{
+"driver": "Nico Hulkenberg",
+"laps": "56",
+"pos": "10",
+"pts": "1",
+"retired": false,
+"team": "Audi",
+"time": "+1 lap"
+},
+{
+"driver": "Esteban Ocon",
+"laps": "56",
+"pos": "11",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+1 lap"
+},
+{
+"driver": "Pierre Gasly",
+"laps": "56",
+"pos": "12",
+"pts": "0",
+"retired": false,
+"team": "Alpine",
+"time": "+1 lap"
+},
+{
+"driver": "Gabriel Bortoleto",
+"laps": "56",
+"pos": "13",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+1 lap"
+},
+{
+"driver": "Yuki Tsunoda",
+"laps": "56",
+"pos": "14",
+"pts": "0",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+1 lap"
+},
+{
+"driver": "Alexander Albon",
+"laps": "56",
+"pos": "15",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+1 lap"
+},
+{
+"driver": "Oliver Bearman",
+"laps": "56",
+"pos": "16",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+1 lap"
+},
+{
+"driver": "Fernando Alonso",
+"laps": "55",
+"pos": "17",
+"pts": "0",
+"retired": false,
+"team": "Aston Martin",
+"time": "+2 laps"
+},
+{
+"driver": "Valtteri Bottas",
+"laps": "54",
+"pos": "18",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+3 laps"
+},
+{
+"driver": "Carlos Sainz",
+"laps": "43",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Williams",
+"time": "DNF"
+},
+{
+"driver": "Sergio Perez",
+"laps": "31",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Cadillac",
+"time": "DNF"
+},
+{
+"driver": "Lance Stroll",
+"laps": "12",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Aston Martin",
+"time": "DNF"
+},
+{
+"driver": "Lewis Hamilton",
+"laps": "6",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Ferrari",
+"time": "DNF"
+}
+],
+"United States": [
+{
+"driver": "Kimi Antonelli",
+"laps": "56",
+"pos": "1",
+"pts": "25",
+"retired": false,
+"team": "Mercedes",
+"time": "1:35:16.650"
+},
+{
+"driver": "Charles Leclerc",
+"laps": "56",
+"pos": "2",
+"pts": "18",
+"retired": false,
+"team": "Ferrari",
+"time": "+13.078s"
+},
+{
+"driver": "Max Verstappen",
+"laps": "56",
+"pos": "3",
+"pts": "15",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+17.485s"
+},
+{
+"driver": "Lewis Hamilton",
+"laps": "56",
+"pos": "4",
+"pts": "12",
+"retired": false,
+"team": "Ferrari",
+"time": "+18.515s"
+},
+{
+"driver": "Lando Norris",
+"laps": "56",
+"pos": "5",
+"pts": "10",
+"retired": false,
+"team": "McLaren",
+"time": "+30.521s"
+},
+{
+"driver": "Isack Hadjar",
+"laps": "56",
+"pos": "6",
+"pts": "8",
+"retired": false,
+"team": "Red Bull Racing",
+"time": "+34.373s"
+},
+{
+"driver": "Oscar Piastri",
+"laps": "56",
+"pos": "7",
+"pts": "6",
+"retired": false,
+"team": "McLaren",
+"time": "+52.674s"
+},
+{
+"driver": "George Russell",
+"laps": "56",
+"pos": "8",
+"pts": "4",
+"retired": false,
+"team": "Mercedes",
+"time": "+54.303s"
+},
+{
+"driver": "Liam Lawson",
+"laps": "56",
+"pos": "9",
+"pts": "2",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+79.183s"
+},
+{
+"driver": "Pierre Gasly",
+"laps": "56",
+"pos": "10",
+"pts": "1",
+"retired": false,
+"team": "Alpine",
+"time": "+87.516s"
+},
+{
+"driver": "Nico Hulkenberg",
+"laps": "56",
+"pos": "11",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+94.945s"
+},
+{
+"driver": "Arvid Lindblad",
+"laps": "55",
+"pos": "12",
+"pts": "0",
+"retired": false,
+"team": "Racing Bulls",
+"time": "+1 lap"
+},
+{
+"driver": "Gabriel Bortoleto",
+"laps": "55",
+"pos": "13",
+"pts": "0",
+"retired": false,
+"team": "Audi",
+"time": "+1 lap"
+},
+{
+"driver": "Esteban Ocon",
+"laps": "55",
+"pos": "14",
+"pts": "0",
+"retired": false,
+"team": "Haas F1 Team",
+"time": "+1 lap"
+},
+{
+"driver": "Lance Stroll",
+"laps": "55",
+"pos": "15",
+"pts": "0",
+"retired": false,
+"team": "Aston Martin",
+"time": "+1 lap"
+},
+{
+"driver": "Fernando Alonso",
+"laps": "55",
+"pos": "16",
+"pts": "0",
+"retired": false,
+"team": "Aston Martin",
+"time": "+1 lap"
+},
+{
+"driver": "Alexander Albon",
+"laps": "55",
+"pos": "17",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+1 lap"
+},
+{
+"driver": "Carlos Sainz",
+"laps": "55",
+"pos": "18",
+"pts": "0",
+"retired": false,
+"team": "Williams",
+"time": "+1 lap"
+},
+{
+"driver": "Sergio Perez",
+"laps": "55",
+"pos": "19",
+"pts": "0",
+"retired": false,
+"team": "Cadillac",
+"time": "+1 lap"
+},
+{
+"driver": "Valtteri Bottas",
+"laps": "48",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Cadillac",
+"time": "DNF"
+},
+{
+"driver": "Franco Colapinto",
+"laps": "35",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Alpine",
+"time": "DNF"
+},
+{
+"driver": "Oliver Bearman",
+"laps": "24",
+"pos": "NC",
+"pts": "0",
+"retired": true,
+"team": "Haas F1 Team",
+"time": "DNF"
+}
+]
+}
