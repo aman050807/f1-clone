@@ -56,6 +56,8 @@ input[type=search]{width:100%;padding:14px 16px;border-radius:10px;border:1px so
   /* A scrolling table at this width hides the team column, so let the cells
      wrap and fit instead. */
   table { white-space: normal; font-size: 13px; }
+  /* The standings carry seven columns; nationality is the one a phone can live without. */
+  .st th:nth-child(3), .st td:nth-child(3) { display: none; }
   th, td { padding: 8px 6px; }
   th:first-child, td:first-child { padding-left: 0; }
 }
