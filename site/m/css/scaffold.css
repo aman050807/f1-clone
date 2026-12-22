@@ -92,3 +92,16 @@ ul.plain li{margin:0 0 8px;break-inside:avoid}
 ul.plain a{color:var(--text);text-decoration:none;border-bottom:1px solid var(--line)}
 ul.plain a:hover{border-color:var(--accent)}
 @media (max-width:600px){ul.plain{columns:1}}
+
+/* Inline points chart on the record pages. */
+.chart{margin:18px 0 40px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.chart svg{display:block;width:100%;height:auto}
+.chart .line{fill:none;stroke:var(--accent);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.chart .area{fill:rgba(225,6,0,.16);stroke:none}
+.chart .grid{stroke:var(--line);stroke-width:1}
+.chart .lbl{fill:var(--muted);font-size:11px;font-family:inherit}
+.chart-note{margin:6px 4px 0;font-size:13px;color:var(--muted)}
+
+/* The chart is one SVG scaled to the container, so labels need to grow as the
+   container shrinks or they end up too small to read on a phone. */
+@media (max-width:700px){.chart .lbl{display:none}.chart{padding:10px 6px}}
