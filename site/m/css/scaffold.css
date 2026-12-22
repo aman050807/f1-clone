@@ -105,3 +105,17 @@ ul.plain a:hover{border-color:var(--accent)}
 /* The chart is one SVG scaled to the container, so labels need to grow as the
    container shrinks or they end up too small to read on a phone. */
 @media (max-width:700px){.chart .lbl{display:none}.chart{padding:10px 6px}}
+
+/* On a phone a wide table is a table you cannot read. Each of these drops the
+   column that earns its place least at that width, and any table that still
+   scrolls keeps its first column pinned so the row stays identifiable. */
+@media (max-width: 900px) {
+  table th:first-child, table td:first-child { position: sticky; left: 0; background: var(--bg); }
+  tbody tr:hover td:first-child { background: var(--panel); }
+}
+@media (max-width: 480px) {
+  .t-round th:nth-child(3), .t-round td:nth-child(3),
+  .t-round th:nth-child(4), .t-round td:nth-child(4) { display: none; }   /* date, team */
+  .t-class th:nth-child(4), .t-class td:nth-child(4) { display: none; }   /* laps */
+  .t-sched th:nth-child(4), .t-sched td:nth-child(4) { display: none; }   /* winning time */
+}
