@@ -119,3 +119,8 @@ ul.plain a:hover{border-color:var(--accent)}
   .t-class th:nth-child(4), .t-class td:nth-child(4) { display: none; }   /* laps */
   .t-sched th:nth-child(4), .t-sched td:nth-child(4) { display: none; }   /* winning time */
 }
+
+/* Head to head picker */
+.picker{display:flex;gap:18px;flex-wrap:wrap;margin:24px 0 8px}
+.picker label{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.picker select{margin-top:8px;display:block;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--text);font-size:16px;min-width:200px}
