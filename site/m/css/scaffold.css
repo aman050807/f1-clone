@@ -118,6 +118,7 @@ ul.plain a:hover{border-color:var(--accent)}
   .t-round th:nth-child(4), .t-round td:nth-child(4) { display: none; }   /* date, team */
   .t-class th:nth-child(4), .t-class td:nth-child(4) { display: none; }   /* laps */
   .t-sched th:nth-child(4), .t-sched td:nth-child(4) { display: none; }   /* winning time */
+  .t-season th:nth-child(3), .t-season td:nth-child(3) { display: none; } /* nationality */
 }
 
 /* Head to head picker */
