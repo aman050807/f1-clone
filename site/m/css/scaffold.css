@@ -125,3 +125,8 @@ ul.plain a:hover{border-color:var(--accent)}
 .picker{display:flex;gap:18px;flex-wrap:wrap;margin:24px 0 8px}
 .picker label{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
 .picker select{margin-top:8px;display:block;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--text);font-size:16px;min-width:200px}
+
+/* Legend under the multi-line progression chart */
+.legend{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;margin:12px 4px 0;padding:0;font-size:13px;color:var(--muted)}
+.legend li{display:flex;align-items:center;gap:8px}
+.legend .swatch{width:12px;height:12px;border-radius:3px;display:inline-block}
