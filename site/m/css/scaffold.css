@@ -121,6 +121,8 @@ ul.plain a:hover{border-color:var(--accent)}
   .t-season th:nth-child(3), .t-season td:nth-child(3) { display: none; } /* nationality */
   .t-mate th:nth-child(5), .t-mate td:nth-child(5),
   .t-mate th:nth-child(8), .t-mate td:nth-child(8) { display: none; }     /* wins, starts */
+  .t-title th:nth-child(1), .t-title td:nth-child(1),
+  .t-title th:nth-child(3), .t-title td:nth-child(3) { display: none; }   /* round, winner */
 }
 
 /* Head to head picker */
