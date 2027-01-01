@@ -123,6 +123,9 @@ ul.plain a:hover{border-color:var(--accent)}
   .t-mate th:nth-child(8), .t-mate td:nth-child(8) { display: none; }     /* wins, starts */
   .t-title th:nth-child(1), .t-title td:nth-child(1),
   .t-title th:nth-child(3), .t-title td:nth-child(3) { display: none; }   /* round, winner */
+  .t-form th:nth-child(1), .t-form td:nth-child(1),
+  .t-form th:nth-child(3), .t-form td:nth-child(3),
+  .t-form th:nth-child(8), .t-form td:nth-child(8) { display: none; }     /* rank, team, starts */
 }
 
 /* Head to head picker */
