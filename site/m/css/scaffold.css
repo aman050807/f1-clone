@@ -84,6 +84,11 @@ h2+table,h2+.grid,h2+.split{margin-top:16px}
 .split table{margin-bottom:0}
 .card .meta{display:block;margin-top:8px;font-size:13px;color:var(--muted);text-transform:none;letter-spacing:0;line-height:1.45}
 .pill{display:inline-block;margin:0 6px 6px 0;padding:4px 12px;border:1px solid var(--line);border-radius:999px;font-size:12px;color:var(--muted)}
+.chips{margin:12px 0 40px}
+.pill.pod{color:var(--fg);border-color:var(--fg)}
+/* Six short season figures read fine two-up on a phone; stacked they would run
+   the length of the screen before the round-by-round section. */
+@media (max-width:480px){.grid-num{grid-template-columns:1fr 1fr;gap:10px}.grid-num .card{padding:12px}}
 @media (max-width:900px){.split{grid-template-columns:1fr}.hero{padding:24px 20px;margin-top:24px}.hero .lede{font-size:16px}}
 
 /* Sitemap lists: plain, two columns where there is room. */
